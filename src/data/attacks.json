@@ -187139,6 +187139,80 @@
     "media": []
   },
   {
+    "id": 491837601,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-22",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Syria: November marks anniversary martyrdom Lebanese Paramedic",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "22 November marks the 2nd anniversary of the martyrdom of Lebanese Paramedic Jad Al-Fakih, who was targeted with his 2 colleagues, while carrying out a rescue mission, during the Battle of Uli al-Baas (2024).At Basira Press, we remain deeply grateful for his invaluable assistance in the preparation of our book, The Firmest Handle, which documents the life of his own brother, Ayman Al-Fakih, martyred while defending the faith against Takfiri groups in Syria. Shaheed Jad was not only a courageous ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/F9ihZaqt7Lh8qmdR0wsAHary-MpCZDZpVfgwGsN5vi2BV41IlndyMtvRAo_YuNra9swhyqbP7flKRjftqsRIkH2r_QYRtAjT80cF8CumNK8h1-oG5N5Zqs-Xcmm9hB3-f-rTLM0V8CDXWS0DrDN9xsuIeQSuvojgwOaP_Qp5gQYSGdmp5PhUIC6R7rA1SzioVH8ZomeTopQAWZ-dmMTTo92f0RxLihcYt4AdukQxlTiYCUs7isZEQ5cQ0SwBkpxE7pR7kw7xEjZedN6j3dTDRMKNoxyjRFoLJMlWO3XZ68ltIUy51zOPH7Nyc3FZXTn1QgnDaalvCyE5pbW_SxOSQw.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 491842775,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-11-22",
+    "time": "TBD",
+    "title": "Hezbollah Missile Strike — Baghdad, Haifa, Syria: first martyr AlAqsa Flood Iraqs last",
+    "location": "Baghdad, Haifa, Syria, Iraq",
+    "coordinates": [
+      33.3152,
+      44.3661
+    ],
+    "sources": [
+      {
+        "name": "CENTCOM",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇶 | The first martyr of Al-Aqsa Flood and Iraq’s last stronghold of weapons:On November 21, mobile ballistic missile units from Kata’ib Hezbollah engaged groups led by Martyr Sayyid Rida Al-Furaiji (r) following a successful missile launch from the Abu Ghraib area towards Haifa and Ain al-Asad. Shortly afterwards, a C-130 aircraft belonging to U.S. Central Command tracked them near a bridge and opened fire on their vehicle.It was there that Sayyid Rida, the courageous photographer who had doc",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/HJasqYkUGGHGIuWcUsC7mFehwXXASkb0ARgvkre1m1jexFqKt1Zm3D_NCNdPUP_gBwL0lBv_NY1aYCNGgZBA3r_P1XSRO3RtK_wP676-3Ikr0wwIKZYg-EeBYB3jyudFr-RfdVzQPIEGOv716gYgz_UYGUhc_BjblpPvt_Zdvjy78QIBSrjATTs-EJJsefAPwPOfaEaqeDmIyQxcm6poFTWfqRjd4GanKjq_JfavfN-YNmxgCNi-J5NSUM-Ltnu46oy5qQeRT-BLJ_FEZpJ6P-Twfh_ABRrl9m3GZmqi_eYWA6BA2gU-244na6U6E4n6tyATvcgYYBDNPGhOTiyKOQ.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 491310035,
     "type": "drone",
     "status": "confirmed",
@@ -189564,6 +189638,70 @@
         "thumbnail": "https://cdn1.telesco.pe/file/tEyIOjnl4g6WnlkqB9CEbn9LF_3XXEWLMDhMMLi34b77iSugnrQgV6D_SjwGWm4uclbqJFGT7j0ViZSFssMmAZsCDSZku3nPly5u2vw2y8YXd6lNl23T68BMcx3pXvN-utEalm2u4Qd0WAnIBbqo2eSX4BeRqJvssl06eSaO76onekfb82QP4SMgDiWcJMelpRPWYusmjEImTbqbkAW5ldoGGbcrg2jT3O_bSPZT_b8E4WRVWtIWoFTzIs8Mg18zcXVemF8HNh4ucKlqz2DT73uusu_IpohROPTBqzmlmsN9P-aUg10fMil0q2075plDlHTwESz1tb1TAJd3qyLNdQ"
       }
     ]
+  },
+  {
+    "id": 491847950,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-29",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Tehran, Israel: Iran nuclear chief IAEA cannot demand",
+    "location": "Tehran, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 Iran nuclear chief: IAEA cannot demand inspections without condemning attacks📌 Tehran, IRNA – The head of the Atomic Energy Organization of Iran (AEOI), Mohammad Eslami, has reaffirmed the transparency of Iran’s nuclear activities, saying the International Atomic Energy Agency (IAEA) cannot demand inspections of facilities targeted by military attacks while refusing to condemn such attacks.On the sidelines of a visit to an exhibition showcasing the achievements of the nuclear industry on Sun",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 491853126,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-11-29",
+    "time": "TBD",
+    "title": "Hezbollah Missile Strike — Tehran, Yemen, Bahrain: Yemens Ansarullah leader vows confront Saudi",
+    "location": "Tehran, Yemen, Bahrain, Saudi Arabia, Iraq",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🖥 Yemen’s Ansarullah leader vows to confront Saudi aggression, support Palestinians📌 Tehran, IRNA – Ansarullah leader Abdul-Malik al-Houthi has stressed that the Yemeni nation will continue to confront Saudi Arabia’s aggression, support the oppressed Palestinian people, and stand in solidarity with the people of Bahrain.In his remarks on Sunday, al-Houthi said, “We stress the importance of highlighting the crimes of the British occupiers against the Yemeni people and the Islamic Ummah during t",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   },
   {
     "id": 480276116,

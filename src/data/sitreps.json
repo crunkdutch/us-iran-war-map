@@ -240364,6 +240364,21 @@
     "verified": false
   },
   {
+    "id": 1795967076288,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-11-20",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "Statement Issued by Hezbollah on the Occasion of the 83rd Anniversary of Independence Day:The independence whose eighty-third anniversary the Lebanese are commemorating today is surrounded by dangers and threats from every direction, threatening its very existence and meaning. This requires all Leba...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1795252334797,
     "type": "drone",
     "location": "Hodeidah",
@@ -241754,6 +241769,97 @@
     "media": [
       {
         "url": "https://cdn4.telesco.pe/file/Go7XGgVv0wGR3MzelbFMdNbD4-KhFUh80VpVQBVrYtt0bcrIKGRiV_ej8CVooSfYxteDLT_G5w5BUJ3F_sZtVu6ppwHQPme0yv9BgC2bCr0OoKamLXO1s-zQ8PZ96NrN4f13H-QaQQqKqH8ycjwhLOlMuRrmffiYGTaKJrdkhHurYW4r6VrS1pkqngwG5OtsfYhFpBmXpjDKDbgB5ylejp4SfnJnARbmMTbKM9sRsS3wpcn3IQKavASv0ZmKhhmo_QEkAFi6i_QgYcf8UpAMmjkUB5DJM7UKbZGQTlKusud8QcD-_e79gmZopvM-xaLc66EU0q97Dgt66MmqhiKQ7g.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1795967063564,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-11-22",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "Chris Helali responds and we remain unconvinced&#33;His only correction to our article was about his time spent at the JPA Law Firm, adding that he left the position in October 2025 (approximately seven months total), and the nature of his work.Why would he choose to work at such a shady law firm in...",
+    "media": [
+      {
+        "url": "https://cdn1.telesco.pe/file/PfUW41JepcwWlcQW1VJLw3JgpSTzcuJCQZZts5wRIH5c0yOu5mqArAla1z1DG-Syd0Iys8UgPC20h_Km4rSjzyY83EmVq1W51Fn5bBZzgzemKB7C_O_bTRPTohKP0fmQo3nUC_odgdBcmn5Rgj6bZEKqh7nz7PG5i9dPl0GGs4F6yYYpMcUvJTPJPwqQzuL1m2XFzl8yOJ4hCiwEdEz2HyPuqWvw_UpeAJ17VpdsGvRPFWRphv5yuyfdSr3QIDNoi8DIujRajBlEnfyVpwKm2bVIGVCBgeG-0fz9ruPD1kkpTGHk-wsmH5O6XQcwx1juxT2rVUwTJzfehk91RiYC9g.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn1.telesco.pe/file/lfYueYUhpUk6s2jc5XZZk1RWMvjDsc--W1FabE5xgiH0c6GY9lwnXibYz0Jtbl1Co6QHNT-OSoIzf-nO2rMsvBUGJRZlsPXtRcybgki_ttWrFFZwvMx4llDTenVyVG7oHHktHB-lak4Ty8gh8ESkFNxUYaemFb1Y_9y3OTX7pUX8sXKWkvhNDTl56EHu7NvnxyIlX1Vdeb1oKRwFCW2LrzI6WpsaLYIUz8EYo8AFrR-ggjeAb_mZQlzTho8iYgkx_Y1tJckQ-GLAXRzk5O5RSV0q4gvTJtBHZ5irS0REzxWYD1qEwVkejCvC3abZVmapCAF3AAZjRcJIIqOSKlb-fg.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn1.telesco.pe/file/t3zGubqugdpFsEIM9PN1t5JuWechhj5LmuGmd4Jjyqh771fJtHm0KVs5yxFVCqsiZndKlY3nupTuHx0TS-VypfedfKKRB4BqdfUKKICii3RqmsFmYkX2LuWxuUM_foxfPsQqu8Els7IBi_pRn_qjQnN8inQ11-DNJVvRX5bCbfYBL6T3_REsXMkFDvLdX5u16UcqvpkML4IJYEFGHdiOk8lczEWN2CdBgDoZ6LR7vje96qvhugJBlW-J9h8xTzP9uxuu1WEWIcrbtkwThplWPApi-zafSqydyKW8q6EzQeAlY5VxYbHuJSzwQqgnKZVIEqTkSz8zA3_5riRP8zYmkA.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn1.telesco.pe/file/vtCRTYRAIE0lddT2hYxQQbfdK663d4rAlVem9yyiObLIs8up7uxxmdB-l3UdvCcA4hl5cHi8y8ttM-u9ryvrtVghc1llUCKvJxsSRKzA5zYUA98H3fnK4iBqV2-0x81mIEYA1lxD8Nd_w_tCfg0UBLDYZ3b_haHA-kTGA7R0HQhK58xXRtElak6rmUXxk4LkLGCSrnbWtK2oIbq_2UmbuzdJBApzGuEqIP31JLXmamwZ3eXyBadJFUK3TqY9vprL_F8ut3xzLWqtByj479T2JrVPB6ZicpQxv5lvDHFStG4PNmij0TCJxRcS18pvuZSI5IAeDzqkUVKNQghH-tkMJw.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn1.telesco.pe/file/E5Dz-MVUeym-hlR8pOHPAHY7t2lelr536CO8CtxYqFhw0NsDkrSDprUSMCSJLNlOzLZZITXgVSqt1xkBUfrHJyEOckjD-9na7wB9gJxu8rPebPfXiDlBuAIFuMM2ewK4KAw6EsEwKL6GF8230ibjIR63t26SdpQaR4s_g6aI7eRfBOfTR0aj3JkqFb-tHNc_LIs3FEz2MHn7A9iLxXnJw9aMQkOCriU-28TF50zTTFbdSYG-FJ_VgyhNx-1TM8NignMSrUy0V8xQAAW4KQdzK1FyWtAas3vIQYfYS8l-dEfu_KDqeg9kNm1y6CgogugGotk59GXUu6ud33nFEMjBJg.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1795967110237,
+    "type": "intercept",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-11-22",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | IRGC announces destruction of 20th advanced American MQ-1 reconnaissance-combat drone in the eastern Strait of Hormuz:Public Relations Department of the Islamic Revolutionary Guard Corps (IRGC):A few moments ago, the air defence units of the IRGC Aerospace Force successfully intercepted and d...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1795967051642,
+    "type": "airstrike",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "date": "2026-11-22",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "22 November marks the 2nd anniversary of the martyrdom of Lebanese Paramedic Jad Al-Fakih, who was targeted with his 2 colleagues, while carrying out a rescue mission, during the Battle of Uli al-Baas (2024).At Basira Press, we remain deeply grateful for his invaluable assistance in the preparation ...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/F9ihZaqt7Lh8qmdR0wsAHary-MpCZDZpVfgwGsN5vi2BV41IlndyMtvRAo_YuNra9swhyqbP7flKRjftqsRIkH2r_QYRtAjT80cF8CumNK8h1-oG5N5Zqs-Xcmm9hB3-f-rTLM0V8CDXWS0DrDN9xsuIeQSuvojgwOaP_Qp5gQYSGdmp5PhUIC6R7rA1SzioVH8ZomeTopQAWZ-dmMTTo92f0RxLihcYt4AdukQxlTiYCUs7isZEQ5cQ0SwBkpxE7pR7kw7xEjZedN6j3dTDRMKNoxyjRFoLJMlWO3XZ68ltIUy51zOPH7Nyc3FZXTn1QgnDaalvCyE5pbW_SxOSQw.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1795967071383,
+    "type": "missile",
+    "location": "Baghdad",
+    "coordinates": [
+      33.3152,
+      44.3661
+    ],
+    "date": "2026-11-22",
+    "source": "CENTCOM",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇶 | The first martyr of Al-Aqsa Flood and Iraq’s last stronghold of weapons:On November 21, mobile ballistic missile units from Kata’ib Hezbollah engaged groups led by Martyr Sayyid Rida Al-Furaiji (r) following a successful missile launch from the Abu Ghraib area towards Haifa and Ain al-Asad. S...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/HJasqYkUGGHGIuWcUsC7mFehwXXASkb0ARgvkre1m1jexFqKt1Zm3D_NCNdPUP_gBwL0lBv_NY1aYCNGgZBA3r_P1XSRO3RtK_wP676-3Ikr0wwIKZYg-EeBYB3jyudFr-RfdVzQPIEGOv716gYgz_UYGUhc_BjblpPvt_Zdvjy78QIBSrjATTs-EJJsefAPwPOfaEaqeDmIyQxcm6poFTWfqRjd4GanKjq_JfavfN-YNmxgCNi-J5NSUM-Ltnu46oy5qQeRT-BLJ_FEZpJ6P-Twfh_ABRrl9m3GZmqi_eYWA6BA2gU-244na6U6E4n6tyATvcgYYBDNPGhOTiyKOQ.jpg",
         "type": "photo"
       }
     ],
