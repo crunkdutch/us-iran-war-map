@@ -243420,6 +243420,21 @@
     "verified": false
   },
   {
+    "id": 1795931017733,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-11-27",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "💬 Leader condoles passing of ‘committed, talented’ writer, Reza Amirkhani📌 Tehran, IRNA — Leader of the Islamic Revolution, Ayatollah Sayyid Mojtaba Hosseini Khamenei, has extended his condolences over the passing of Reza Amirkhani, a well-known contemporary Iranian literary figure.In a message on...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1795887627524,
     "type": "airstrike",
     "location": "Tehran",
@@ -243461,6 +243476,77 @@
     "source": "Telegram (enemywatch)",
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "— Explosions have been heard in Qeshm. The cause remains unknown. 🔹@enemywatch +",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1795930928627,
+    "type": "airstrike",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-11-28",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | The Yemeni Armed Forces:In response to the brutal Saudi aggression against our country and its heinous crimes against our people, including the targeting of power stations and civilian infrastructure in the capital, Sana'a, and several other governorates,The Yemeni Armed Forces, with All...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1795930954772,
+    "type": "airstrike",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-11-28",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷| Iranian Armed Forces:At 23:00 on Saturday night, three offending oil tankers, by disabling their identification and navigation systems, entered the prohibited zone in the east of the Strait of Hormuz, where one of them caught fire due to hitting a sea mine and stopped moving. The two accompany...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1795930941543,
+    "type": "naval",
+    "location": "Gilan",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "date": "2026-11-28",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | A firsthand account from a Dena crew member about the initial moments after receiving news of the martyrdom of Imam Sayyid Ali Khamenei:It was the 11th of Esfand. I was serving as a communications officer aboard the Dena. At around 10:00 a.m., I was in the communications room when I recognise...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/6744344b1d.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/Ri0UpMr8UE_FEfzJ2jVRiMAzeBozw6b8WGjXSZ9EAtUsb4hWLaHEI_iyqjs-MtCiFD-u4IxSCMl8ISQVuRNknE8wUC6T8Clb-zHuJRpUXhESFOXnnuClCyYIeENw9M7XA0FTsfc0twxa5jR5rfr3nw5MCPALn7LH58NLqncYOMZqYyapZwZQLhS85cnLGwI13iRtM869L73K2__Ea502lVuULeNvwJWvxSwh0lqaOI4WcbVOmGaEvwTmjYymmQ7nIdMne7kM4JDRdH0XSHAyFoHCzqYb--BbXBfqJj9x0uI9-YXtEs1Vo97g7fdb9yfD5K-7inuEIeS8b-KeMCxSOQ"
+      },
+      {
+        "url": "https://t.me/enemywatch/65147",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/Ri0UpMr8UE_FEfzJ2jVRiMAzeBozw6b8WGjXSZ9EAtUsb4hWLaHEI_iyqjs-MtCiFD-u4IxSCMl8ISQVuRNknE8wUC6T8Clb-zHuJRpUXhESFOXnnuClCyYIeENw9M7XA0FTsfc0twxa5jR5rfr3nw5MCPALn7LH58NLqncYOMZqYyapZwZQLhS85cnLGwI13iRtM869L73K2__Ea502lVuULeNvwJWvxSwh0lqaOI4WcbVOmGaEvwTmjYymmQ7nIdMne7kM4JDRdH0XSHAyFoHCzqYb--BbXBfqJj9x0uI9-YXtEs1Vo97g7fdb9yfD5K-7inuEIeS8b-KeMCxSOQ"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1795930999320,
+    "type": "intercept",
+    "location": "Kerman",
+    "coordinates": [
+      30.2832,
+      57.0835
+    ],
+    "date": "2026-11-29",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡Current Updates: November 29, 2026🇾🇪 YemenSaudi Arabia renewed its aggression against the capital, Sanaa, striking the residential Al-Rawda neighbourhood on Palestine Street in Bani Al-Harith district. A civilian’s house was damaged in the attack. Saudi warplanes also carried out a second airstr...",
     "media": [],
     "verified": false
   },

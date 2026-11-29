@@ -189138,6 +189138,145 @@
     "media": []
   },
   {
+    "id": 491775591,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-28",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Riyadh, Yemen: Yemeni Armed ForcesIn response brutal Saudi",
+    "location": "Riyadh, Yemen",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | The Yemeni Armed Forces:In response to the brutal Saudi aggression against our country and its heinous crimes against our people, including the targeting of power stations and civilian infrastructure in the capital, Sana'a, and several other governorates,The Yemeni Armed Forces, with Allah's help, carried out five qualitative military operations during the past 48 hours:The first operation targeted Khalid International Airport in the enemy's capital, Riyadh, and, by the grace of Alla",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 491780753,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-28",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Airstrike — Strait of Hormuz, Persian Gulf: Iranian Armed ForcesAt 2300 Saturday night",
+    "location": "Strait of Hormuz, Persian Gulf",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷| Iranian Armed Forces:At 23:00 on Saturday night, three offending oil tankers, by disabling their identification and navigation systems, entered the prohibited zone in the east of the Strait of Hormuz, where one of them caught fire due to hitting a sea mine and stopped moving. The two accompanying oil tankers also changed course after this incident and returned toward the Persian Gulf.🔹@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 491791080,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-11-28",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Naval Operation — Gilan, Israel: firsthand account from Dena crew member",
+    "location": "Gilan, Israel",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | A firsthand account from a Dena crew member about the initial moments after receiving news of the martyrdom of Imam Sayyid Ali Khamenei:It was the 11th of Esfand. I was serving as a communications officer aboard the Dena. At around 10:00 a.m., I was in the communications room when I recognised the alarm indicating that a message had arrived. When I checked the screen, I saw three messages informing us that our beloved country, Iran, had come under attack by the U.S. and israel, and that o",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/6744344b1d.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/Ri0UpMr8UE_FEfzJ2jVRiMAzeBozw6b8WGjXSZ9EAtUsb4hWLaHEI_iyqjs-MtCiFD-u4IxSCMl8ISQVuRNknE8wUC6T8Clb-zHuJRpUXhESFOXnnuClCyYIeENw9M7XA0FTsfc0twxa5jR5rfr3nw5MCPALn7LH58NLqncYOMZqYyapZwZQLhS85cnLGwI13iRtM869L73K2__Ea502lVuULeNvwJWvxSwh0lqaOI4WcbVOmGaEvwTmjYymmQ7nIdMne7kM4JDRdH0XSHAyFoHCzqYb--BbXBfqJj9x0uI9-YXtEs1Vo97g7fdb9yfD5K-7inuEIeS8b-KeMCxSOQ"
+      },
+      {
+        "url": "https://t.me/enemywatch/65147",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/Ri0UpMr8UE_FEfzJ2jVRiMAzeBozw6b8WGjXSZ9EAtUsb4hWLaHEI_iyqjs-MtCiFD-u4IxSCMl8ISQVuRNknE8wUC6T8Clb-zHuJRpUXhESFOXnnuClCyYIeENw9M7XA0FTsfc0twxa5jR5rfr3nw5MCPALn7LH58NLqncYOMZqYyapZwZQLhS85cnLGwI13iRtM869L73K2__Ea502lVuULeNvwJWvxSwh0lqaOI4WcbVOmGaEvwTmjYymmQ7nIdMne7kM4JDRdH0XSHAyFoHCzqYb--BbXBfqJj9x0uI9-YXtEs1Vo97g7fdb9yfD5K-7inuEIeS8b-KeMCxSOQ"
+      }
+    ]
+  },
+  {
+    "id": 491785916,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-11-29",
+    "time": "TBD",
+    "title": "IDF/Israel Interception — Kerman, Qeshm Island, Qeshm: Current Updates November 2026 YemenSaudi Arabia",
+    "location": "Kerman, Qeshm Island, Qeshm, Fars, Kermanshah, Hormozgan, Sanaa, Riyadh, Al Udeid Air Base, Strait of Hormuz, Lebanon, Yemen, Qatar, Saudi Arabia, Israel, Gaza Strip",
+    "coordinates": [
+      30.2832,
+      57.0835
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡Current Updates: November 29, 2026🇾🇪 YemenSaudi Arabia renewed its aggression against the capital, Sanaa, striking the residential Al-Rawda neighbourhood on Palestine Street in Bani Al-Harith district. A civilian’s house was damaged in the attack. Saudi warplanes also carried out a second airstrike east of Saada city.The Yemeni Armed Forces launched an attack targeting objectives in Saudi Arabia. Separate reports indicated Yemeni ballistic missile strikes targeting Saudi Arabia’s Eastern Reg",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 480276116,
     "type": "airstrike",
     "status": "confirmed",
