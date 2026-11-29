@@ -241179,6 +241179,27 @@
     "verified": false
   },
   {
+    "id": 1795981505784,
+    "type": "airstrike",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-11-21",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 ❌ 🇸🇦 | Yemeni military media releases footage of ammunition and weapon caches seized from several Saudi-led coalition camps in Al-Mukha during the “Bravery and Punishment” operation on the western coast.🔻@enemywatch",
+    "media": [
+      {
+        "url": "https://t.me/enemywatch/64957",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/J8CzwQtclfvF76ddXhtd0rZBOLqVCdHNMT41Z2OoxCiHDAc5hjtjWCl27_eMU1QHqo2Xi_j7bDptzf4wBMvjlWvsib69H_JtA57vl9tP2GNwN9-zVh_QN1uST9xM-5fVz0ZwRBYlaxDfsEnoQOs8mSbmBGRc8B-gr3kputODp8TVGDVHvKojkEQGaGyqKd2_urqQUOi3LWA_DulsRE9YNgxqkbxMmVRMUDZoVTOqlJ3A4txx_VDauDCgcn0KhXOIlPZghgMeRS04jfEfCtkqdMoxqgvSpvTfCyw5NZptY5MpBkWqdveMWZ8_24t_uUsKW5xJUmsG2P0bZ0tBG0oWBg"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1795338887031,
     "type": "airstrike",
     "location": "Tabriz",
@@ -243861,6 +243882,36 @@
     "verified": false
   },
   {
+    "id": 1795981469294,
+    "type": "naval",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-11-28",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#YemenSupreme Political Council President Mahdi Al-Mashat:We reaffirm our steadfast principled and faith-based position in supporting the oppressed Palestinian people and their just cause, which is the cause of the entire Ummah. We call on everyone to take urgent action to confront the humanitarian ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1795981548722,
+    "type": "naval",
+    "location": "Red Sea",
+    "coordinates": [
+      22,
+      38
+    ],
+    "date": "2026-11-28",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "In this regard, we call on our brothers in the southern and eastern governorates, and all governorates under Saudi occupation, to stand against the brutal Saudi enemy, which targets all of Yemen – its north, south, east, and west – and to prevent it from using those governorates for its military bui...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1795930999320,
     "type": "intercept",
     "location": "Kerman",
@@ -243940,6 +243991,86 @@
         "type": "photo"
       }
     ],
+    "verified": false
+  },
+  {
+    "id": 1795981503178,
+    "type": "missile",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-11-29",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:During the past 24 hours, the Saudi-led coalition conducted 100 air raids and missile strikes targeting civilian areas in the capital Sana'a and the governorates of Al-Jawf, Taiz, Amran, Lahij, Al-Bayda, and Saada. These att...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/Ww4AS68QQOdtz2LIG5RNVPiki8LMjQO5jJz2dd9dvUSW1_JALn9I0mTAQwsTlwTamAAidk5-wtPiTZIYsej6mzltZ5pLI-Q0_8zhFEFQYO7vESM8sMBxyBGLoxSb5dCrUP_e-zX3Zal44SooITNgAGLfRZGwE5jYfbr0S2lIWaowDzJtlnB4D784pDKXtHdEoaTsJ7Lx0Ud7Sb8pv1wvEafygJ4T4rBfFOvpk_LYiP6U6MRP8HPYf1CTHN2Xq3xr99IFypY_F_NYbHSL7u7nqG7maKkZNL9qLyOEf6reGLfCs_7BbJrue1WECc-F1iltVk-7kvf5Np7M-GI_6YRbKA.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1795981536220,
+    "type": "missile",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-11-29",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1795981499706,
+    "type": "airstrike",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-11-29",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces:In the name of Allah, the Most Compassionate, the Most Merciful.Allah Almighty says:“Whoever transgresses against you, then respond in kind with the same measure of transgression against you.” (Qur’an 2:194)In response to the brutal Saudi aggression against our countr...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1795981493104,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-11-29",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🎙 Iran extends condolences to Afghanistan over deadly school blast📌 Tehran, IRNA - Foreign Ministry spokesman Esmaeil Baqaie has expressed condolences after an explosion in Kunar province of Afghanistan left more than 30 students dead and over 120 others injured.In a message on Sunday, Baqaei exte...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1795981521852,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-11-29",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🌍 Iran fully supports OPEC+ decisions: Acting oil minister📌 Tehran, IRNA - Acting Oil Minister Hamid Bovard said Iran fully supports OPEC+ agreements and decisions, describing them as beneficial to the oil market, producers, consumers, and the global economy.Speaking after the 194th OPEC Conferenc...",
+    "media": [],
     "verified": false
   },
   {
