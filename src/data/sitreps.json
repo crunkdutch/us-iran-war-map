@@ -236,6 +236,21 @@
     "verified": false
   },
   {
+    "id": 1795938225510,
+    "type": "naval",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "1980-11-27",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🌍 Pezeshkian calls for closer coordination between Army, IRGC navies to ensure maritime security📌 Tehran, IRNA — President Masoud Pezeshkian has underscored the need for closer coordination between the Iranian Army and the Islamic Revolution Guards Corps (IRGC) naval forces to strengthen sustainab...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1787942745700,
     "type": "airstrike",
     "location": "Tehran",
@@ -240573,6 +240588,10 @@
       {
         "url": "https://cdn4.telesco.pe/file/IhwDpIavmjDvCaPwm29q8AxeXeSB1VqCP3vIJg3ogFzwt4pwAXsVxBZjvI4p4QNC-SijG0l9uUpOQzXg_c-NE6yHsVgcPCkOgpgTDNtEE_wrsDrlJIIuplTZgzeUlxFtfc1FBo13zBXZPaGw6Xmy_O_CK4KpP9ZcNxsx-qj4bp38lbtZOm9vBzTPF8U3w47qomZrKoA1FpmvP_3jgF-nq6WXi4QmF2Ngvz8A0asXA4EUmhX5yChtYV5CVoZ-LxjBKaUtyVOsXFrU6x0D4tFA2hWPtsJaBy4Mku7cSG_8FxycmtWaSmIbrpP5eF0z1qHruXs8-geU0neWHokosgfJjg.jpg",
         "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/tK4dG8wHk3Gx58pbqlCzjQGc23T8XsvkMoJO1iThJHrTzzqMHYqbq3YkZiSfP_70oSLTu6j4cwiETboDK9VKkTu4PsFidLfdCUyShNHOb-v9IpMab-lEaaLffiKfEhEIUwNEsn29x9rsolGAOpbUnl3VCGgKMr91GvmrCdcELFFpVmyuTR-DSo8SfOlpEjmfpUQebptGR_K1waOaZjdNew6eheN6IKYuLwLlH0qjWPVuOYXXDgWoikIbzVYiP6JBOuKQ5xyK4ivStjY3ty7M2bpfLBS4FtwIyG3VgRJFno9ZKmO2X2RzWpTz7nJQrm-Z5tlvNsLC8FsND0cabsVylA.jpg",
+        "type": "photo"
       }
     ],
     "verified": false
@@ -243129,6 +243148,51 @@
     "verified": false
   },
   {
+    "id": 1795938170686,
+    "type": "airstrike",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-11-25",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "Statement issued by the Yemeni Armed ForcesIn the Name of Allah, the Most Compassionate, the Most MercifulAllah the Almighty says: “So whoever transgresses against you, then transgress against him in the same manner as he transgressed against you.” Allah Almighty is Truthful As part of the response ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1795938179919,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-11-25",
+    "source": "Egypt",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media“Israeli” enemy army radio:A balloon carrying packages landed at Ramon Air Force Base, located approximately 20 kilometers from the Egyptian border.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1795938155835,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-11-25",
+    "source": "Egypt",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media “Israeli” enemy army radio: A balloon carrying packages landed at Ramon Air Force Base, located approximately 20 kilometers from the Egyptian border. #Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1795750440718,
     "type": "intercept",
     "location": "Tehran",
@@ -243533,6 +243597,36 @@
         "thumbnail": "https://cdn4.telesco.pe/file/Ri0UpMr8UE_FEfzJ2jVRiMAzeBozw6b8WGjXSZ9EAtUsb4hWLaHEI_iyqjs-MtCiFD-u4IxSCMl8ISQVuRNknE8wUC6T8Clb-zHuJRpUXhESFOXnnuClCyYIeENw9M7XA0FTsfc0twxa5jR5rfr3nw5MCPALn7LH58NLqncYOMZqYyapZwZQLhS85cnLGwI13iRtM869L73K2__Ea502lVuULeNvwJWvxSwh0lqaOI4WcbVOmGaEvwTmjYymmQ7nIdMne7kM4JDRdH0XSHAyFoHCzqYb--BbXBfqJj9x0uI9-YXtEs1Vo97g7fdb9yfD5K-7inuEIeS8b-KeMCxSOQ"
       }
     ],
+    "verified": false
+  },
+  {
+    "id": 1795938185919,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-11-28",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "— Jinn, occult practices and intelligence operations: A subject that should not be reduced to ridicule (1/2)In a recent statement, the respected scholar Hujjat al-Islam Massoud Aali said: \"The Jews are masters at using jinn.” He explained that the assassinations of certain military commanders were n...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1795938210571,
+    "type": "missile",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-11-28",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔊 Araghchi pays tribute to Iranian navy📌 Tehran, IRNA — Foreign Minister Abbas Araghchi has praised the Iranian Navy for its sacrifices and key role in safeguarding the country’s sovereignty and maritime interests, saying Iranian sailors defend the country wherever its national flag flies, not jus...",
+    "media": [],
     "verified": false
   },
   {

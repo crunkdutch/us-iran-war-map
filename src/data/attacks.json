@@ -188648,6 +188648,43 @@
     "media": []
   },
   {
+    "id": 491806578,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-25",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Riyadh, Yemen: Statement issued Yemeni Armed ForcesIn Name",
+    "location": "Riyadh, Yemen",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Statement issued by the Yemeni Armed ForcesIn the Name of Allah, the Most Compassionate, the Most MercifulAllah the Almighty says: “So whoever transgresses against you, then transgress against him in the same manner as he transgressed against you.” Allah Almighty is Truthful As part of the response to the Saudi aggression against our country, and in retaliation for its brutal crimes against our people and its targeting of power stations and civilian infrastructure in the capital, Sana’a, and a n",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/NM2J9IDx0AKT0e6aWK5WgemKk6H3lUcVc5ycsZTMCU8Yu-effHc9o9Fk2yqLualK81lFDQPNBjmXtet_6YJhwK7qZThiq_iO22DHBm5g-pP0R_3V9u2YngYE95hs2lS1AOpmzT85HL1TRuhzOKzhHs02LvaCdWe7fpWadsSFIzJoF8RyE1b2H8XUkSFilKTNspC1QauDdFqqq7fkQ7XJTApVk1IzPbGSf2SORSLCoZEaR6EaHe8W6wor8rVbl-t-VBnJuCfWWQXat7TG6dTPrs0EVo77sh7vkUzZGI8B9F0Ag4GtCTd_nDp_Pey966ue3Tj36AUeEQFv_dAk44t_7A.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 491641730,
     "type": "intercept",
     "status": "confirmed",
@@ -189243,6 +189280,70 @@
         "thumbnail": "https://cdn4.telesco.pe/file/Ri0UpMr8UE_FEfzJ2jVRiMAzeBozw6b8WGjXSZ9EAtUsb4hWLaHEI_iyqjs-MtCiFD-u4IxSCMl8ISQVuRNknE8wUC6T8Clb-zHuJRpUXhESFOXnnuClCyYIeENw9M7XA0FTsfc0twxa5jR5rfr3nw5MCPALn7LH58NLqncYOMZqYyapZwZQLhS85cnLGwI13iRtM869L73K2__Ea502lVuULeNvwJWvxSwh0lqaOI4WcbVOmGaEvwTmjYymmQ7nIdMne7kM4JDRdH0XSHAyFoHCzqYb--BbXBfqJj9x0uI9-YXtEs1Vo97g7fdb9yfD5K-7inuEIeS8b-KeMCxSOQ"
       }
     ]
+  },
+  {
+    "id": 491796245,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-11-28",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Naval Operation — Tehran, Strait of Hormuz, Persian Gulf: tanker catches fire east Strait Hormuz",
+    "location": "Tehran, Strait of Hormuz, Persian Gulf",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🖥 Oil tanker catches fire east of Strait of Hormuz as two others reroute📌 Tehran, IRNA — The Army Navy’s Public Relations has announced that a violating oil tanker caught fire east of the Strait of Hormuz after hitting a naval mine.At 23:00 on Sunday, three violating oil tankers with their identification and navigation systems turned off entered the prohibited zone east of the Strait of Hormuz, where one collided with a sea mine, caught fire, and came to a halt.​Following this incident, the tw",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 491801411,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-11-28",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Missile Strike — Tehran, Gilan, Strait of Hormuz: Araghchi pays tribute Iranian navy Tehran",
+    "location": "Tehran, Gilan, Strait of Hormuz, Persian Gulf",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔊 Araghchi pays tribute to Iranian navy📌 Tehran, IRNA — Foreign Minister Abbas Araghchi has praised the Iranian Navy for its sacrifices and key role in safeguarding the country’s sovereignty and maritime interests, saying Iranian sailors defend the country wherever its national flag flies, not just near its borders.In a message issued on Saturday to mark Navy Day, Araghchi paid tribute to the sacrifices and dedication of Iranian naval forces, recalling the legacy of the sailors aboard the Payk",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   },
   {
     "id": 491785916,
