@@ -241740,6 +241740,26 @@
     "verified": false
   },
   {
+    "id": 1795945411766,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-11-22",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔻 In photos: Tehran hosts protest performance condemning Minab school attack📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/Go7XGgVv0wGR3MzelbFMdNbD4-KhFUh80VpVQBVrYtt0bcrIKGRiV_ej8CVooSfYxteDLT_G5w5BUJ3F_sZtVu6ppwHQPme0yv9BgC2bCr0OoKamLXO1s-zQ8PZ96NrN4f13H-QaQQqKqH8ycjwhLOlMuRrmffiYGTaKJrdkhHurYW4r6VrS1pkqngwG5OtsfYhFpBmXpjDKDbgB5ylejp4SfnJnARbmMTbKM9sRsS3wpcn3IQKavASv0ZmKhhmo_QEkAFi6i_QgYcf8UpAMmjkUB5DJM7UKbZGQTlKusud8QcD-_e79gmZopvM-xaLc66EU0q97Dgt66MmqhiKQ7g.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1795411107300,
     "type": "drone",
     "location": "Sanaa",
@@ -243630,6 +243650,96 @@
     "verified": false
   },
   {
+    "id": 1795945399641,
+    "type": "missile",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-11-28",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🌍 Iranian navy commander says maritime blockade has been broken📌 Tehran, IRNA – Iranian Navy Commander Rear Admiral Shahram Irani says that the maritime blockade has been broken and that the process would end in victory, stressing that the term blockade must be permanently removed from the vocabul...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1795945422547,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-11-28",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🌍 Iran and India stress expansion of cinematic and cultural cooperation📌 Tehran, IRNA — Vishwesh Negi, India's Ambassador in Tehran, and Raed Faridzadeh, Head of the Iranian Organization of Cinema and Audiovisual Affairs, discussed avenues for strengthening bilateral cultural interactions and expa...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1795945367372,
+    "type": "naval",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-11-28",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🌍 Iranian Navy commanders renew allegiance to Imam Khomeini, martyrs📌 Tehran, IRNA — Navy commanders and personnel have renewed their pledge of allegiance to the ideals of the late founder of the Islamic Republic, Imam Khomeini, and the martyrs at his mausoleum in southern Tehran.The ceremony was ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1795945378836,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-11-28",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🌍 US blockade of Iranian ports constitutes war crime: Arab analyst📌 Tehran, IRNA — An Arab analyst has described the US war-mongering, sanctions, and blockade of Iranian ports as war crimes, stressing that Iran’s efforts to break the blockade are part of its legitimate right to self-defense.In an ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1795945399909,
+    "type": "airstrike",
+    "location": "West Bank",
+    "coordinates": [
+      31.8,
+      35.3
+    ],
+    "date": "2026-11-28",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "In the Name of Allah, the Most Gracious, the Most MercifulPress StatementOn the International Day of Solidarity with the Palestinian People: We call for pressure to be exerted on the occupation to halt its aggression, for its terrorism against our people in the Gaza Strip, the West Bank, and occupie...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1795945359563,
+    "type": "airstrike",
+    "location": "Jeddah",
+    "coordinates": [
+      21.5433,
+      39.1728
+    ],
+    "date": "2026-11-28",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "The Armed Forces announce that Jeddah Port and all ports of the Saudi enemy along the Red Sea coast will be targets of our forces in response to the Saudi enemy’s targeting of Ras Isa Port.We warn employees, workers, and those present in their vicinity to evacuate them immediately and stay away from...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1795930999320,
     "type": "intercept",
     "location": "Kerman",
@@ -243641,6 +243751,21 @@
     "source": "Ansar Allah",
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "🟡Current Updates: November 29, 2026🇾🇪 YemenSaudi Arabia renewed its aggression against the capital, Sanaa, striking the residential Al-Rawda neighbourhood on Palestine Street in Bani Al-Harith district. A civilian’s house was damaged in the attack. Saudi warplanes also carried out a second airstr...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1795945404220,
+    "type": "airstrike",
+    "location": "Bahrain",
+    "coordinates": [
+      26,
+      50.5
+    ],
+    "date": "2026-11-29",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "— We are issuing an urgent call to the resistance community and all freedom-loving people to raise their voices in defence of the oppressed Shia communities in Bahrain and Azerbaijan.#BahrainShia#AzerbaijanShia▪️@enemywatch",
     "media": [],
     "verified": false
   },
