@@ -189474,6 +189474,98 @@
     "media": []
   },
   {
+    "id": 491827256,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-29",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Jeddah, Red Sea, Yemen: Yemens armed forces declare Jeddah Saudi",
+    "location": "Jeddah, Red Sea, Yemen",
+    "coordinates": [
+      21.5433,
+      39.1728
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemen’s armed forces declare Jeddah and all Saudi ports on the Red Sea coast military targets:The armed forces announce that Jeddah Port and all Saudi enemy ports along the Red Sea coast will be targets of their forces, in response to the Saudi enemy’s attack on Ras Isa Port.They warn all employees, workers and individuals in the vicinity to evacuate the ports immediately and stay away from them. They also call on all shipping companies to immediately withdraw their vessels from thes",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/mqCMnj5_5hUYwfiy67XWwGxpcwCES95nrTS5k-Ojrts7_OXhJIFwVINO3KBPm9zzuKepR5dMOWKcu5SnJDLU09pGpEI_AL7Ub2AmxJDZMsLSCgiqutt70E5OxC1L6cUFaya-JquVMvJQuyK2qvhbnIO71ckrc6YmzZxmsDsObSuSwdFyTH3iBksnw1SR6qrTzqdTdHEsa-J-xAgucLf-PvEwuDmAxgIrDCgBiu38eNPE3Tf4ehckORsvbpv59z_Mt3EKjIg1qeqa7xkIYbKui9jVclTdt3qBeLoRmIFO2wdeCUbDhlJbW1Tz_vksdIWv1dyPPq3md5fzt0U1kLnhqw.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/HzjOjFXCtL5TswyajWOJYcWgA-tfi3kHNTS25TTovI1UIxrOpdA0cvdSJd-z6G6kEtENeof6IFs7hfWlb0jlCicfS--I6E1JpkAbEl3c42yP7At8xVH0raHnJsXxlVWatfyAQ4_ZeCp5Nvx8ctva9ST__Znx0rofOr5vkZcR9_B0bo778qvkVemqtw4gB4Rm0Otc0vCWPMT0wLG8E8xt8cbwKBc5zLReVCOpkS1kTAK18hd_7UgbfODHQOveSVtr9pAG90dHqginPu9zTiMZ5PEQNYSJVayvMawIxibPUIpSldYOFDaoEAXt4Q6Y6H9AFPLOWLUNApzp7kuehxNPOA.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/Vh7-L8vOWYeqlFRAQXYTLhTaE_HU-agmoYHCmyXHGLMMCgvGUNw9NnYUrvLhlor8A0rLHG0q-uHrng9vOV09zay6DKK-DhhA5s-KWcwaKH0suLtgCH-YrMdxdfiUmCCTdTAYWnDyFRTC3XTUOnxKoLw6cjNO6CJRfYx7ahgQlWJGCZ9WC5W1_ZAS-wKMbCIj3a5Um16sYf4ZtwTOv-w2ygyKK6ykKUs3Az7IGrQiWa8tnXWsHpRSIxn9PGziFVmrTAp5mC79rXXCgzG6wvbVfRE7E3Di3HMYQc4un0HQLXsNow0_Vly2HaXhNB3N51x8i-CJiMJln9Uxzleg3w1LtA.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/NgzPLVUQMG75izJ9tPu1OcAzRyO03fQt-gkAzsotEa19hvShmmdNWGTTb4ebzzwjX1Ldsv0XGXtAgo1GpznJC7paKRBdyrKG0l2nKpluNJoYi74tUngBXlsl-Rx_0ZMK40mHRNk9ZXYa9YUf5jrdvCamoCjz4GfhARoj4ADTTA0C_Jf0YeL3A3kIc1NWMjs9enQp4iP4Z7dzfuEm9neZCTOiMiv3w_9ADkxoKflaKqnVz8sd6PlIXGgFJZYZB1PUN6RScpsnSYTF76qaa1pEfOVPB4G4URrjGaEoL7VAYONEjw8Csp9MMlpImRjtFgt3bMZxcJHr45TUWt-CJoiLgQ.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 491832428,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-11-29",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Strait of Hormuz: noncompliant tankers explode southern Strait Hormuz",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Two non-compliant oil tankers explode in southern Strait of Hormuz route:IRGC Navy Public Relations Office:From the early hours of this morning, two non-compliant oil tankers, disregarding maritime regulations and warnings, were travelling along the unauthorised and fabricated southern route through the Strait of Hormuz when they struck naval mines, triggering powerful explosions and intense fires.One of the vessels was a super tanker carrying more than two million barrels of crude oil. I",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn1.telesco.pe/file/f1f7d82dc0.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn1.telesco.pe/file/tEyIOjnl4g6WnlkqB9CEbn9LF_3XXEWLMDhMMLi34b77iSugnrQgV6D_SjwGWm4uclbqJFGT7j0ViZSFssMmAZsCDSZku3nPly5u2vw2y8YXd6lNl23T68BMcx3pXvN-utEalm2u4Qd0WAnIBbqo2eSX4BeRqJvssl06eSaO76onekfb82QP4SMgDiWcJMelpRPWYusmjEImTbqbkAW5ldoGGbcrg2jT3O_bSPZT_b8E4WRVWtIWoFTzIs8Mg18zcXVemF8HNh4ucKlqz2DT73uusu_IpohROPTBqzmlmsN9P-aUg10fMil0q2075plDlHTwESz1tb1TAJd3qyLNdQ"
+      },
+      {
+        "url": "https://t.me/enemywatch/65159",
+        "type": "video",
+        "thumbnail": "https://cdn1.telesco.pe/file/tEyIOjnl4g6WnlkqB9CEbn9LF_3XXEWLMDhMMLi34b77iSugnrQgV6D_SjwGWm4uclbqJFGT7j0ViZSFssMmAZsCDSZku3nPly5u2vw2y8YXd6lNl23T68BMcx3pXvN-utEalm2u4Qd0WAnIBbqo2eSX4BeRqJvssl06eSaO76onekfb82QP4SMgDiWcJMelpRPWYusmjEImTbqbkAW5ldoGGbcrg2jT3O_bSPZT_b8E4WRVWtIWoFTzIs8Mg18zcXVemF8HNh4ucKlqz2DT73uusu_IpohROPTBqzmlmsN9P-aUg10fMil0q2075plDlHTwESz1tb1TAJd3qyLNdQ"
+      }
+    ]
+  },
+  {
     "id": 480276116,
     "type": "airstrike",
     "status": "confirmed",
