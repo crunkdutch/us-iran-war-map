@@ -189704,6 +189704,38 @@
     "media": []
   },
   {
+    "id": 491858303,
+    "type": "cyber",
+    "status": "confirmed",
+    "date": "2026-11-29",
+    "time": "TBD",
+    "title": "Unknown Cyber Attack — Tehran, Strait of Hormuz, Qatar: Irans twoday proposal remains table Araghchi",
+    "location": "Tehran, Strait of Hormuz, Qatar",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔊 Iran’s two-day proposal remains on table: Araghchi📌 Tehran, IRNA - Foreign Minister Abbas Araghchi says Iran’s two-day proposal remains on the table, describing it as a “reasonable and balanced” plan that could reopen the Strait of Hormuz within a short timeframe if Tehran’s conditions are met.Speaking to reporters on the sidelines of a ceremony marking the 41st anniversary of ECO Day in Tehran on Sunday, Araghchi told IRNA that the proposal includes “both our demands and expectations” and t",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 480276116,
     "type": "airstrike",
     "status": "confirmed",
