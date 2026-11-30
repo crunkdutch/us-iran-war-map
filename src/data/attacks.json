@@ -189901,6 +189901,43 @@
     "media": []
   },
   {
+    "id": 491889386,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-11-29",
+    "time": "TBD",
+    "title": "Ansar Allah Drone Strike — Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:By the grace of Allah, our armed forces successfully shot down a Saudi enemy ScanEagle reconnaissance drone while it was conducting hostile activities in the skies over Al-Jawf Governorate. The drone was brought down using an appropriate weapon.This marks the ninth ScanEagle drone of this type shot down by our armed forces since the beginning of the escalation.❤ @enemywatch🔻🇵🇸",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/UsJuaSu5u_3iiifIf_-TLzC3N8y4oZZBPglaTsLzz2xqvfJeSONQ4oTk3Vmv8FhbRgKpAGAax_o3ObW_r7q6l9qf16_w7bFt2U4BeaeEQLs54iEPdUGd_ykf_keJ7IQvSBeaOr9ijib00jcnaXPOJJrYde304AqWOjlpZUo0_UZYggqIN0rDZLFjJOXG7n8zjJh0HZ3o51ZjBHl3bAPi3b453ULDawa7PBZ9YSLoYQ_Wghos-h8gwrfjg57WIp0IuolLxpwv7uDciX8nrZV7TFZ-fWtrcPxs4WiPgy487rIqW5zOaxc_gA51v-23_1TTOl6KqFDepNsw8911uceiDA.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 480276116,
     "type": "airstrike",
     "status": "confirmed",
