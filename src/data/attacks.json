@@ -187740,6 +187740,43 @@
     "media": []
   },
   {
+    "id": 491920505,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-11-23",
+    "time": "TBD",
+    "title": "Ansar Allah Drone Strike — Yemen: Yemeni Armed Forces spokesperson Brig Yahya",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces' spokesperson | Brig. Gen. Yahya Saree: Our armed forces, by the grace of God, successfully shot down a Saudi enemy Wing Loong II armed reconnaissance drone while it was carrying out hostile operations in the airspace over the coastal areas of Lahj Governorate. The drone was brought down using an appropriate weapon.This is the eleventh drone of this type to have been shot down since the beginning of the escalation.🚩@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/QF57CbNv79SReO7WrkUlJlwm8DsWjPjMfK-6ZQatgsxSCep-bN4XJ06wnfGlfv2ys5GC6sBhyIERNIz-ugcCEuMg6B9XX4GJdQvB5Pw5U0HBZF8n2Eiwe_YWLx2dITZxhfsPjQxE6HYGlrevfmY74Z6pNPsdFlDC_1HUffB_bBd-7-d0g3VF4k5TDWxlRD1MhhzJ6tn8UzMuFDidY4VTMHL9608AjdQ77OZtjsCqxbQQiQ5rCEzuI1HCzRgowK-zyIQ83V1JShP6gmr8e0tME7Al3pN60WnOEYyD33OXG1HPFoJU50OAuzgwSjf9fcEtkfuClq_Vza8_T06S5xr3OA.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 491401466,
     "type": "naval",
     "status": "confirmed",
@@ -190103,6 +190140,38 @@
       "other": 0
     },
     "description": "📡 Iran’s security chief warns of ‘greatest economic crisis of the century’ if US resumes war📌 Tehran, IRNA — Secretary of the Supreme National Security Council (SNSC) Major General Mohsen Rezaei has issued yet another blunt warning to the United States, pledging that Iran would trigger “the greatest economic crisis of the century” if President Donald Trump restarts a war with the Islamic Republic.“The heart of the US economy is now right under our feet,” Rezaei said in an interview with CNN th",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 491925695,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-30",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Tehran, Strait of Hormuz, Israel: IRGC says military bases region have",
+    "location": "Tehran, Strait of Hormuz, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⚡️ IRGC says US military bases in region have been rendered unusable📌 Tehran, IRNA – Islamic Revolution Guards Corps (IRGC) spokesperson Brigadier General Hossein Mohebi says Iran’s decisive strikes have rendered US military bases across the region unusable, forcing Washington to relocate its forces to more distant facilities and reduce its military presence in the region to a minimum.Speaking at a meeting of the country’s virtual-space media headquarters on Monday, Mohebi said the enemy has su",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
