@@ -244241,6 +244241,41 @@
     "verified": false
   },
   {
+    "id": 1796039299056,
+    "type": "airstrike",
+    "location": "Taba",
+    "coordinates": [
+      29.4915,
+      34.8954
+    ],
+    "date": "2026-11-29",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Office of the Supreme Leader Imam Mujtaba Khamenei to be established within the Ministry of Intelligence:During its review of the bill to amend the law establishing the Ministry of Intelligence and the legislation governing the qualifications for appointing the Minister of Intelligence, the I...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/rhKNehWFFinZxvJMHt3XEIwpcU7qyuw_g-oUPUfda8VlnUuy0GyLi2E4GSxvo8vbseMt2uTbgVQfG5DkbCg4ytRolTrwAiw5Ch-o6bk7SsmE4fDDBFTL9UFuWyY_8BEZPh2P7_ZYyoF2FmsMn96MW2ath7-TiME6oijsePL3AWkLz0ik3K4CztcYZ6ESxNGro0fHahN4i-umbAZL37GlnsGzUXU5iDzBTxeKonK-dLeaCx0g7QE9bxhQDDBby_uUklCaA_lBraZSWa78ML5Chv9GsLgN33Af3meqZeCSJZYmqc7rtXqm7vxTV9I8yS4YP3eyMDSfdKdozIyK1y5MmQ.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796039221200,
+    "type": "airstrike",
+    "location": "Oman",
+    "coordinates": [
+      21.5,
+      57
+    ],
+    "date": "2026-11-29",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 🇮🇷 🇮🇷 | Message from Imam Mujtaba Husayni Khamenei (H) on the auspicious birth anniversary of Hazrat Fatima al-Zahra (S): (1/3):First and foremost, I extend my congratulations and felicitations to the dear people of Iran and to all her devotees and followers throughout the world, particular...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796032088364,
     "type": "drone",
     "location": "Tehran",
@@ -244252,6 +244287,21 @@
     "source": "Telegram (irna_en)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "⚡️ Kuwait drone attack ‘a false-flag operation’ directed against Iran: Baqaei📌 Tehran, IRNA – Foreign Ministry spokesperson Esmaeil Baqaei has strongly rejected Iran’s alleged involvement in a drone attack in Kuwait last week, describing the incident as a “false-flag operation” aimed at implicating...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796039275802,
+    "type": "naval",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-11-30",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📡 Iran’s security chief warns of ‘greatest economic crisis of the century’ if US resumes war📌 Tehran, IRNA — Secretary of the Supreme National Security Council (SNSC) Major General Mohsen Rezaei has issued yet another blunt warning to the United States, pledging that Iran would trigger “the greate...",
     "media": [],
     "verified": false
   },

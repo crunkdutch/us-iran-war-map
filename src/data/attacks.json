@@ -190076,6 +190076,38 @@
     "media": []
   },
   {
+    "id": 491915316,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-11-30",
+    "time": "TBD",
+    "title": "Unknown Naval Operation — Tehran: Irans security chief warns greatest economic",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📡 Iran’s security chief warns of ‘greatest economic crisis of the century’ if US resumes war📌 Tehran, IRNA — Secretary of the Supreme National Security Council (SNSC) Major General Mohsen Rezaei has issued yet another blunt warning to the United States, pledging that Iran would trigger “the greatest economic crisis of the century” if President Donald Trump restarts a war with the Islamic Republic.“The heart of the US economy is now right under our feet,” Rezaei said in an interview with CNN th",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 480276116,
     "type": "airstrike",
     "status": "confirmed",
