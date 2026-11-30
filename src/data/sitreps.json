@@ -241248,6 +241248,51 @@
     "verified": false
   },
   {
+    "id": 1796032096277,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-11-21",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "Statement Issued by Hezbollah on the Occasion of the 83rd Anniversary of Independence Day:The independence whose eighty-third anniversary the Lebanese are commemorating today is surrounded by dangers and threats from every direction, threatening its very existence and meaning. This requires all Leba...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796032013701,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-11-21",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media Hebrew i24NEWS Channel: – Two years after the ceasefire, the settlements in northern “Israel” are still far from returning to normal life. – In Metula, only around 1,000 residents have returned, while approximately half of the residents have…",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796032047972,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-11-21",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media \"Israel Hayom\" Hebrew newspaper – Eyal Zisser: – Someone in the government that sent soldiers to the northern border fell asleep while on guard duty, forgetting – or failing to decide – what the objective and purpose are behind the “Israeli”…",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1795338887031,
     "type": "airstrike",
     "location": "Tabriz",
@@ -244172,6 +244217,41 @@
     "source": "Telegram (irna_en)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "📡 Iranian athlete grabs second gold at World Mas-Wrestling Championships📌 Tehran, IRNA — Reza Gheytasi has secured the gold medal in the heavyweight category at the eighth World Mas-Wrestling Championships, overcoming two Russian rivals in the semifinal and final bouts.At the eighth edition of the...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796032046321,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-11-29",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Assassination attempt against Sunni Friday Prayer Leader in Khash foiled:Molavi Abdol Sattar Hosseinzahi, the Sunni Friday Prayer Leader of Khash County, was targeted in a terrorist assassination attempt and wounded by gunfire. Fortunately, his condition is improving. Attacks on Sunni religio...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/FzXEys_gjf_6YdLxRcfElMDXxbIPxIM24UivPrpknPndcyjRmCMgdkT3Z9CwumCFHcqqLikbsU-zgMjOiV6qcVCn9ojoCeDh7RBn9BW52CXoq0E7flRM10Ij8EhPYOsAOQcITO17vF4722zLSupsxDHoFyQ7U-6iQ9M1HS_p4GtwJJJXj0wa22UQa_LZ9CfM5ePYsAy5mIDvFuROaZ9phNHvjUFlsObyD7D5NIgcdesQZmn6GzaigClsocQmkFvczVuntrCQ3SvsZDc1aR0lLK3jGV_g5cZxUb1T5tdrO4b8xxrvMDTr-43NeWOHal-ke3YO8ASGzp_EMtMhmX8joA.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796032088364,
+    "type": "drone",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-11-30",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "⚡️ Kuwait drone attack ‘a false-flag operation’ directed against Iran: Baqaei📌 Tehran, IRNA – Foreign Ministry spokesperson Esmaeil Baqaei has strongly rejected Iran’s alleged involvement in a drone attack in Kuwait last week, describing the incident as a “false-flag operation” aimed at implicating...",
     "media": [],
     "verified": false
   },
