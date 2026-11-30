@@ -187777,6 +187777,144 @@
     ]
   },
   {
+    "id": 491930886,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-11-23",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Strait of Hormuz: Missiles currently being fired violating ships",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 🚢🚢 | Missiles are currently being fired at violating ships in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 491936078,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-23",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Yemen: Yemeni Armed Forces spokesperson Brig Yahya",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 15
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces' spokesperson | Brig. Gen. Yahya Saree: At 11:36 AM, a Saudi F-15 fighter formation took off from Khamis Mushait Air Base and headed towards Taiz and Lahj governorates. At 12:40 PM, the formation carried out an attack on several buses and vehicles transporting general cargo in the Ma'abq area of Al-Maqatirah District, conducting eight airstrikes using American-made GBU-49 and GBU-12 bombs.The attack constituted a brutal massacre, leaving dozens of civilians martyr",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/FPqaAR66b_F8cmLkp8uL-0mcxck5yHcKcfyZfjujbZRXFVmhjgpyL-8ewFpj5tCjd2ZW0clvQ8Zt2eHFJYoxxTsJj1R9lRw3BdU5D-G3rWKfdw4j8Eb1FYPqEsJ6M13kvPDgF2WRZXMW5qkXviFI9wkILqnNMLpeXjsRBx-2qV6W-STgDH8-rwSPgfVcXw7YmIJbgcXH3QW6efKsZrqBry8fae6BPZGMrTeIofoA6CaIcgnTk2EwQ-FUAaq09kEftoctERR9lTi30KaQ0M_VmALXNnOK_b6lnbPiCzgPgOJ8npTsz4kLjCKxGf0EvlRnvUuuGa0poD6gHjnexJFWKw.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 491941271,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-23",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Iraq: IraqiResistance Islamic Resistance Movement Harakat alNujaba",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇶 | #IraqiResistance | Islamic Resistance Movement Harakat al-Nujaba Executive Council:In the Name of Allah, the Most Compassionate, the Most Merciful.“And never will Allah grant the disbelievers a way over the believers.” (The Almighty Allah has spoken the truth.)We are following with grave concern and strong condemnation the circulating reports regarding international efforts and pressures aimed at transferring the administration of the shrine of the righteous servant Ezra (Prophet Uzair, p",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/qlfbC8kj63kYHsOpnlWelox4kwf1NTKaULWlLS_I_XEAAuTOhhLn1zJZ3ViP4tZkIg2mMtG5FeAS9U3mVTAE1DcyFlkGQ2cOIfp-ZjPKMG2DTydsg3UuVM7R47BbP4YM9EQEbvXUYHih7afixYZLopbVL7ssEK_yEOy6NZbtqBZF4yWo4OeXPbqBklzZ3wIK-uGrUOzoRBfzPdwZOy40_Ze68OWixuAXA_a2dl6tZqamnunNqpXICEllsiyCKm2rKGBo09Mtc4uzLUfEK4VBF3nmpQKLEBCwv0qk164yM9Wct5tbtukaor1qhBO8ce_7G9nImy1QLNpLWmCxfAL0ug.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 491946465,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-23",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Lebanon, Syria, Oman: Today commemorate demise anniversary Hadhrat alBaneen",
+    "location": "Lebanon, Syria, Oman, Iraq",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🏴 | Today, we commemorate the demise anniversary of Hadhrat Umm al-Baneen (S), the noble wife of Imam Ali (A), who bore him four sons. The eldest of them was Abul-Fadhlil Abbas (A), along with his brothers, who all sacrificed their lives in the name of Allah during the Battle of Karbala.The status of Hadhrat Umm al-Baneen (S) is elevated due to her outstanding virtues, which made her highly honored among Ahl al-Bayt (A) after Sayyidah Fatima Zahra (S). She is an icon and a role model for the ma",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 491401466,
     "type": "naval",
     "status": "confirmed",
@@ -190175,6 +190313,86 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 491951660,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-11-30",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Saudi airstrikes target civilian sites across Yemen with 90 airstrikes and missile attacks in 24 hoursOver the past 24 hours, Saudi warplanes carried out 90 airstrikes and missile attacks targeting civilian infrastructure in the capital, Sana’a, and the governorates of Taiz, Lahj, Saada, Ibb, Amran, Hajjah and Al-Dhale. The attacks were conducted using F-15 and Typhoon aircraft launched from Khamis Mushait and Taif airba",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/EZPAcXqaq3oH4795_qg6oPXL8MD9QnTCcZyLwBP6jILuCZV5AdkOUMQR-SybmB7ts1DJoFI1mjJJta4wvfqdczKSSoe6Psq14L7JJ27Q5wHtiVqsobtO_lEccEceCCD70nxmYSMdf04NoSWdrNpy-CLgVDnF5wFjm27bdsmxoZcGUzVuUKntRtanQ8_XPv1gcp-O4BHUzglEBoyd99uVpod1IlecXiEBon11LPEhU3Vh2Nf3B2BuWEAlTokWHzDjbiEUZnJ8rp9fv7cjRcmtHu6shhz5hLHWDEA-mLaQTbgRc3hbPIZnK7Pq3IQJ8wd02s0tAmd-6ba7vRbjH07FtQ.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 491956856,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-11-30",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Strait of Hormuz, Oman: Iran launched least antiship missiles into",
+    "location": "Strait of Hormuz, Oman",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "— 🇺🇸/🇮🇷 NEW: Iran has launched at least 9 anti-ship missiles into the Strait of Hormuz over the past few hoursSeveral ships have been directly hit, including in the U.S.-backed ‘Omani corridor’, which has been increasingly targeted over the past weeks.@Middle_East_Spectator",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/0703778239.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/Ey8FiwQ858Rscq5hYr0GmK6VDzdOJwKOb4IWMl0IXn7rnvWBvesIEAEFossc-t0yJNcFpbDQvGXdJrkLZo-er17JFD7X1pW6cRS4-IGKepKEAW7Q5Rqbuu1zdg5CyKdUFPbw4f6K-MFCsKSutckeLagA4wzA_EqC5gYuckVStVkh7qvZaYbF-UwPpsGO-2VcVNtUYKaUWDWtPp-jZPv8mFEW47m2xGzLN0Kcqr0h93oC1a8XaRqlDFwS2gFiAdPVVSLeiU0xYp19z0jthkhEh_zUAO_5uiongPIXLBi79oNfGphLMv18kXwqayYSGnQubgtaWiL1vBHV_Fc864J6kw"
+      },
+      {
+        "url": "https://t.me/enemywatch/65194",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/Ey8FiwQ858Rscq5hYr0GmK6VDzdOJwKOb4IWMl0IXn7rnvWBvesIEAEFossc-t0yJNcFpbDQvGXdJrkLZo-er17JFD7X1pW6cRS4-IGKepKEAW7Q5Rqbuu1zdg5CyKdUFPbw4f6K-MFCsKSutckeLagA4wzA_EqC5gYuckVStVkh7qvZaYbF-UwPpsGO-2VcVNtUYKaUWDWtPp-jZPv8mFEW47m2xGzLN0Kcqr0h93oC1a8XaRqlDFwS2gFiAdPVVSLeiU0xYp19z0jthkhEh_zUAO_5uiongPIXLBi79oNfGphLMv18kXwqayYSGnQubgtaWiL1vBHV_Fc864J6kw"
+      }
+    ]
   },
   {
     "id": 480276116,
