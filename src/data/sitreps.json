@@ -244074,6 +244074,41 @@
     "verified": false
   },
   {
+    "id": 1796017648672,
+    "type": "intercept",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-11-29",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Current Updates: November 29-30, 2026🇾🇪 YemenSaudi Arabia continued its attacks across Yemen. On November 29, Saudi artillery shelled the Shada border district west of Saada Governorate. Saudi airstrikes also targeted Ras Isa port in Al-Hudaydah and residential homes in the Al-Hatash area of Sa...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796017643739,
+    "type": "airstrike",
+    "location": "Taba",
+    "coordinates": [
+      29.4915,
+      34.8954
+    ],
+    "date": "2026-11-29",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | The high-ranking jurist (faqih), His Eminence Ayatollah Seyyed Mohammad-Ali Faqihi (may his blessings continue) Certificate of Ijtihad and Marja'iyyat (Religious Authority) His Eminence Grand Ayatollah Seyyed Mojtaba Hosseini Khamenei (may his shadow extend)In the Name of the Most HighGiven t...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/UdbK05UIH3jG-xX_KEsDP4FTiOxnwi4ew_e67P1EqjoAdzh44ypu85UutO-OFtyn-HYT7n2skJx4m7GsBPiPE83HE_4jFAtCjX1PgUI1xjR2wFPicRTmcoTOgy5xpm4ki83Ws1zpSHCumhHgEEpn85kpoSjA5OxtIZ_kUMsliBNAJq02BYiU1EB7WfvfK6_oREh2OukVJ8eGlQIwc1DYJzXpCl6dSgKxHtb74DOwHeKXO9KudnssG-aBbXW0NeyT5h5cDafBXvnuyDjHXvaOQRynG3OytzGYRRBXiwDi8w9XryQLckyqs1hII3KejOSDd5jCdEFSUtfK0WMQqM5ZuA.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",
