@@ -190320,6 +190320,43 @@
     ]
   },
   {
+    "id": 492008871,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-29",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Lebanon, Israel: Address Hezbollah Loyalty Resistance Bloc Hussein",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Address by Hezbollah Loyalty to the Resistance Bloc MP Hussein Al-Hajj Hassan at the Sit-in Protesting the Authorities’ Decisions to Refer the Dahr Al-Baydar Case to the Judicial Council:In the Name of Allah, the Most Gracious, the Most Merciful. Praise be to Allah, Lord of the Worlds, and prayers and peace be upon our Master Muhammad and his pure and virtuous Family.Honourable religious scholars, honourable MPs, distinguished attendees, brothers and sisters, families of the martyrs, the wounded",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/HUKvIYM_Slltdws9m54ZskrZSazuw6ZvJWLsSKJHl9PMMuPzGuGfPnu5Rq1LprS4trNiRZBbJx1_YAl56NzaTw9ca_o5cblcf2MBkL5NbuD-L8oD6hQXqWUeqkFWzWtwXtpigr5mRrKcSLw8lX22fLV6wKEXpm2BrpRODBPBPFx0wCHiCZ69dt1I07Y_HKn1KRTaphp38khWoNp_BaxN_MfsGESy5wFJzl8smc8-uCQsfnar8PmRr7OiPO1u0-A6_QGsuWImJHbay8gtDzd3iZ_YfXAox1zB8oC1WIbjhWYdR-9e-VzmWjTGBOznHOcUfN_axBET0PZiyi7D5hMw_w.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 491904941,
     "type": "drone",
     "status": "confirmed",
@@ -190707,5 +190744,37 @@
         "thumbnail": "https://cdn4.telesco.pe/file/on0MoPpSUgvfNKSxRyOpu0qmWofFz8M-IYB5UVYP67VAcDc0CngJAdifJznpF4umkM_lOplbA3WvaSQojQ1r50CnFet3nsd1IbqE90L00jCLKp_28lDvni58aGJSiwAJp7vWo6MNM851EsMP_nLxljQA3XBXk5vJcLKh6cWqO8iv8Ps43M-XyPdbsMPc-WwVLovZULR3S7aZu_XCDAUdEqvOuhbQXBlurKfCGkeFaNw0MZ-tAVaWlTAnSKI0etqKC8ZmFxyacGQWEPyMi8MUWAnXWyl0P0o_EUWT4BplWy9gHGtS-81DhchNfjRhIVI9ewM7HonUaB6oqx17_eR3Sw"
       }
     ]
+  },
+  {
+    "id": 492003665,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-01",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Jask, Sanaa, Strait of Hormuz: Updates December 2026 IranA carrier caught",
+    "location": "Jask, Sanaa, Strait of Hormuz, Yemen, Oman, Israel, Gaza Strip",
+    "coordinates": [
+      25.645,
+      57.7744
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Updates: December 1, 2026🇮🇷 IranA gas carrier caught fire near the Omani coast, with thick smoke rising from the vessel. The IRGC Navy targeted the carrier with missiles for violating maritime traffic regulations in the Strait of Hormuz.Local residents reported seeing four missile launches from Jask toward the Strait of Hormuz.🇾🇪 YemenA Yemeni military source announced that nine Saudi drones launched the previous night had been shot down over Sanaa while attempting to target civilians in ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
