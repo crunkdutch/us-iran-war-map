@@ -188452,6 +188452,171 @@
     ]
   },
   {
+    "id": 492014078,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-11-24",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Tehran, Shiraz, Sanaa: Current Updates November 2324 2026 YemenSaudi",
+    "location": "Tehran, Shiraz, Sanaa, Hodeidah, Gaza City, Lebanon, Yemen, Saudi Arabia, Israel, Gaza Strip",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 59,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 450
+    },
+    "description": "🟡 Current Updates: November 23-24, 2026🇾🇪 YemenSaudi airstrikes across Yemen continued, causing civilian casualties and targeting multiple areas. The Sanaa Health Ministry reported that 12 civilians were killed and 47 wounded in 48 hours of Saudi aggression, including three children among the dead and three children and seven women among the wounded. Since the beginning of the escalation, the ministry’s reported toll has risen to 450 killed and 971 wounded. Saudi warplanes carried out three a",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492019286,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-24",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Sanaa, Yemen: Current Updates November 2324 2026 Yemen",
+    "location": "Sanaa, Yemen",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 59,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Current Updates: November 23-24, 2026 🇾🇪 Yemen Saudi airstrikes across Yemen continued, causing civilian casualties and targeting multiple areas. The Sanaa Health Ministry reported that 12 civilians were killed and 47 wounded in 48 hours of Saudi aggression…",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492024495,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-11-24",
+    "time": "TBD",
+    "title": "Ansar Allah Drone Strike — Yemen: Yemeni Armed Forces spokesperson Brig Yahya",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces' spokesperson | Brig. Gen. Yahya Saree: Our armed forces, by the grace of God, successfully shot down a Saudi enemy Wing Loong II armed reconnaissance drone while it was carrying out hostile operations in the airspace over the coastal areas of Lahj Governorate. The drone was brought down using an appropriate weapon.This is the eleventh drone of this type to have been shot down since the beginning of the escalation.🚩@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/QF57CbNv79SReO7WrkUlJlwm8DsWjPjMfK-6ZQatgsxSCep-bN4XJ06wnfGlfv2ys5GC6sBhyIERNIz-ugcCEuMg6B9XX4GJdQvB5Pw5U0HBZF8n2Eiwe_YWLx2dITZxhfsPjQxE6HYGlrevfmY74Z6pNPsdFlDC_1HUffB_bBd-7-d0g3VF4k5TDWxlRD1MhhzJ6tn8UzMuFDidY4VTMHL9608AjdQ77OZtjsCqxbQQiQ5rCEzuI1HCzRgowK-zyIQ83V1JShP6gmr8e0tME7Al3pN60WnOEYyD33OXG1HPFoJU50OAuzgwSjf9fcEtkfuClq_Vza8_T06S5xr3OA.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 492029705,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-24",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Bahrain: Bahrain administrators religious congregation halls arrested",
+    "location": "Bahrain",
+    "coordinates": [
+      26,
+      50.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇧🇭| Bahrain: Six administrators of religious congregation halls arrested over commemorations of Sayyida Umm al-Banin (S):Bahraini security authorities have arrested six administrators of religious congregation halls (ma’atam), Hussainiyas and mosques in connection with commemorations marking the martyrdom anniversary of Sayyida Umm al-Banin (S). Such conduct has become a recurring pattern during religious occasions.Those arrested include:• Hajji Muhammad Yusuf, head of the Marakh Ma’tam.• Hajj",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492034916,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-11-24",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Strait of Hormuz: Missiles being fired violating vessels Strait",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 🚢🚢 | Missiles are being fired at violating vessels in the Strait of Hormuz, with explosions heard in the area.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 491462600,
     "type": "airstrike",
     "status": "confirmed",
@@ -190776,5 +190941,74 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 492040128,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-01",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Beirut: Hezbollah supporters have blocked roads Beiruts",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇱🇧 | Hezbollah supporters have blocked roads in Beirut’s southern suburbs and across the city in protest against the arrest of a group of resistance fighters. The Lebanese Army fired tear gas at demonstrators on the Beirut airport road, while protesters also blocked the Ring Bridge and brought traffic to a standstill at the Verdun–Ain al-Tineh intersection.🟡@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492045341,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-01",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Saudi airstrikes and missile attacks target civilian sites across Yemen, with 66 strikes in 24 hoursOver the past 24 hours, Saudi warplanes carried out 66 airstrikes and missile attacks targeting civilian sites in the capital, Sana’a, and the governorates of Taiz, Lahj, Saada, Hajjah, Hudaydah, Al-Jawf, Al-Bayda and Al-Dhale. The attacks involved F-15 and Typhoon aircraft launched from Khamis Mushait and Taif airbases, a",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/Xb2gwvYoVjI0Zjp1Xa8Wrc2vYr0mXZhp9yp8N4RMcl1cl9OBmjY7aZL9WZgseq3CvAzUc4BWk9Il4FfHxuErmn4HUEhL2oxj_5OtZXABNRc7ncAMxOVUhb-kAQ5yMkBzXq9RiWm9ehV-GoU4e47YNgcaJEhM_RQK5bRlMY4fSmFOp_qT4RQoIqLWHKboFXEedcC2ZpVvcHsW8v6ZbZaauxrndqP0h-wGggZ7SI1KbqvqEIZsSProHuo0jgs3eX0a7LJ-DLpbCXxRGo6u04PVNxnP_BQXuAjFLvL9p-uCDsUVHRcrZ81od7QRMgAGnMoWie-FXm2sMQm_bNEy7KkuMA.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
