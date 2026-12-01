@@ -190395,6 +190395,43 @@
     ]
   },
   {
+    "id": 491967251,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-11-30",
+    "time": "TBD",
+    "title": "Unknown Naval Operation — Strait of Hormuz: Islamic Revolutionary Guards Corps Early this",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Islamic Revolutionary Guards Corps: Early this morning, two oil tankers involved in the incident exploded after hitting naval mines while attempting to traverse the waters off Musandam and north of Bandar Kharg. With support and air cover from the overstepping U.S. military, these tankers aimed to secretly leave the Strait of Hormuz via an illegal southern route. However, during this passage, they struck naval mines and were engulfed in flames and explosions. 🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/MqNvjiYw57fCB8V_YsC66xQHRZZ-8AP_I3jDDY3fKVG9xagJ4IlYILMSM6dHT5pN4Xli0rf2OnAfUiG4r117njZnnFB0yEMbNBTTUs_jYXBW_wZ6Wih29san1kZo-Ug6Mt2F1KLKARpsVtBDuEfmq1XeoTdt48aXjbvp2jhrGxjraYGcNhz0fS_gx6P6Y21gN6BpejqnoIhW9qoVqETQfaGBQdPGw-6YJr9yTZVcsxBBmRmUmD0zMxJ9oW0_VD09p5F_QAsCBJHSty6jZJ0Kkwo3UplMa_uAPBnIXr_JsEyxiRUPQQvdt0C3iJPLQJBCr2vIPlUAp_uB7_Odr8kpjg.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 480276116,
     "type": "airstrike",
     "status": "confirmed",
@@ -190424,7 +190461,12 @@
     "description": "📄 Iran Expo 2026 to bring together 1,500 foreign traders, business representatives📌 Tehran, IRNA – More than 1,500 foreign traders are expected to attend the eighth Iran Expo, as organizers seek to expand commercial ties and connect Iranian exporters with target markets.Ali Tolouei, executive director of the exhibition, said on Saturday that the event will be held from November 27 to December 1, 2026, across all halls of the Tehran International Exhibition Center.​He said exporters across sect",
     "satelliteImage": null,
     "videoUrl": null,
-    "media": []
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/gzQCWag9ROYzr_4qL_BqFzbmNW9lj5jiG9mhBc7iB9CcMNikX3JYyL5_66U47CNJri6d2L7-mFsvcbxmH3ppEcaleQJM7Iz9otP0FReoS4ge9AbvjeWPo3b4qKhPl3Fylb1cqKlmzUeQbPmk4djhnDkpsfbscnBS356KMxf33lmMgXU140PsByminKdk9DyQdguUnW2Wy48J0bXMjQu7z-QlfKt1FXno3tf0jeP7GS2g2MMqTVCJnlzUYDFZ3IKlhJYkUI9Xo2m3bnyx0Z7l1KwUjLJG5ZWAJH-fCG7GKKowJQ8mA0xKXhNftk8mqrcKMvGVtLKfi35lxkGunGG2Zw.jpg",
+        "type": "photo"
+      }
+    ]
   },
   {
     "id": 491962053,
@@ -190454,6 +190496,70 @@
       "other": 0
     },
     "description": "🟡 Current Updates: November 30 - December 1, 2026🇾🇪 YemenSaudi warplanes carried out airstrikes on four Yemeni districts: Al-Shamayatayn and Al-Mawaset in Taiz Governorate, and Al-Hasha and Qatabah in Al-Dhale Governorate. Further Saudi raids targeted a civilian farm in Al-Qanawis district, Hodeidah, and the Al-Qanawis area was also subjected to renewed attacks.Saudi Arabia carried out repeated raids on Ras al-Ara in Lahij, damaging Ras al-Ara Hospital, injuring one civilian, burning several ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 491972450,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-01",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Lebanon, Israel: Nothing whitewash complicity Israeli atrocities against",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "💬 Nothing can whitewash US complicity in Israeli atrocities against Palestinians: Iran📌 New York, IRNA – Iran’s Ambassador and Chargé d’Affaires to the United Nations in New York, Gholamhossein Darzi, has strongly rejected what he called the United States’ “baseless allegations” against Iran over Israel’s war on Gaza, stressing that no amount of finger-pointing at others can conceal Washington’s complicity in atrocities committed against the Palestinian people.Darzi made the remarks in a lette",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 491977650,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-01",
+    "time": "TBD",
+    "title": "Unknown Naval Operation — Tehran: Scott Bessents posture represents shameful chapter",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔊 Scott Bessent’s posture represents shameful chapter in US’ political morality: Iran📌 Tehran, IRNA – Foreign Ministry spokesperson, Esmaeil Baqaei, says that the US Secretary of the Treasury Scott Bessent’s posture represents a shameful chapter in American political morality.“Scott Bessent’s posture represents a shameful chapter in American political morality. Hitler, too, took satisfaction in the economic hardship inflicted on the British during Germany’s naval blockade. Yet history honored ",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
