@@ -190425,5 +190425,37 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 491962053,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-01",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Sanaa, Hodeidah, Riyadh: Current Updates November December 2026 YemenSaudi",
+    "location": "Sanaa, Hodeidah, Riyadh, Strait of Hormuz, Lebanon, Syria, Yemen, UAE, Saudi Arabia, Israel, Taba",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Current Updates: November 30 - December 1, 2026🇾🇪 YemenSaudi warplanes carried out airstrikes on four Yemeni districts: Al-Shamayatayn and Al-Mawaset in Taiz Governorate, and Al-Hasha and Qatabah in Al-Dhale Governorate. Further Saudi raids targeted a civilian farm in Al-Qanawis district, Hodeidah, and the Al-Qanawis area was also subjected to renewed attacks.Saudi Arabia carried out repeated raids on Ras al-Ara in Lahij, damaging Ras al-Ara Hospital, injuring one civilian, burning several ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]

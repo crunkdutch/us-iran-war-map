@@ -244553,6 +244553,41 @@
     "verified": false
   },
   {
+    "id": 1796104263351,
+    "type": "airstrike",
+    "location": "Kerman",
+    "coordinates": [
+      30.2832,
+      57.0835
+    ],
+    "date": "2026-11-30",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔊 In photos: Inauguration of Iran’s local music festival in Kerman📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/RDmGRYYd4p_6MIjPEbEuC35rWeVM7FqWRkRnAJt_-TcBb5gD_VXGtOHIUuovwdTE7WViY1ZZRD5Y7Cta7ONHEdFa5UbQeJTRUulxqitjWlfgj477_v6kZt25cJpsVifDhC9HLxtS5dtdtfPNt0M47JlRoay1nLNgxMEcqLVucZkALb725Gl8GFyjhHTaGTdOqMJRte9ERsjDqRSuPiAotf3pv0JAaXSgK77tb9Un5k0t-RhL_iV7d7pPuioFkRKVsczZRLozeLGTXad0o7M9ethA3liLGzQO36LTKebCYcjx1KzkcOD5JMm4CBSn74WGgal_g07EW5tw1EF8dSc7Bw.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796104291392,
+    "type": "drone",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-12-01",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Current Updates: November 30 - December 1, 2026🇾🇪 YemenSaudi warplanes carried out airstrikes on four Yemeni districts: Al-Shamayatayn and Al-Mawaset in Taiz Governorate, and Al-Hasha and Qatabah in Al-Dhale Governorate. Further Saudi raids targeted a civilian farm in Al-Qanawis district, Hodei...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",
