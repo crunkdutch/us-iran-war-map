@@ -188415,6 +188415,43 @@
     "media": []
   },
   {
+    "id": 491993256,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-11-24",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Yemen: Yemeni Armed Forces spokesperson Brig Yahya",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces' spokesperson | Brig. Gen. Yahya Saree: The Saudi warplanes carried out 72 airstrikes and missile attacks over the past 24 hours, targeting civilian sites in the capital, Sana’a, and the governorates of Al-Jawf, Taiz, Saada, Hudaydah, Ibb and Lahj.The attacks were carried out by F-15 and Typhoon fighter jets that took off from Khamis Mushait and Taif air bases, alongside missile attacks launched from Najran. The strikes resulted in civilian casualties, including m",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/KnzO4sRpiacgYa9LosHu8BdJd_tLz1d2XhpI-NCDFp2EDFcYJZ6nNIpRBVMEwX6HswbPoUgMH8bVd5RggPZ9_mBY6flEqVkfXHpsJ2F1HL8KAkpbWYiD1USQTDXSv6ijNFtCqei9uL1V1XO6m0LF7AJVNImgDnJinnqmLZ9kLRtVK8DVPnnqCdeettLDlfxjZ1tL2l5jq5tFtyDW4cBG3w8t8GLHrq4U2yJGYju6ImjdYDO4lrA3oDBJhJX4YiYIo2YjeMhGB1NRPcxIpCrA0DRyPLfoj6Q8mdCardhW446yZX5eVqYvFwNpvrRbWGHPTP-ApaP4Kq4N7iIakVeI_Q.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 491462600,
     "type": "airstrike",
     "status": "confirmed",
@@ -190627,5 +190664,48 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 491998460,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-01",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Strait of Hormuz: IRGC Navy Early Tuesday morning third",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "IRGC Navy: Early on Tuesday morning, a third violating oil tanker in the waters north of Musandam, in the southern section of the Strait of Hormuz, was rocked by a powerful explosion and caught fire after striking a naval mine.Since the start of the day, this marks the third oil tanker to hit naval mines and burst into flames while trying to slip covertly through a prohibited route in the Strait of Hormuz.📲 @Irna_en",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/201fd940f5.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/on0MoPpSUgvfNKSxRyOpu0qmWofFz8M-IYB5UVYP67VAcDc0CngJAdifJznpF4umkM_lOplbA3WvaSQojQ1r50CnFet3nsd1IbqE90L00jCLKp_28lDvni58aGJSiwAJp7vWo6MNM851EsMP_nLxljQA3XBXk5vJcLKh6cWqO8iv8Ps43M-XyPdbsMPc-WwVLovZULR3S7aZu_XCDAUdEqvOuhbQXBlurKfCGkeFaNw0MZ-tAVaWlTAnSKI0etqKC8ZmFxyacGQWEPyMi8MUWAnXWyl0P0o_EUWT4BplWy9gHGtS-81DhchNfjRhIVI9ewM7HonUaB6oqx17_eR3Sw"
+      },
+      {
+        "url": "https://t.me/Irna_en/42828",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/on0MoPpSUgvfNKSxRyOpu0qmWofFz8M-IYB5UVYP67VAcDc0CngJAdifJznpF4umkM_lOplbA3WvaSQojQ1r50CnFet3nsd1IbqE90L00jCLKp_28lDvni58aGJSiwAJp7vWo6MNM851EsMP_nLxljQA3XBXk5vJcLKh6cWqO8iv8Ps43M-XyPdbsMPc-WwVLovZULR3S7aZu_XCDAUdEqvOuhbQXBlurKfCGkeFaNw0MZ-tAVaWlTAnSKI0etqKC8ZmFxyacGQWEPyMi8MUWAnXWyl0P0o_EUWT4BplWy9gHGtS-81DhchNfjRhIVI9ewM7HonUaB6oqx17_eR3Sw"
+      }
+    ]
   }
 ]

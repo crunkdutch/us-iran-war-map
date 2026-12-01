@@ -242144,6 +242144,10 @@
       {
         "url": "https://cdn5.telesco.pe/file/cLsUabz3j1SEiIYYRxffsbDZhvJ0HuOUgZ8Xntg-axaBhXpn-mPT6gsq5-0-bplYltC5A_Y1GDohZF0pUPZMMNOGYTYnfSU8WMA5TFcoKRzKFf0nZY4vfTeyXaZoEhj3W3j7xusET2YywZ749HatX5kNlikyN0jnokbmwbMJoBF2FaMLNWmRnGJ09MxTg9Tmplff5EPIwI0VPgccMFrh-9fEVV3gJdRy7VzyrGMl4aVrUHMgDBNE39wdmgJqz6C1Of6RWqIO9FsgGZuJ41VoeoRyTQvSYFs7TdOvOBn6477HgSyOFpHia3uUcrcy0lFRanwciosq6iq00k8cIiJJ_A.jpg",
         "type": "photo"
+      },
+      {
+        "url": "https://cdn5.telesco.pe/file/qAcUgILaY6jAdf3aGyP723FocxRfEokD65PGdkxAPDJuy1GrmhCpx2l_3rqRUUhgjW53_Cy3DSN0LaVrHK27rlCDuarWEud1M1t7HrmDCswfS-NAR3BqEDfP8fWZR9h5qUOm4OX-3zB5HAxgYEckqkhzU2DtaaAYc3sVNkoLqtxxrcBt8puZFSnuHFWblZp6w7Z1ZpW0CqKCEOhzbhTtpQQ2T0cIW6KEB-CgHvwh-6pOZkPS58DnDXKUHGKcIHwHID3RDylZMGPx7YkruZNbpmUt1XBjLKD3qP7WCMqJ4GRbBehOymj8smfA3FhNjvV16MHlaUnRmoEKax-6w_c8yQ.jpg",
+        "type": "photo"
       }
     ],
     "verified": false
@@ -243049,6 +243053,26 @@
     "media": [
       {
         "url": "https://cdn4.telesco.pe/file/BZjuz0HEvUZhcRuZ2AjcOT9yb8Cc2JmA_npL8LDHI7G2RrbBSACQtZ2zS3kjBtn49T8NkGV56ecOkWwIQ7I2TwsHzTFfvEuYdUg4gJfbShWpILknoO6BsRdVN09rQ_FO6qlO07frscpBo_m_Aa_SH03r7tLipJ4ykojYF7GqRjj3GpvNcOanAks28Npfpx-sTdBx0AKt0ghWdJRXOEnQ0s0CcqkeLvThVXKODx-1rHJnkAklQK70H1qxqVTZRk_D_y9yultmUDFtdO4iJ2aqE_NG-nzE3Rui5yqg45ZIDVU9m1Bqn9htAYMQ2YjX7onCqD0tVZhgZABP7Os_A_re3g.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796133110816,
+    "type": "missile",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-11-24",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces' spokesperson | Brig. Gen. Yahya Saree: The Saudi warplanes carried out 72 airstrikes and missile attacks over the past 24 hours, targeting civilian sites in the capital, Sana’a, and the governorates of Al-Jawf, Taiz, Saada, Hudaydah, Ibb and Lahj.The attacks were car...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/KnzO4sRpiacgYa9LosHu8BdJd_tLz1d2XhpI-NCDFp2EDFcYJZ6nNIpRBVMEwX6HswbPoUgMH8bVd5RggPZ9_mBY6flEqVkfXHpsJ2F1HL8KAkpbWYiD1USQTDXSv6ijNFtCqei9uL1V1XO6m0LF7AJVNImgDnJinnqmLZ9kLRtVK8DVPnnqCdeettLDlfxjZ1tL2l5jq5tFtyDW4cBG3w8t8GLHrq4U2yJGYju6ImjdYDO4lrA3oDBJhJX4YiYIo2YjeMhGB1NRPcxIpCrA0DRyPLfoj6Q8mdCardhW446yZX5eVqYvFwNpvrRbWGHPTP-ApaP4Kq4N7iIakVeI_Q.jpg",
         "type": "photo"
       }
     ],
@@ -244780,6 +244804,53 @@
     "verified": false
   },
   {
+    "id": 1796133081098,
+    "type": "naval",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-11-30",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | IRGCPublic Relations Office of the Navy of the Islamic Revolutionary Guard Corps:In the early hours of this morning, a third offending oil tanker suffered a massive explosion and caught fire after striking a naval mine in the waters north of Musandam, in the southern part of the Strait of Hor...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/c88e7c2d9d.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/YO_0a8V0vWs2ZCiHbe4gT3zWkqrzmhgmjx1K9tkcw3DrNAY7OZ3-ZleSobNYMM01P9VBjTcCGxST5bU7VXJGwL6bTPAZ1afjhC2aOxFXw9qA12WomiRL5tn_t_3o40W4ndDMnlDCdQQSWVSD2_XkuxIpwK_6ulzq91-wYU2Nj515zTrL3Y-cuvLXl0vc-jNSeees24K2TpH2TFsJlG9Z_gRkVeihOSOqTEtYa8bunfG2IfJXG9JnORdBjsrgpikGQK1mltRqA7y3b2TKoKKXZ7NwuGO4Ej5-nR2oi1gUBk0e2iV7ac0jZcPvtyddnpo-kKrdBb_TBTmosy4nXm7yPQ"
+      },
+      {
+        "url": "https://t.me/enemywatch/65207",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/YO_0a8V0vWs2ZCiHbe4gT3zWkqrzmhgmjx1K9tkcw3DrNAY7OZ3-ZleSobNYMM01P9VBjTcCGxST5bU7VXJGwL6bTPAZ1afjhC2aOxFXw9qA12WomiRL5tn_t_3o40W4ndDMnlDCdQQSWVSD2_XkuxIpwK_6ulzq91-wYU2Nj515zTrL3Y-cuvLXl0vc-jNSeees24K2TpH2TFsJlG9Z_gRkVeihOSOqTEtYa8bunfG2IfJXG9JnORdBjsrgpikGQK1mltRqA7y3b2TKoKKXZ7NwuGO4Ej5-nR2oi1gUBk0e2iV7ac0jZcPvtyddnpo-kKrdBb_TBTmosy4nXm7yPQ"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796133090847,
+    "type": "airstrike",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-11-30",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 | Yemeni Armed Forces: High-quality footage of sniping down several Saudi officers, as well as their troop deployments and vehicles along the border fronts in Asir.🔻@enemywatch",
+    "media": [
+      {
+        "url": "https://t.me/enemywatch/65208",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/qUg45aqfWuBOg0-Y_SGZ_oUSmJO7umP0d2MTymSWKdtnwhH00IewgwnUJxwqsGNVwjG2vzmE1VilD29jBJN-UQbnt15BBEVJbKZv7Tiujf_2hfw3_N5oRK8tkRJAoLY_-Y8T1YGw166ueUTDGYZmYVgzoolSP3feNWqTc4fK2HJt8V_ZPa4pPryGjXLXRE-hnBKIQQuXThOyJaStvmN_jwqOi1tM0QsensVy2Ds2E_Ti7X1uU6sJebQYL7OLY9m5ylmDGHj-RLNHR7ymXn6ub9-kZx-K_HYYj9vBgQW6fZZUyyQa4aeFEDBzUKPJihQ0TGOKFJXUw1qZIjqnvvzpsw"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1796104291392,
     "type": "drone",
     "location": "Sanaa",
@@ -244826,6 +244897,62 @@
     "source": "Telegram (irna_en)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "🎙 Araghchi meets Armenian deputy foreign minister in Tehran📌 Tehran, IRNA — Iranian Foreign Minister Abbas Araghchi has held talks with Armenian Deputy Foreign Minister Vahan Kostanyan in Tehran.Araghchi hosted Kostanyan and his accompanying delegation on Tuesday.​The two sides discussed issues of...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796133093525,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-01",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🖥 Official: Legal cooperation paves way for Iran-Iraq all-out narcotics fight📌 Tehran, IRNA – Director General of Legal and Parliamentary Affairs of the Anti-Drug Headquarters Mohammad Tarahomi stressed the need for stronger Iran-Iraq legal and operational cooperation on narcotics, saying the two ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796133171684,
+    "type": "naval",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-01",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "IRGC Navy: Early on Tuesday morning, a third violating oil tanker in the waters north of Musandam, in the southern section of the Strait of Hormuz, was rocked by a powerful explosion and caught fire after striking a naval mine.Since the start of the day, this marks the third oil tanker to hit naval ...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/201fd940f5.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/on0MoPpSUgvfNKSxRyOpu0qmWofFz8M-IYB5UVYP67VAcDc0CngJAdifJznpF4umkM_lOplbA3WvaSQojQ1r50CnFet3nsd1IbqE90L00jCLKp_28lDvni58aGJSiwAJp7vWo6MNM851EsMP_nLxljQA3XBXk5vJcLKh6cWqO8iv8Ps43M-XyPdbsMPc-WwVLovZULR3S7aZu_XCDAUdEqvOuhbQXBlurKfCGkeFaNw0MZ-tAVaWlTAnSKI0etqKC8ZmFxyacGQWEPyMi8MUWAnXWyl0P0o_EUWT4BplWy9gHGtS-81DhchNfjRhIVI9ewM7HonUaB6oqx17_eR3Sw"
+      },
+      {
+        "url": "https://t.me/Irna_en/42828",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/on0MoPpSUgvfNKSxRyOpu0qmWofFz8M-IYB5UVYP67VAcDc0CngJAdifJznpF4umkM_lOplbA3WvaSQojQ1r50CnFet3nsd1IbqE90L00jCLKp_28lDvni58aGJSiwAJp7vWo6MNM851EsMP_nLxljQA3XBXk5vJcLKh6cWqO8iv8Ps43M-XyPdbsMPc-WwVLovZULR3S7aZu_XCDAUdEqvOuhbQXBlurKfCGkeFaNw0MZ-tAVaWlTAnSKI0etqKC8ZmFxyacGQWEPyMi8MUWAnXWyl0P0o_EUWT4BplWy9gHGtS-81DhchNfjRhIVI9ewM7HonUaB6oqx17_eR3Sw"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796133105362,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-01",
+    "source": "Egypt",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📄 Iran, Egypt FMs discuss regional developments📌 Tehran, IRNA – Foreign Minister Abbas Araghchi and his Egyptian counterpart, Badr Abdelatty, have held a phone conversation to discuss the latest regional developments and explore ways to restore peace and stability in West Asia.During the telephone...",
     "media": [],
     "verified": false
   },
