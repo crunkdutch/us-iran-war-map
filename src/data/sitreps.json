@@ -242990,6 +242990,71 @@
     "verified": false
   },
   {
+    "id": 1796118724421,
+    "type": "naval",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-11-24",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔊 Three more offending tankers hit mines in Strait of Hormuz📌 Tehran, IRNA — The Islamic Revolution Guards Corps (IRGC) Navy has announced three separate fire incidents involving oil tankers as they were trying to pass through unsafe routes in the Strait of Hormuz.In a statement released early Tue...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796118699355,
+    "type": "drone",
+    "location": "Qeshm Island",
+    "coordinates": [
+      26.95,
+      56
+    ],
+    "date": "2026-11-24",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "⚡️ Bahrain’s allegations against Iran ‘a cynical attempt’ to distort facts: Iran UN envoy📌 New York, IRNA – Iran’s Ambassador and Chargé d’Affaires to the United Nations in New York, Gholamhossein Darzi, has rejected Bahrain’s “baseless allegations” against Iran, saying the United States uses milit...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796118651558,
+    "type": "rocket",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-11-24",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔻 Way out of neither-war-nor-peace situation lies in achieving sustainable deterrence: Iran📌 Tehran, IRNA – Parliament Speaker, Mohammad Bagher Ghalibaf, says that the way out of the neither-war-nor-peace situation depends on achieving sustainable deterrence.Achieving sustainable deterrence means ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796118731512,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-11-24",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📄 In photos: Closing ceremony of Omid Media Cup held in Tehran📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/BZjuz0HEvUZhcRuZ2AjcOT9yb8Cc2JmA_npL8LDHI7G2RrbBSACQtZ2zS3kjBtn49T8NkGV56ecOkWwIQ7I2TwsHzTFfvEuYdUg4gJfbShWpILknoO6BsRdVN09rQ_FO6qlO07frscpBo_m_Aa_SH03r7tLipJ4ykojYF7GqRjj3GpvNcOanAks28Npfpx-sTdBx0AKt0ghWdJRXOEnQ0s0CcqkeLvThVXKODx-1rHJnkAklQK70H1qxqVTZRk_D_y9yultmUDFtdO4iJ2aqE_NG-nzE3Rui5yqg45ZIDVU9m1Bqn9htAYMQ2YjX7onCqD0tVZhgZABP7Os_A_re3g.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1795541067672,
     "type": "airstrike",
     "location": "Lebanon",
@@ -244427,6 +244492,36 @@
     "verified": false
   },
   {
+    "id": 1796118672311,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-11-29",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media“Israeli” enemy army radio: Three attacks were carried out against Christian churches in the West Bank last night by a number of Jews.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796118687916,
+    "type": "drone",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-11-29",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#YemenA military source to Yemeni media: Nine Saudi enemy drones that attempted to target civilians in the capital, Sana’a, last night were shot down.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796032088364,
     "type": "drone",
     "location": "Tehran",
@@ -244717,6 +244812,21 @@
         "type": "photo"
       }
     ],
+    "verified": false
+  },
+  {
+    "id": 1796118686414,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-01",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🎙 Araghchi meets Armenian deputy foreign minister in Tehran📌 Tehran, IRNA — Iranian Foreign Minister Abbas Araghchi has held talks with Armenian Deputy Foreign Minister Vahan Kostanyan in Tehran.Araghchi hosted Kostanyan and his accompanying delegation on Tuesday.​The two sides discussed issues of...",
+    "media": [],
     "verified": false
   },
   {

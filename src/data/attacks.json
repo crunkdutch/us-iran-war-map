@@ -188351,6 +188351,70 @@
     "media": []
   },
   {
+    "id": 491982851,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-11-24",
+    "time": "TBD",
+    "title": "Unknown Drone Strike — Qeshm Island, Qeshm, Sirik: Bahrains allegations against Iran cynical attempt",
+    "location": "Qeshm Island, Qeshm, Sirik, Hormozgan, Persian Gulf, Bahrain, Kuwait",
+    "coordinates": [
+      26.95,
+      56
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⚡️ Bahrain’s allegations against Iran ‘a cynical attempt’ to distort facts: Iran UN envoy📌 New York, IRNA – Iran’s Ambassador and Chargé d’Affaires to the United Nations in New York, Gholamhossein Darzi, has rejected Bahrain’s “baseless allegations” against Iran, saying the United States uses military bases across the region, including in Bahrain, to carry out its ongoing acts of aggression against Iran.“The Islamic Republic of Iran categorically rejects these baseless allegations as a cynical ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 491988053,
+    "type": "rocket",
+    "status": "confirmed",
+    "date": "2026-11-24",
+    "time": "TBD",
+    "title": "Unknown Rocket Attack — Tehran: neitherwarnorpeace situation lies achieving sustainable dete...",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 Way out of neither-war-nor-peace situation lies in achieving sustainable deterrence: Iran📌 Tehran, IRNA – Parliament Speaker, Mohammad Bagher Ghalibaf, says that the way out of the neither-war-nor-peace situation depends on achieving sustainable deterrence.Achieving sustainable deterrence means we have become strong, and we must know its components in all fields, including the economy, politics, military, media, and social cohesion, and make them operational, Ghalibaf said, addressing the Om",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 491462600,
     "type": "airstrike",
     "status": "confirmed",
