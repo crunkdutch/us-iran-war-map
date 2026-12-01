@@ -191010,5 +191010,42 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 492050555,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-01",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Airstrike — Strait of Hormuz: Breaking IRGC targeted violating tanker Strait",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/U0bGcytR4jM9_gA_TJJchU54ZisRkP1QfhofaKi3ymW8_MIVMe0g7YpGix9rYiGqwSEsNI-ukqxXh4V-ffoCDHTWCuDjM-CjOpC-pVT9LlIF0IqhPi9ACd_UQK6BEenWLN5BeBftb_scXNDEErcyZkuY0oNdZ_EOdQLg_LVcLH8gxIdch1O9ZwhH3J8rJv3BHN7YHUHUQvjwnuKKY9CfK1EKrF9ptSOqK7tqW4tKTJWPZ8KrEOJWBHiJZ1kS3L6NAfaAGnjLm5SDIFQqL-zv-mxZtK4cbGyn1bzXhUPnvnmWXbt4gulyYHlDBL0k6DNuytZ-MtOVt2ocHFBney_VEQ.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]

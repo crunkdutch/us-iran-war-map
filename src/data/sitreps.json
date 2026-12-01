@@ -244706,6 +244706,21 @@
     "verified": false
   },
   {
+    "id": 1796154818122,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-11-29",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonLoyalty to the Resistance Bloc MP Ihab Hamadeh:– The authorities have placed themselves in a dark room, which will lead to their collapse.– These authorities have turned themselves into a dirty tool in the hands of the “Israeli” killer. Aoun and Prime Minister Nawaf Salam are on an equal foo...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796032088364,
     "type": "drone",
     "location": "Tehran",
@@ -245179,6 +245194,26 @@
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "📄 Iran calls for non-discriminatory fight against terrorism, support for victims📌 Tehran, IRNA – Deputy Foreign Minister for Legal and International Affairs Kazem Gharibabadi has called for a non-discriminatory fight against terrorism, accountability for perpetrators of violence against civilians,...",
     "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796154837351,
+    "type": "airstrike",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-01",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/U0bGcytR4jM9_gA_TJJchU54ZisRkP1QfhofaKi3ymW8_MIVMe0g7YpGix9rYiGqwSEsNI-ukqxXh4V-ffoCDHTWCuDjM-CjOpC-pVT9LlIF0IqhPi9ACd_UQK6BEenWLN5BeBftb_scXNDEErcyZkuY0oNdZ_EOdQLg_LVcLH8gxIdch1O9ZwhH3J8rJv3BHN7YHUHUQvjwnuKKY9CfK1EKrF9ptSOqK7tqW4tKTJWPZ8KrEOJWBHiJZ1kS3L6NAfaAGnjLm5SDIFQqL-zv-mxZtK4cbGyn1bzXhUPnvnmWXbt4gulyYHlDBL0k6DNuytZ-MtOVt2ocHFBney_VEQ.jpg",
+        "type": "photo"
+      }
+    ],
     "verified": false
   },
   {
