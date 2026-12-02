@@ -189333,6 +189333,81 @@
     ]
   },
   {
+    "id": 492118428,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-11-25",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Strait of Hormuz: IRGC NavyExplosion violating tankers unauthorized route",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | IRGC Navy:Explosion of two violating oil tankers in the unauthorized route of the Strait of HormuzIn the early hours of this morning, two violating oil tankers off the southern and eastern coasts of the Strait of Hormuz suffered explosions and fires in their engine rooms after striking naval mines.These oil tankers, thinking they were acting covertly, were attempting to pass through the fake route of the Strait of Hormuz when the naval mines prevented their passage and caused massive expl",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/f738212833.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/ctgm4z0FXaAT8AqK1gMQloFYmRC6AbqXReV5NntkEBFx5bb2wxMifAwmnPSGIOK-lzlbELLc6q1KSC-HB-i4xEotFysEu9VPNe-HgIG9CXJKK7bJQENyU0FUDb5CZdWqQGBFk_91tvfS0KXgWXYLipFx-Rpf6Y6n6ERjZV9WERHGn_E1Kuv2DgEJ7H4eHlxi1LTAaj_SyX060t-3Ug3IcbPVGIf52mxLKDhoR168_4pg9ueJm0hJEsVloi7pBDBjeeMyjvx8AOpzyxYBVN6ZGsdJl1BjloAWrPQlUgHhSBc0iqsI2qobV1w62Es3N6JehspH8i2rgQIVPtSK9N8hjg"
+      },
+      {
+        "url": "https://t.me/enemywatch/65062",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/ctgm4z0FXaAT8AqK1gMQloFYmRC6AbqXReV5NntkEBFx5bb2wxMifAwmnPSGIOK-lzlbELLc6q1KSC-HB-i4xEotFysEu9VPNe-HgIG9CXJKK7bJQENyU0FUDb5CZdWqQGBFk_91tvfS0KXgWXYLipFx-Rpf6Y6n6ERjZV9WERHGn_E1Kuv2DgEJ7H4eHlxi1LTAaj_SyX060t-3Ug3IcbPVGIf52mxLKDhoR168_4pg9ueJm0hJEsVloi7pBDBjeeMyjvx8AOpzyxYBVN6ZGsdJl1BjloAWrPQlUgHhSBc0iqsI2qobV1w62Es3N6JehspH8i2rgQIVPtSK9N8hjg"
+      }
+    ]
+  },
+  {
+    "id": 492123656,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-11-25",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Khuzestan, Abadan, Baghdad: 03697 billion owed Iran Iraq silent",
+    "location": "Khuzestan, Abadan, Baghdad, Qatar, UAE, Iraq, Taba",
+    "coordinates": [
+      31.3,
+      48.7
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | &#036;97 billion owed to Iran by Iraq: Why are we silent? (1/3)Mojtaba Tavangar, a researcher in digital economy and data governance, wrote in an article for Farhikhtegan:1. The Chazabeh border crossing remained closed for three weeks, and now it is the turn of the Somar crossing. Baghdad speaks of technical problems and a shortage of equipment, but an Iraqi official admitted that Washington had demanded the closure of all land borders, while Baghdad had kept only two crossings open. A co",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 491641730,
     "type": "intercept",
     "status": "confirmed",
@@ -191441,5 +191516,69 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 492128885,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Interception — Tehran, Gilan, Strait of Hormuz: Iran safeguards Strait Hormuz using small",
+    "location": "Tehran, Gilan, Strait of Hormuz, Taba",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📡 Iran safeguards Strait of Hormuz using small part of air defense capabilities: Commander📌 Tehran, IRNA – The commander of Iran’s Khatam al-Anbiya Joint Air Defense Headquarters, referring to the country's deterrence against enemies, says the Islamic Republic is using only a portion of its air defense capabilities to protect the strategic region of the Strait of Hormuz.Brigadier General Alireza Elhami made the remarks on Wednesday on the sidelines of a visit by Major General Ali Abdollahi, Ch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492134115,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "Unknown Naval Operation — Tehran, Strait of Hormuz: Iran reserves right counter naval blockade",
+    "location": "Tehran, Strait of Hormuz",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📡 Iran reserves right to counter naval blockade: MP📌 Moscow, IRNA – The secretary of the Iranian Parliament’s National Security and Foreign Policy Committee stressed that the Islamic Republic regards the US naval blockade as an act of aggression and contrary to the principles of international law, stating that Tehran reserves its right to counter the blockade.Speaking on Wednesday at the 19th plenary session of the Parliamentary Assembly of the Collective Security Treaty Organization (CSTO) in",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
