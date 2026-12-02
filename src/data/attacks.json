@@ -187245,6 +187245,38 @@
     ]
   },
   {
+    "id": 492107975,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-11-22",
+    "time": "TBD",
+    "title": "Hezbollah Drone Strike — Lebanon, Israel: Enemy_MediaMaariv Hebrew newspaper Ashkenazi During last",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_MediaMaariv Hebrew newspaper – Avi Ashkenazi:– During the last war, Hezbollah identified a weakness in the “Israeli” army’s ability to provide protection against the threat posed by fiber-optic-guided drones.– Hezbollah exploited this advantage and attacked maneuvering forces in southern Lebanon, as well as targets inside “Israeli” territory, using these drones.– The fiber-optic drone has become a weapon resistant to other methods of attack used in warfare. Since it operates through remot",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 491310035,
     "type": "drone",
     "status": "confirmed",
@@ -190623,6 +190655,38 @@
     "media": []
   },
   {
+    "id": 492113201,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-11-29",
+    "time": "TBD",
+    "title": "IDF/Israel Interception — Israel: Enemy_MediaIsraeli Enemy Army RadioNew details about",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_Media\"Israeli\" Enemy Army Radio:New details about the test of the “Arrow 4” interceptor system:– The “Arrow 4” system will intercept ballistic missiles both inside and outside the [Gaza] envelope, with its missiles capable of maneuvering.– The latest test examined the interceptor missile’s maneuvering and launch capabilities, without conducting an operational interception. The system will integrate artificial intelligence capabilities into interception operations.– The “Arrow 4” will comp",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 491904941,
     "type": "drone",
     "status": "confirmed",
@@ -191241,6 +191305,38 @@
       "other": 0
     },
     "description": "🇾🇪 | Saudi aggression targets the vicinity of Sanaa Airport.▪️@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492102750,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-01",
+    "time": "TBD",
+    "title": "Unknown Interception — Tehran, Strait of Hormuz: Iran will destroy regional infrastructure energy",
+    "location": "Tehran, Strait of Hormuz",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 Iran will destroy regional infrastructure if its energy facilities attacked: Top commander📌 Tehran, IRNA – Chief of Staff of the Armed Forces Major General Ali Abdollahi has warned that Iran would target energy infrastructure across the region if its electricity, gas and refinery facilities came under attack.Speaking on the sidelines of a visit to an Army air defense unit on Wednesday, he said Iran would also destroy the enemies’ oil terminals, a move he said would make keeping the Strait of",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
