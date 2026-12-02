@@ -190522,6 +190522,38 @@
     ]
   },
   {
+    "id": 492076640,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-11-29",
+    "time": "TBD",
+    "title": "Hezbollah Interception — Lebanon, Israel: Statement issued Hezbollah regarding authorities unjust",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Statement issued by Hezbollah regarding the authorities’ unjust decision to refer the Dahr Al-Baydar explosives case to the Judicial Council:By referring the Dahr Al-Baydar explosives case to the Judicial Council today, the authorities have acknowledged that they are an authority of tutelage, subordinate to and held hostage by external dictates. Through their unjust decision, they have exposed their hostility towards the very people whom the Resistance defends, as well as their disregard for the",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 491904941,
     "type": "drone",
     "status": "confirmed",
