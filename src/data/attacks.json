@@ -187947,6 +187947,102 @@
     "media": []
   },
   {
+    "id": 492149811,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-11-23",
+    "time": "TBD",
+    "title": "Hezbollah Drone Strike — Lebanon, Israel: Enemy_MediaMaariv Hebrew newspaper Ashkenazi During last",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_MediaMaariv Hebrew newspaper – Avi Ashkenazi:– During the last war, Hezbollah identified a weakness in the “Israeli” army’s ability to provide protection against the threat posed by fiber-optic-guided drones.– Hezbollah exploited this advantage and attacked maneuvering forces in southern Lebanon, as well as targets inside “Israeli” territory, using these drones.– The fiber-optic drone has become a weapon resistant to other methods of attack used in warfare. Since it operates through remot",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492155045,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-23",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Riyadh, Yemen: Statement Issued Yemeni Armed ForcesIn Name",
+    "location": "Riyadh, Yemen",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Statement Issued by the Yemeni Armed ForcesIn the Name of Allah, the Most Gracious, the Most MercifulAllah the Almighty says: “So whoever transgresses against you, then transgress against him in the same manner as he transgressed against you.” Allah Almighty is Truthful As part of the response to the Saudi aggression against our country and in retaliation for its crimes against our dear people, including its targeting of civilian passenger buses and trucks in Al-Maqatirah District in Lahij, as w",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492160280,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-23",
+    "time": "TBD",
+    "title": "Saudi Arabia Airstrike — Jeddah, Red Sea: Armed Forces reiterate that Jeddah Port",
+    "location": "Jeddah, Red Sea",
+    "coordinates": [
+      21.5433,
+      39.1728
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "The Armed Forces reiterate that Jeddah Port and all Saudi enemy ports along the Red Sea coast will be targets for our forces if the enemy carries out its threats to bomb Al Hudaydah Port.We warn employees, workers, and anyone present near these ports to evacuate them immediately and stay away from them. We also call on all shipping companies to immediately withdraw their vessels from these ports.http://t.me/army21ye",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 491401466,
     "type": "naval",
     "status": "confirmed",
@@ -191580,5 +191676,80 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 492139346,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Israel: Footage wreckage Israeli Orbiter reconnaissance drone",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 | Footage of the wreckage of an Israeli Orbiter reconnaissance drone shot down while carrying out hostile activities in the skies over Saada Governorate – December 2, 2026.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://t.me/enemywatch/65258",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/AewkGZ2Hkzjf8RZAaZevMRtouDNto0WPAY1unrplX00Hwd46e0BxSbnGHKkWxubb1qnK5BwkIkKMDoTbPHLoKeWMl8tFQOiB2ZpR6WYx7WR5pyIcwFcancCYuSld4LX3vkm8IhINaAX43eyX9BvTYjZJ90on15mTlxNOi5YQNJQdFUEvUpAqX1tnvXu7_9D1qVhSS1fhCg-V_RvdwL4eAzbrPUkCNZz6FSDOQUWOMbaO0itknRqlSnBteYqdyyU51ifdy8wI4HL2C9gMpH8pnYmFUKo00Xx5uGtluyVt0hR1NVIHx1BEV1PBPCDfeDUHVLZRSkQboT8ReG3E5D4eOg"
+      }
+    ]
+  },
+  {
+    "id": 492144578,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "Unknown Naval Operation — Strait of Hormuz, Persian Gulf, Oman: Irans Foreign Ministry issued urgent statement",
+    "location": "Strait of Hormuz, Persian Gulf, Oman",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "—❗️🇺🇸/🇮🇷 Iran’s Foreign Ministry has issued an urgent statement on the U.S. naval blockade:‘The Islamic Republic of Iran considers any naval military blockade—including the obstruction or restriction of the routine access of vessels to the ports and coasts of the Islamic Republic of Iran, or the forcible prevention of the export of oil and other goods originating from Iran—to be a blatant attack on the national sovereignty and legitimate rights of the Iranian nation. The security of the Pers",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/dsX4sHAps8aaHPM-bjlpbUty65NsdIP7YfxVbaSPmWVZeFwYi8EuhdSNR9KzaJ4Bx7HntMs_yTYk7BODBWR0-pKwiH09G4NiLOdkAxyukSAbfbpRqSUidfpIHFvmYfmg5J_5KFEcZsfNakET8HLIVF0OFsTGwSorzoREcMiuQHdIbQDIZRj_WUUxO9_HuRcuGWcXR9IXl27-2dCg91TA1ITYxfbm4afLKUiDShqbQZILOVnoLW2ykFeFcAKOtM5ptLRFOWXMpbfT13m5xtqxqgfs-VuJp1zvwmDmDDoGbl7xs2tIxoxKMPz3c5TlOkSz8NH2xSL9yyGFc7PlBZxArw.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
