@@ -189232,6 +189232,75 @@
     ]
   },
   {
+    "id": 492092303,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-11-25",
+    "time": "TBD",
+    "title": "Unknown Interception — Tehran, Strait of Hormuz, Persian Gulf: Iranian defense shoots down drones over",
+    "location": "Tehran, Strait of Hormuz, Persian Gulf",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🌍 Iranian air defense shoots down two drones over Persian Gulf📌 Tehran, IRNA – Iran’s Army says its air defense force has destroyed two drones, identified as Lucas and MQ-9, over the Persian Gulf.In a statement late on Tuesday, the Army’s public relations office said a US Lucas drone was intercepted over the western Strait of Hormuz by indigenous air defense systems.​In a separate operation, a US MQ-9 drone was hit and destroyed over the eastern Strait of Hormuz, the statement said.​Both opera",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492097526,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-25",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Minab, Israel: Iran warns against weaponization aggression escalation",
+    "location": "Minab, Israel",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "sources": [
+      {
+        "name": "CENTCOM",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔊 Iran warns against weaponization of AI for aggression and escalation of wars📌 New York, IRNA — Iran’s Ambassador and Chargé d’Affaires to the United Nations in New York, Gholamhossein Darzi, has warned that the weaponization of artificial intelligence for aggression and escalation of conflicts raises serious concerns, citing the US and Israeli regime’s wars against Iran in June 2025 and February 2026.Speaking at a UN Security Council meeting on Tuesday, Darzi stressed that rapid technologica",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/diRVeiOPy3dTXiLGPmome8pUctRM6EjoV3Te3-2ydSuRJ7sWs9gvVsZFmXgn6z5gm8-glkCowQ5L0RsFWf_Kw77LJdWTa3powcbj8iUU2C7dE2pb8STxuAKvmArPc3ItJRWPpM07qUCFOPEvl3REaRbLRI4zQhXYIw2TSEdUlU1-A9OUaErQpTzgHz-zG29S7JwPs5fp7PyJKTZlx096rXmKc9LueMLY50mBYVJlO8tHhJW57s1ogWM8ykn9BQeIiywnXRASXwwMXKZ0pOv06IuSOOSF9ziI1EUVy1CsWRLObvOJkxVILiLJpbk8GXuvoUQfkk5Ij9n8Aexvuf3j3w.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 491641730,
     "type": "intercept",
     "status": "confirmed",
@@ -191207,5 +191276,74 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 492081860,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Zanjan, Taba: announcement Imam Sayyid Mojtaba Khameneis marjaiyyah",
+    "location": "Zanjan, Taba",
+    "coordinates": [
+      36.6769,
+      48.4963
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | The announcement of Imam Sayyid Mojtaba Khamenei’s marja‘iyyah has clearly unsettled certain circles within the Shia community. The jealousy and hostility of some of the most disgruntled elements, including those associated with a section of the marja‘iyyah establishment, have now given way to a personal propaganda campaign against Imam Mojtaba Khamenei. Some individuals, whose names are best left unmentioned, have begun questioning his marja‘iyyah simply because he also holds the positio",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492087081,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Taba: scholarly work should also understood context",
+    "location": "Taba",
+    "coordinates": [
+      29.4915,
+      34.8954
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "+His scholarly work should also be understood in the context of the security environment in which he has operated. A personality of his standing has long been a potential target of hostile propaganda, both internal and external. The deliberate restraint surrounding the publication and promotion of his lectures, research, and academic activities should not automatically be interpreted as an absence of scholarship. There are legitimate security considerations when a prominent religious and politic",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/PAZ92fTGf_oVLs_mavW77cqIH2HdH-fCdBgsm00DE4Rjd9WJT73qr81tAnhZQpKBQ_akhdFHKsk8TIrvN7KxxqyCjuthxlKLP4fxkvuGBF_MKmxc_oSY_pfVNtg4GIt10ikmbfj1T84_oLms4OMDZKZVXUHdysypDN2MIB6qhqGH21i1JChGfDGPsxl2JNDOxAaAZ4LAi4S8K_rgL5BAujs1PGnOHBh1g3f3Tqk-KegI958Svbac8DRrl1mbaJpyFWJfA8AgRXLJH7bItO512QXoPLQ0mgn0-ftYUXkpmIuuy06biq9l55tORF3Qo57LhAB4svHv--Yr3vBO4d_R4w.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
