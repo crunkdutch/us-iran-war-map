@@ -245217,6 +245217,36 @@
     "verified": false
   },
   {
+    "id": 1796176412937,
+    "type": "intercept",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-01",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇱🇧 | Hezbollah statement on the authorities’ unjust decision to refer the Dahar al-Baydar explosives case to the Judicial Council:Today, by referring the Dahar al-Baydar explosives case to the Judicial Council, the authorities have acknowledged that they are a governing authority acting under guar...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796176464030,
+    "type": "drone",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-12-02",
+    "source": "IDF",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Current Updates: December 2, 2026🇾🇪 YemenMohammed al-Farah, a member of AnsarAllah’s Political Bureau, stated that the ongoing tensions in Lebanon and attempts to drag the country into internal conflict were part of an American-Israeli project. He accused Saudi Arabia of undertaking the impleme...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",

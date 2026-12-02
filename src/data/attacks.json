@@ -191047,5 +191047,69 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 492060986,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-01",
+    "time": "TBD",
+    "title": "Hezbollah Interception — Lebanon, Israel: Hezbollah statement authorities unjust decision refer",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇱🇧 | Hezbollah statement on the authorities’ unjust decision to refer the Dahar al-Baydar explosives case to the Judicial Council:Today, by referring the Dahar al-Baydar explosives case to the Judicial Council, the authorities have acknowledged that they are a governing authority acting under guardianship, subservient to and held hostage by external dictates. Through this unjust decision, they have exposed their hostility towards the very people whom the Resistance defends, as well as their di",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492055770,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Riyadh, Lebanon, Yemen: Current Updates December 2026 YemenMohammed alFarah",
+    "location": "Riyadh, Lebanon, Yemen, Qatar, Saudi Arabia, Israel, Qusayr",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "IDF",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Current Updates: December 2, 2026🇾🇪 YemenMohammed al-Farah, a member of AnsarAllah’s Political Bureau, stated that the ongoing tensions in Lebanon and attempts to drag the country into internal conflict were part of an American-Israeli project. He accused Saudi Arabia of undertaking the implementation and financing of these schemes across the region, arguing that Riyadh had assumed this role because it was more readily accepted by regional public opinion.🇶🇦 QatarQatar and Saudi Arabia sig",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
