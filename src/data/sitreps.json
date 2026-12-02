@@ -245062,6 +245062,21 @@
     "verified": false
   },
   {
+    "id": 1796234158986,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-11-29",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "Footage showing the wreckage of an Israeli “Orbiter” reconnaissance aircraft that was shot down while carrying out hostile activities in the skies over Saada Governorate – 2 December 2026",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796032088364,
     "type": "drone",
     "location": "Tehran",
@@ -245770,6 +245785,21 @@
     "source": "Telegram (irna_en)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "📡 Iran reserves right to counter naval blockade: MP📌 Moscow, IRNA – The secretary of the Iranian Parliament’s National Security and Foreign Policy Committee stressed that the Islamic Republic regards the US naval blockade as an act of aggression and contrary to the principles of international law,...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796234236498,
+    "type": "naval",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-02",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📄 Iranian public resilience has disrupted US calculations: Envoy📌 Tehran, IRNA – Iran’s Ambassador to Tunisia Mir Masoud Hosseinian says public and institutional cohesion in Iran has thwarted plans by the United States and its allies to trigger internal collapse and break up the country.Speaking a...",
     "media": [],
     "verified": false
   },
