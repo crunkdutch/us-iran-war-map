@@ -191815,5 +191815,37 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 492175991,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Tehran, Israel: Tehran chief USIsraeli aggression against Iran",
+    "location": "Tehran, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IDF",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 Tehran to UN chief: US-Israeli aggression against Iran must be condemned📌 Tehran, IRNA – Foreign Ministry spokesperson Esmaeil Baqaei has stressed that the US-Israeli military aggression against Iran must not be framed merely as a miscalculation, but must be firmly condemned.In a post on his X account late on Wednesday, Baqaei reacted to remarks by UN Secretary-General Antonio Guterres, who has described the US military attacks against Iran as a “miscalculation.”​“An unlawful war of choice -",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
