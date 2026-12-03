@@ -246106,6 +246106,47 @@
     "verified": false
   },
   {
+    "id": 1796313648624,
+    "type": "missile",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-12-02",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇸🇦 | Al Taawun Tower, Al Olaya, Riyadh: Extensive destruction reported across the upper floors following a precision missile strike by the Yemeni Armed Forces last night.🔻@enemywatch",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/36ec1b1a0d.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/IewZ4lqPxnSNRzKvvB3VrGjNaa2L1BJnykT1lbZzF2M4PQ5PWLkD3bYJhLrIkTa16iNX1M-yVFYZ0YCpdjsA08igW6zldwJI1G8l7GCCQfV-ZNMzGVxa7N68OjwRi7edXN4JU8q1Y6h5CoBZYEJOrvZvXf_zcbl_4UCHqZcT_UjIjm-Rrw358LO88YICQzuJvpH1j6OuIe6c7ya7RZr841KEhThyJmY93AC1V103DXYJl5Ks6MseMIdPU752vFCylt9zM9pj5GTHntbE4vQo-iNjouQAhzvs7YWtCvalbFrucBTsLRpGHUPWCBvc-cAJPNZAKnc8OrSA3Bkp7GGxqg"
+      },
+      {
+        "url": "https://t.me/enemywatch/65281",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/IewZ4lqPxnSNRzKvvB3VrGjNaa2L1BJnykT1lbZzF2M4PQ5PWLkD3bYJhLrIkTa16iNX1M-yVFYZ0YCpdjsA08igW6zldwJI1G8l7GCCQfV-ZNMzGVxa7N68OjwRi7edXN4JU8q1Y6h5CoBZYEJOrvZvXf_zcbl_4UCHqZcT_UjIjm-Rrw358LO88YICQzuJvpH1j6OuIe6c7ya7RZr841KEhThyJmY93AC1V103DXYJl5Ks6MseMIdPU752vFCylt9zM9pj5GTHntbE4vQo-iNjouQAhzvs7YWtCvalbFrucBTsLRpGHUPWCBvc-cAJPNZAKnc8OrSA3Bkp7GGxqg"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796313643494,
+    "type": "airstrike",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "date": "2026-12-02",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇸🇾| Syrian Regime Suffers Early Blow in Yemen: The Syrian HTS regime has suffered an early severe blow in Yemen, with the Yemeni Army targeting several military commanders while they were monitoring frontline positions and operational axes. Those identified…",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796284722415,
     "type": "drone",
     "location": "Bandar Abbas",

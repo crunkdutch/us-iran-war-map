@@ -192057,6 +192057,113 @@
     ]
   },
   {
+    "id": 492223178,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Riyadh, Yemen: Taawun Tower Olaya Riyadh Extensive destruction",
+    "location": "Riyadh, Yemen",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇸🇦 | Al Taawun Tower, Al Olaya, Riyadh: Extensive destruction reported across the upper floors following a precision missile strike by the Yemeni Armed Forces last night.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/36ec1b1a0d.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/IewZ4lqPxnSNRzKvvB3VrGjNaa2L1BJnykT1lbZzF2M4PQ5PWLkD3bYJhLrIkTa16iNX1M-yVFYZ0YCpdjsA08igW6zldwJI1G8l7GCCQfV-ZNMzGVxa7N68OjwRi7edXN4JU8q1Y6h5CoBZYEJOrvZvXf_zcbl_4UCHqZcT_UjIjm-Rrw358LO88YICQzuJvpH1j6OuIe6c7ya7RZr841KEhThyJmY93AC1V103DXYJl5Ks6MseMIdPU752vFCylt9zM9pj5GTHntbE4vQo-iNjouQAhzvs7YWtCvalbFrucBTsLRpGHUPWCBvc-cAJPNZAKnc8OrSA3Bkp7GGxqg"
+      },
+      {
+        "url": "https://t.me/enemywatch/65281",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/IewZ4lqPxnSNRzKvvB3VrGjNaa2L1BJnykT1lbZzF2M4PQ5PWLkD3bYJhLrIkTa16iNX1M-yVFYZ0YCpdjsA08igW6zldwJI1G8l7GCCQfV-ZNMzGVxa7N68OjwRi7edXN4JU8q1Y6h5CoBZYEJOrvZvXf_zcbl_4UCHqZcT_UjIjm-Rrw358LO88YICQzuJvpH1j6OuIe6c7ya7RZr841KEhThyJmY93AC1V103DXYJl5Ks6MseMIdPU752vFCylt9zM9pj5GTHntbE4vQo-iNjouQAhzvs7YWtCvalbFrucBTsLRpGHUPWCBvc-cAJPNZAKnc8OrSA3Bkp7GGxqg"
+      }
+    ]
+  },
+  {
+    "id": 492228426,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Syria, Yemen: Syrian Regime Suffers Early Blow Yemen",
+    "location": "Syria, Yemen",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇸🇾| Syrian Regime Suffers Early Blow in Yemen: The Syrian HTS regime has suffered an early severe blow in Yemen, with the Yemeni Army targeting several military commanders while they were monitoring frontline positions and operational axes. Those identified…",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492233675,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "IDF/Israel Interception — Gilan, Lebanon, Israel: Statement Lebanons Loyalty Resistance Bloc December",
+    "location": "Gilan, Lebanon, Israel",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇱🇧 | Statement by Lebanon’s Loyalty to the Resistance Bloc, 3 December 2026The Loyalty to the Resistance Bloc described the authorities’ decision to refer the case of the detained Resistance truck in Dhahr al-Baydar to the Judicial Council as having no legal basis or justification whatsoever. It said the referral was driven by an unpatriotic agenda and formed part of a comprehensive coup plan against the national Resistance-oriented approach.In a statement issued following its meeting, the blo",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 492186470,
     "type": "drone",
     "status": "confirmed",
