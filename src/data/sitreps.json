@@ -246147,6 +246147,21 @@
     "verified": false
   },
   {
+    "id": 1796320852297,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-02",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔊 Islamic unity ensures regional dignity, prosperity: President Pezeshkian📌 Tehran, IRNA — President Masoud Pezeshkian described the unity among Islamic countries as an effective strategy to counter foreign pressure, neutralize sanctions, and realize the independence and prosperity of the region’s...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796284722415,
     "type": "drone",
     "location": "Bandar Abbas",
@@ -246159,6 +246174,57 @@
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "🟡 Current Updates: December 3, 2026🇮🇷 IranIranian maritime operations: Iranian drones and missiles reportedly struck at least 15 vessels attempting to leave the Strait of Hormuz under American protection between mid-November and the end of November. Some vessels were left disabled and adrift. Rep...",
     "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796320849576,
+    "type": "airstrike",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-12-03",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces:In response to the brutal Saudi aggression against our country and its heinous crimes against our people and their livelihoods.The Yemeni Armed Forces, with Allah's help, carried out four qualitative military operations:The first operation targeted Khalid Internationa...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796320820788,
+    "type": "airstrike",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-12-03",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🏴| The Saudi-led coalition’s acts of terror against children in northern Yemen.▪️@enemywatch",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/TwQxkerySGZw4AQDQ_kE45DZ5NOfhYgGh1i6Z3dkvHRYTVL1xE4CUqrHU0Y6J3cJxDXKMAfCjL8rxG8BvWaHFNYjmY3BdGuzmZDltj_UQEUU5jxDcmhx8s2cEz5wlnokZtSOJlJlazI4V2Ga5MfJrVQUe-VGqOyxWJ_qFtdglRrD-hiujg1mFlgI33s9Oxn9bqqULF0jGRjJl69xZheBh0i6-fVVEv3pRfPUApiZn0EDajAyO0bXDRT3m-csSIipml4SvqPx78OxIwrmRfWADhifr-nuKtcPg5OgJQt9GA-gT_M466LU2rcP8ey_G-FO5_vV5N4McA1GCHzoyW8_Gg.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/smJne0F6g6Ef-4xbSxTbeHxHlsVBUKtFGs7lrmEcMxqvszjo7TnuH899u86UFCxnX0uNofG85HTDpAJVVImYpC-86xD4j-NpvDi6lrKVsx9hV_clF8piH3-DASEtbIyNTO70I5URBKQUk27OT5LTdfgrDLRUD4LBCfrlBtncXBYDZlPjCy9CjDcyI_zvFVQOf-Pm06GVdKCHZFIraVSEFMUAKPLFpDde2Y-IcY3BSI4NUBIKUtm3jPaC47Lu15A6JQshRRN5ZE-ZgTvdXlcwVfANXX-wW2szQCbst5rnDBeNpo3dL1U_q-HrzP6PlegF4tTFHgoGTo7m8-HPrrAxvg.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/e9VtihLhT9OZAeeIQohPxPsDttN_5NJ263aBGiZ2sEhlEz3tkwnGiQmaCVUQpP6OGVK9-nWaTf36t7qcNY2y2Dlyf-iXYX2JeOgSFLF_0iLU3Kk7TFzvuy7zJ97SOerDsRJNI6dqeX6mLNHjGOBR53TWoq9J1iaUBIYqU-3qumhMTnCwfJjLAMz3hNn9v6YSRAnafCGNMdS6PCE2wayt7r-tyMmTRqDmxj0jNz2VHi4t9rEwgJk9B1ySNeOk9pJkS0XTD3CMfwYsy7MTG1wmHfoZ35yOa_0LMsSfOL_XO2F7DC2CAMm20tJnWzdWEmMbErNK6tA1p6ik2padpUnBZA.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/mxWUdzuHYnpGs-80YINqKUDN4Kh_ZhnSqkh7cOPEwFSeedfz7Ur4d1rlqZhg3w0gyLonRkgxxQ0psmGhzJeEMtfeLtWIXrdMnM6BLczE7dvkI2yXdscq_CmMt6L6mmQgPVzrUd-KJ_0sb2hiuphFTeGXTs2imJ-3An7sNRTdryL7b3DimZSAL253eQz0xa8a3KgAV3f92bOIMFsJ3IE7Dhw1DLsDgrS7u01mg85rzPPh-Qs5-4ylX--601oZmJFXxGtMfTH60Mte1WnESB0w3RohbERyo3kK3JQvTZMNHXgk4o9dOzDJpFRg9W7WBNu2Lb0ArRcif-cj2DuOIEAj0w.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/uh1dD0ol6fMEoKxsCLYbSE402tncU5FUHe9-XlQ7L1J8g6OTFBElBLy6pz_HKLXJn_HXPLk5wBHdn3Vi0MXO92U64No0psPcC2Sl-k43Osr-oP5DPctzmbLxMqHSGIrq8GoLI1MbtaZ5D_j_i1Uvj_C_bCBivLEAmmxSFHA5CTJdtEidsWzHqQCQNKsY1Mhula8D_cDaiUC76dMt49GIuYdO3K5bxLc76jYrai6IOh9fsV94YYHjWxCQiDEkK9BoygQPLEXAzGUEbOu9gX9VenOIS3egYYlGCuW3fGPIa8e8gp_BUIZC19AlVfLWlUzGqDj0anXU4RySjDti9AcPbA.jpg",
+        "type": "photo"
+      }
+    ],
     "verified": false
   },
   {

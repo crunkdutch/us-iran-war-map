@@ -192226,5 +192226,74 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 492238925,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-03",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Riyadh, Yemen: Yemeni Armed ForcesIn response brutal Saudi",
+    "location": "Riyadh, Yemen",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces:In response to the brutal Saudi aggression against our country and its heinous crimes against our people and their livelihoods.The Yemeni Armed Forces, with Allah's help, carried out four qualitative military operations:The first operation targeted Khalid International Airport and a critical target in the Saudi capital, Riyadh. The strikes were precise, thanks be to Allah, and caused damage to the targeted sites.The second operation targeted Pumping Station No. 10",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492244176,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-03",
+    "time": "TBD",
+    "title": "Ansar Allah Drone Strike — Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Yemeni Armed Forces shoot down Saudi Bayraktar TB2 armed reconnaissance drone over Saada GovernorateBy the grace of Allah, our Armed Forces shot down an armed reconnaissance drone of the Saudi enemy, a Bayraktar TB2, using an appropriate weapon while it was conducting hostile activities in the skies over Saada Governorate.❤ @enemywatch🔻🇵🇸",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/kP7j52C_BD-eZZQOF76BvVwwltDJbJmehQjsMJl1xNYkW1vYWwHxMeCYjnFtLpSE-5bRypkYc2LRZ1LTQZzHfmaC1SyEvLb0kBXfUyIl7qSWM9uhwoYNXIxYy9ZwuofJIaqGSgdF9x5snh0akK8Qxt6XGgwyYIiD_plTdthMjZa1S-SFiz2OiQNCD281lb_17OagI6GbeksdAd9K-kps0Pfe_TGGY--avApYd2H1-rpF_HG42_RQrh1V_VpRJ4oHW0TYcty2IU51DoU58R0KVLn9eIbUXL3hBqZF9DHvZ9gvgaeb9pVCU_Dz8Xh4aeqfnGk5vBVxUgUVaNsj29XGGg.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
