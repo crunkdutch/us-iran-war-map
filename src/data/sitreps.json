@@ -244085,6 +244085,10 @@
       {
         "url": "https://cdn5.telesco.pe/file/NM2J9IDx0AKT0e6aWK5WgemKk6H3lUcVc5ycsZTMCU8Yu-effHc9o9Fk2yqLualK81lFDQPNBjmXtet_6YJhwK7qZThiq_iO22DHBm5g-pP0R_3V9u2YngYE95hs2lS1AOpmzT85HL1TRuhzOKzhHs02LvaCdWe7fpWadsSFIzJoF8RyE1b2H8XUkSFilKTNspC1QauDdFqqq7fkQ7XJTApVk1IzPbGSf2SORSLCoZEaR6EaHe8W6wor8rVbl-t-VBnJuCfWWQXat7TG6dTPrs0EVo77sh7vkUzZGI8B9F0Ag4GtCTd_nDp_Pey966ue3Tj36AUeEQFv_dAk44t_7A.jpg",
         "type": "photo"
+      },
+      {
+        "url": "https://cdn5.telesco.pe/file/FPN43MGu-IHPkcfBkjZATb9S_BBAEIEEWppvIpRRFoYZfTNQhzAPY30k4JdJg-O5GJ9wUCUgG6lhTPx-Iurbeq95q8Upqb6kKGcgg97EEk2aGEih7LH1T9OgZer1jILfY7Fr9FMHyZSKr5BpcKg7o-scep7uVb7A7k46H30BjJVgaXg5wW-9Pmd8V7iaVsvNy5Shqsds2L4hOgTEyQLXYHk3qyu206oMi16J09-DHtFfyB24lf_Jo_mhPdKaT55xyqZ-9MlAVeTjpjZty2WjrGAkUhvBezlZnjeBN5NnIT8tS2d2iA3rY0ZYQZNoUxjAovrtR4i7ML4xo5Fb_GpO7A.jpg",
+        "type": "photo"
       }
     ],
     "verified": false
@@ -244190,6 +244194,21 @@
         "thumbnail": "https://cdn4.telesco.pe/file/fVo2dFIcIm9y8BD31fDFPsq2K9brBMGYwgzGiIWpPfA9jmlW12r0PMx7HcqrFlKRkDTZjlacVJH3w_QkIMnqKgDCmCyUYChUYMapfpMMqBOE62D9rMmryPHwSpTNf42XPZwf-Oe7vNX2bygCpa0B9Eu4MVBhc5pEadGPaAMTWL4i0cd2_PrzVG22uKsjz66-xB_2pgdgFIVcUcnkLfg9-_tuodil5fZzMQb_n4IJs5GrdPr4jsImIr6Z14hBjFbRM51S359HaiVr_zpmfb9Arz-tFonJ5gT9MjWNSrdr64itQHWiMX21E_DeBw4czPgdzwPqFdtvbJacsaW4m2j_Og"
       }
     ],
+    "verified": false
+  },
+  {
+    "id": 1796284736962,
+    "type": "drone",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-11-25",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Current Updates: November 24-25, 2026🇾🇪 YemenSaudi airstrikes continued across several Yemeni governorates, targeting residential areas, infrastructure, religious sites and civilian facilities:Saudi aircraft attacked Jabal Han in Taiz and carried out two airstrikes on Hayfan district, south of ...",
+    "media": [],
     "verified": false
   },
   {
@@ -245997,6 +246016,21 @@
     "source": "Ansar Allah",
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "🟡 Current Updates: December 2-3, 2026🇱🇧 LebanonIsraeli attacks and field movements until 10:00 a.m. on December 2Israeli artillery shelled Wadi Zibqin, the outskirts of Shebaa and Baraachit, Wadi Nahla between Majdal Salm and Shuqra, the Khiam plain, and the outskirts of Kafr Tebnit. Illumination...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796284722415,
+    "type": "drone",
+    "location": "Bandar Abbas",
+    "coordinates": [
+      27.1832,
+      56.2666
+    ],
+    "date": "2026-12-03",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Current Updates: December 3, 2026🇮🇷 IranIranian maritime operations: Iranian drones and missiles reportedly struck at least 15 vessels attempting to leave the Strait of Hormuz under American protection between mid-November and the end of November. Some vessels were left disabled and adrift. Rep...",
     "media": [],
     "verified": false
   },

@@ -189504,6 +189504,38 @@
     "media": []
   },
   {
+    "id": 492181230,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-11-25",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Sanaa, Hodeidah, Riyadh: Current Updates November 2425 2026 YemenSaudi",
+    "location": "Sanaa, Hodeidah, Riyadh, Jeddah, Strait of Hormuz, Persian Gulf, Red Sea, Lebanon, Yemen, Saudi Arabia, Israel, Gaza Strip",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Current Updates: November 24-25, 2026🇾🇪 YemenSaudi airstrikes continued across several Yemeni governorates, targeting residential areas, infrastructure, religious sites and civilian facilities:Saudi aircraft attacked Jabal Han in Taiz and carried out two airstrikes on Hayfan district, south of the governorate. An elderly man was killed in Saudi airstrikes east of Taiz, which also damaged homes and telecommunications networks. Saudi artillery targeted residential areas in the border district",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 491641730,
     "type": "intercept",
     "status": "confirmed",
@@ -191513,6 +191545,38 @@
     "media": []
   },
   {
+    "id": 492196953,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-01",
+    "time": "TBD",
+    "title": "Unknown Interception — Bahrain: American media November Iranian drone strike",
+    "location": "Bahrain",
+    "coordinates": [
+      26,
+      50.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "American media: On November 21, an Iranian drone strike destroyed a radar system belonging to a Patriot air defense battery in Bahrain, according to two officials.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 492055770,
     "type": "drone",
     "status": "confirmed",
@@ -191844,6 +191908,70 @@
       "other": 0
     },
     "description": "🎙 Tehran to UN chief: US-Israeli aggression against Iran must be condemned📌 Tehran, IRNA – Foreign Ministry spokesperson Esmaeil Baqaei has stressed that the US-Israeli military aggression against Iran must not be framed merely as a miscalculation, but must be firmly condemned.In a post on his X account late on Wednesday, Baqaei reacted to remarks by UN Secretary-General Antonio Guterres, who has described the US military attacks against Iran as a “miscalculation.”​“An unlawful war of choice -",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492191711,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "IDF/Israel Naval Operation — Yemen, Israel: Iran rejects allegations over Yemen Security",
+    "location": "Yemen, Israel",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 Iran rejects US allegations over Yemen at UN Security Council📌 New York, IRNA– Iran’s Ambassador and Chargé d’Affaires to the United Nations in New York, Gholamhossein Darzi, has rejected baseless US allegations against the Islamic Republic over the situation in Yemen.In a letter to the UN secretary-general and the Security Council president on Wednesday, Darzi rejected the baseless allegations raised by some delegations, including the United States, saying they have misused the Council’s pl",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492186470,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-03",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Bandar Abbas, Sanaa, Riyadh: Current Updates December 2026 IranIranian maritime",
+    "location": "Bandar Abbas, Sanaa, Riyadh, Strait of Hormuz, Persian Gulf, Lebanon, Yemen, Saudi Arabia, Israel, Port Said",
+    "coordinates": [
+      27.1832,
+      56.2666
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Current Updates: December 3, 2026🇮🇷 IranIranian maritime operations: Iranian drones and missiles reportedly struck at least 15 vessels attempting to leave the Strait of Hormuz under American protection between mid-November and the end of November. Some vessels were left disabled and adrift. Reports citing American officials indicate that fighting around the Strait has reached its highest intensity since the summer, with American forces sustaining more damage than the Department of Defense h",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []

@@ -50,7 +50,8 @@ const data: HormuzEntry[] = [
   { "date": "2026-10-17", "daily": 100, "label": "IMO data", "note": "International Maritime Organization" },
   { "date": "2026-10-20", "daily": 122, "label": "~122/day", "note": "🟡 Hourly Updates (+ve): October 20, 2026🇮🇷 Iran• Iranian security forces reportedly raided a suspected terrorist cell" },
   { "date": "2026-11-06", "daily": 130, "label": "~130/day", "note": "🔻 Strait of Hormuz will stay closed until US accepts its terms: Iran📌 Tehran, IRNA – Iran’s Armed Forces have control" },
-  { "date": "2026-11-07", "daily": 130, "label": "~130/day", "note": "🔻 Strait of Hormuz will stay closed until US accepts its terms: Iran📌 Tehran, IRNA – Iran’s Armed Forces have control" }
+  { "date": "2026-11-07", "daily": 130, "label": "~130/day", "note": "🔻 Strait of Hormuz will stay closed until US accepts its terms: Iran📌 Tehran, IRNA – Iran’s Armed Forces have control" },
+  { "date": "2026-12-03", "daily": 15, "label": "15 ships prevented", "note": "🟡 Current Updates: December 3, 2026🇮🇷 IranIranian maritime operations: Iranian drones and missiles reportedly struck" }
 ]
 
 export default data
