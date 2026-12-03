@@ -191751,5 +191751,69 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 492165516,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Airstrike — Strait of Hormuz: IRGC spokesperson America claims Strait Hormuz",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | IRGC spokesperson: If America claims the Strait of Hormuz is open, it should send several international journalists there:We are currently engaged in direct and indirect confrontation with one of the world’s most powerful militaries, in terms of both the size and quality of its armed forces, alongside several other countries. This war is an example of hybrid warfare, launched simultaneously across military, security, economic, perceptual and cognitive domains.The most complex form of warf",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492170753,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Hodeidah, Riyadh, Strait of Hormuz: Current Updates December 2026 LebanonIsraeli attacks",
+    "location": "Hodeidah, Riyadh, Strait of Hormuz, Lebanon, Syria, Yemen, Oman, Saudi Arabia, Israel",
+    "coordinates": [
+      14.7979,
+      42.9545
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Current Updates: December 2-3, 2026🇱🇧 LebanonIsraeli attacks and field movements until 10:00 a.m. on December 2Israeli artillery shelled Wadi Zibqin, the outskirts of Shebaa and Baraachit, Wadi Nahla between Majdal Salm and Shuqra, the Khiam plain, and the outskirts of Kafr Tebnit. Illumination flares were fired over Shebaa, while enemy tanks moved in the Khiam area. Two detonations were carried out in Ainatha.Further attacks on December 2: Israeli artillery shelling also targeted Al-Mansou",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
