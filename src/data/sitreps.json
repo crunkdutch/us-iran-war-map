@@ -1575,6 +1575,21 @@
     "verified": false
   },
   {
+    "id": 1796306387190,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2025-10-11",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📄 Death toll in Gaza rises to 74,809, health ministry reports📌 Tehran, IRNA — The death toll in Gaza from the Israeli regime’s aggression since October 2023 has risen to 74,809, with injuries reaching 176,416, Gaza Ministry of Health reports.According to a statement issued on December 12, during t...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1785208153637,
     "type": "airstrike",
     "location": "Isfahan",
@@ -245818,6 +245833,21 @@
     "verified": false
   },
   {
+    "id": 1796306369424,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-01",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#YemenYemeni Ministry of Foreign Affairs: The Saudi regime’s activities extend from Yemen to Lebanon and the rest of the region.The Saudi regime’s criminal activities are not limited to Yemen; they extend to Lebanon and all parts of the region.Whenever the Zionist “Israeli” project moves forward in ...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796176464030,
     "type": "drone",
     "location": "Riyadh",
@@ -246050,6 +246080,27 @@
       {
         "url": "https://cdn4.telesco.pe/file/Jiao6W50ywH3Dgj2q9qOZsyz0_IgD1aeQWSSg_GWZ8Jumw5NYx1uC2AfTcqi51vw4ZIZtlHK4rN826MWLe_kg1dLZgmONUkA36-R_rDfnshRmoHMuy1r6KODSia0PUYgGRsWBLjTUtAlERAWySyCOqWl5Z98dqr2AjY9bLKx0W8JRG5Du4TkJbZmM7TrfNUFe-h38Uk_XapOxGn_KUShiF_k8gfLUrEsQNxdY-_NGYGILQVtk93UHK2fRceXP1Zqk6x9twMPgHrQqPWtZYEVAIz1q6nsZw3BUl0MGkEkum5ptBXDZ45m24k0I8ze9ri83aISTe7DG7jmyDGLD2FyKA.jpg",
         "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796306455924,
+    "type": "drone",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-12-02",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 | The Yemeni Armed Forces’ military media published footage showing the wreckage of an Israeli Orbiter reconnaissance drone shot down while carrying out hostile activities over Saada Governorate on 2 December.🔻@enemywatch",
+    "media": [
+      {
+        "url": "https://t.me/enemywatch/65278",
+        "type": "video",
+        "thumbnail": "https://cdn1.telesco.pe/file/N0dhFZwSeevWMQms5aLlo31K98jH4FV0eoapU5cROtvq7cq0q8Di1XWDb_M5RUqZKArdTctWR4ZJfXetJ7nknFopA8bTmtmSua3ykYrqsqLKW3GpbmXpkFMHBIz0ba71j9ejsQHi9XG0bI_9n4_zZKm4AqGW49Knsm1YWZESwybE-urP0B92Y5OsBQvcmwLXnykIEH9rnsCSFW0_uKAwkDn0lHpHPL1WtpD00FBZiO1dqquYCm1o4OsW3t1ZygbiJl7YnIzrfJ5ALTcCMmGxOWH-tEqT8hj-rVQpcBvPbvqCcBCQ4UOCaNQ2QPEHI0LfdFNcZuvMoCnVwubSobKP6A"
       }
     ],
     "verified": false

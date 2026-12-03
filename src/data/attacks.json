@@ -191982,6 +191982,81 @@
     ]
   },
   {
+    "id": 492207440,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "Ansar Allah Naval Operation — Syria, Yemen: Syrian Regime Suffers Early Blow YemenThe",
+    "location": "Syria, Yemen",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇸🇾| Syrian Regime Suffers Early Blow in Yemen:The Syrian HTS regime has suffered an early severe blow in Yemen, with the Yemeni Army targeting several military commanders while they were monitoring frontline positions and operational axes.Those identified among the liquidated include:• Brigadier General Mohammed Saud: Commander of the Naval Forces• Abu Othman Zakaria: Chief of Staff of the Navy• Abu Subhi Talhadiya• Abu al-Hassan al-Khattabi: Republican GuardSeveral additional field commanders",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/YjXNXuzeKAL8n85ZYGbMT4LFEtjBb2p2ac02EQPiyo9nwuViVRySnh7_9l5YadbXtF1nIjV9NET6yhR3XphSpRKCmfFA_Xv0aDJpNNp9EDNu1id8pshffma8nTwtT0_5hfJ9ufPjpXlWXaKy_5gUiw9LmZt1QLg-EcvidzArKgmoHV6_WFAJxMn4MAYm9rzSbScwLR82BEnG4jW96UInr34crKFPHXVfIe1DH_oNB7W91eh6Vq23OJnNkx-1cGDuVfGCGci6KInqF46sdZQ1cEVkkPI0Zdq5nColf83X7TitM86sjuUCcnHXAMFnn4O8XIGNkRdD-_JGw46-HFG0Ew.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 492212685,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Yemen, Israel: Yemeni Armed Forces military media published",
+    "location": "Yemen, Israel",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 | The Yemeni Armed Forces’ military media published footage showing the wreckage of an Israeli Orbiter reconnaissance drone shot down while carrying out hostile activities over Saada Governorate on 2 December.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://t.me/enemywatch/65278",
+        "type": "video",
+        "thumbnail": "https://cdn1.telesco.pe/file/N0dhFZwSeevWMQms5aLlo31K98jH4FV0eoapU5cROtvq7cq0q8Di1XWDb_M5RUqZKArdTctWR4ZJfXetJ7nknFopA8bTmtmSua3ykYrqsqLKW3GpbmXpkFMHBIz0ba71j9ejsQHi9XG0bI_9n4_zZKm4AqGW49Knsm1YWZESwybE-urP0B92Y5OsBQvcmwLXnykIEH9rnsCSFW0_uKAwkDn0lHpHPL1WtpD00FBZiO1dqquYCm1o4OsW3t1ZygbiJl7YnIzrfJ5ALTcCMmGxOWH-tEqT8hj-rVQpcBvPbvqCcBCQ4UOCaNQ2QPEHI0LfdFNcZuvMoCnVwubSobKP6A"
+      }
+    ]
+  },
+  {
     "id": 492186470,
     "type": "drone",
     "status": "confirmed",
@@ -192009,6 +192084,38 @@
       "other": 0
     },
     "description": "🟡 Current Updates: December 3, 2026🇮🇷 IranIranian maritime operations: Iranian drones and missiles reportedly struck at least 15 vessels attempting to leave the Strait of Hormuz under American protection between mid-November and the end of November. Some vessels were left disabled and adrift. Reports citing American officials indicate that fighting around the Strait has reached its highest intensity since the summer, with American forces sustaining more damage than the Department of Defense h",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492217931,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-03",
+    "time": "TBD",
+    "title": "IDF/Israel Interception — Gilan, Lebanon, Israel: LebanonStatement issued Loyalty Resistance Bloc December",
+    "location": "Gilan, Lebanon, Israel",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#LebanonStatement issued by the Loyalty to the Resistance Bloc – December 3, 2026:The Loyalty to the Resistance Bloc considered that the authorities’ decision to refer the case of the Resistance truck detained in Dahr Al-Baydar to the Judicial Council is not based on the slightest legal grounds or justifications, and that the referral is driven by an unpatriotic agenda that translates a comprehensive coup plan against the national Resistance approach.In a statement issued following its meeting, ",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
