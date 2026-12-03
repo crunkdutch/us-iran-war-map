@@ -246035,6 +246035,26 @@
     "verified": false
   },
   {
+    "id": 1796299194675,
+    "type": "drone",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-02",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Destruction of an enemy reconnaissance drone over the Persian Gulf:Iranian Army Public Relations:An enemy reconnaissance drone was detected over the Persian Gulf, west of the Strait of Hormuz. After being brought under the control of the country’s integrated air-defence network, it was target...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/Jiao6W50ywH3Dgj2q9qOZsyz0_IgD1aeQWSSg_GWZ8Jumw5NYx1uC2AfTcqi51vw4ZIZtlHK4rN826MWLe_kg1dLZgmONUkA36-R_rDfnshRmoHMuy1r6KODSia0PUYgGRsWBLjTUtAlERAWySyCOqWl5Z98dqr2AjY9bLKx0W8JRG5Du4TkJbZmM7TrfNUFe-h38Uk_XapOxGn_KUShiF_k8gfLUrEsQNxdY-_NGYGILQVtk93UHK2fRceXP1Zqk6x9twMPgHrQqPWtZYEVAIz1q6nsZw3BUl0MGkEkum5ptBXDZ45m24k0I8ze9ri83aISTe7DG7jmyDGLD2FyKA.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1796284722415,
     "type": "drone",
     "location": "Bandar Abbas",

@@ -191945,6 +191945,43 @@
     "media": []
   },
   {
+    "id": 492202196,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Drone Strike — Strait of Hormuz, Persian Gulf: Destruction enemy reconnaissance drone over Persian",
+    "location": "Strait of Hormuz, Persian Gulf",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Destruction of an enemy reconnaissance drone over the Persian Gulf:Iranian Army Public Relations:An enemy reconnaissance drone was detected over the Persian Gulf, west of the Strait of Hormuz. After being brought under the control of the country’s integrated air-defence network, it was targeted and destroyed by the Army’s air-defence systems.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/Jiao6W50ywH3Dgj2q9qOZsyz0_IgD1aeQWSSg_GWZ8Jumw5NYx1uC2AfTcqi51vw4ZIZtlHK4rN826MWLe_kg1dLZgmONUkA36-R_rDfnshRmoHMuy1r6KODSia0PUYgGRsWBLjTUtAlERAWySyCOqWl5Z98dqr2AjY9bLKx0W8JRG5Du4TkJbZmM7TrfNUFe-h38Uk_XapOxGn_KUShiF_k8gfLUrEsQNxdY-_NGYGILQVtk93UHK2fRceXP1Zqk6x9twMPgHrQqPWtZYEVAIz1q6nsZw3BUl0MGkEkum5ptBXDZ45m24k0I8ze9ri83aISTe7DG7jmyDGLD2FyKA.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 492186470,
     "type": "drone",
     "status": "confirmed",
