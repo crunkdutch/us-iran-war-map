@@ -193211,5 +193211,69 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 492396890,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-04",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Tehran, Israel: behavior fueled deep distrust hatred among",
+    "location": "Tehran, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🌍 US behavior has fueled deep distrust, hatred among Iranians: President Pezeshkian📌 Tehran, IRNA — The US behavior, including its attack on Iran in the middle of negotiations, has created deep distrust and hatred toward Washington among the Iranian people, President Masoud Pezeshkian said in a meeting with Pakistani Prime Minister Shehbaz Sharif.In the meeting, held on the sidelines of the 18th Summit of the Economic Cooperation Organization (ECO), Pezeshkian said that Iran has always been an",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492402171,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-04",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Ramat David Airbase, Israel: Enemy_MediaIsraeli Enemy Army Radio helicopter that",
+    "location": "Ramat David Airbase, Israel",
+    "coordinates": [
+      32.6667,
+      35.1833
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_Media“Israeli” Enemy Army Radio: The helicopter that was hit was the squadron commander's helicopter. He had been summoned from Ramat David Airbase and arrived in the area within a short time. The squadron commander reported that during the incident, he felt the helicopter being hit by gunfire, but continued flying for approximately another hour.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
