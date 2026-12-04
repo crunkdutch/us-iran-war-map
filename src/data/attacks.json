@@ -193275,5 +193275,37 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 492407453,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-04",
+    "time": "TBD",
+    "title": "Unknown Naval Operation — Tehran, Strait of Hormuz, Oman: Araghchi leaders explicitly backed Irans plan",
+    "location": "Tehran, Strait of Hormuz, Oman, Iraq",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 Araghchi: ECO leaders explicitly backed Iran’s plan to end war, reopen Strait of Hormuz📌 Tehran, IRNA — Foreign Minister Abbas Araghchi says Iran has proposed a plan addressing the interests of both sides, which was welcomed by members of the Economic Cooperation Organization (ECO).If these proposals are considered, the Strait of Hormuz could be reopened rapidly, paving the way for negotiations toward a final agreement — a plan that the ECO Summit leaders explicitly supported in the Tehran D",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
