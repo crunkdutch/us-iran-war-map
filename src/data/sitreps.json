@@ -243638,6 +243638,10 @@
       {
         "url": "https://cdn5.telesco.pe/file/NM6LZOD_S-LDhQ8-JcxBhuw17usgWD_jsh5fUAWrSN5Jzm195Y5-Iq_6zg6Kavoo6sisLLazXs8K8mQLrRlj2HAiEae17g9k9apZH165E6HZSeNvZGHCEG1bk-Jagzz4sW8o4liKeoGeOPbQpEUDhA8lyRplntUkBdowpCxEZ7yJHcpGvGO7U-xlNr8fHu34nFZNN9Os-MlZPQTjp7MlTSE0LlMnhqb_NBc7UT3txivR_t6dnLh4-DibKmHv79-GjXR4is-2zppYyQ-xIfCDYXkaiOdCOv6GclyFhu9QmbdIk1Xv567DTT_GXG52OEi8cyVMtEpxf9Hy-_WLJ3rToA.jpg",
         "type": "photo"
+      },
+      {
+        "url": "https://cdn5.telesco.pe/file/ChkLVbcQtRyCvXFHqHEGFvgTjeTlKNtUOS1ai1sChRHAnFQI_myg9HIcjdszBJS8s5W2Frum6ak4ATUVOZlVFODjNnk7-XK7ydKTTBBVmeWNoW7OaSzAYPyfZaPKIjYCsgfkzKx2LhDsnukB22BfiiD9nx_JwJZAGcvJFqMit82Cr9uAIErsjqa324LJQmdqw7usy8GNqdDvpTgalFXNSyI0An3OAp9tYMzy17l-8oA2kTEyExFvsx3kpqtOOo-lSPLBUQNo4TNSEX1v7KcTxjNRD6bTQt43MR68X6xK0svMF6-Pbvl0jkwI9hEgECG6p-Wse_Be0RetOP5gcxXqTw.jpg",
+        "type": "photo"
       }
     ],
     "verified": false
@@ -246364,6 +246368,51 @@
     "source": "Telegram (irna_en)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "💬 Security in Persian Gulf, Strait of Hormuz cannot be achieved at expense of Iran’s sovereign rights: Envoy📌 New York, IRNA – Iran’s Ambassador and Chargé d’Affaires to the United Nations in New York, Gholamhossein Darzi, says security in the Persian Gulf, the Sea of Oman and the Strait of Hormuz...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796369943236,
+    "type": "missile",
+    "location": "Minab",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "date": "2026-12-02",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "💬 Iran’s envoy calls for accountability over US, Israeli crimes against Iranian people📌 London, IRNA — Iran’s ambassador to the Netherlands, Hadi Farajvand, has outlined the crimes committed by the United States and the Israeli regime against the Iranian people, stressing the need to hold those re...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796369897840,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-02",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaHebrew Channel 15 military correspondent:The Chief of Staff has approved the 2027 military operations plan, which has also been distributed to commanders.At the heart of the plan is returning the army to regular training, dismantling reserve forces, while simultaneously maintaining a bro...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796369868170,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-02",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaHebrew Channel 12:From “Israel’s” perspective, the campaign against Hezbollah is neither over nor resolved merely by inflicting damage on infrastructure in southern Lebanon. The “Israeli” test lies in the ability to prevent Hezbollah and Iran from rebuilding the necessary infrastructure....",
     "media": [],
     "verified": false
   },

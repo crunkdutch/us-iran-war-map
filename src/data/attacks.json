@@ -192371,6 +192371,70 @@
     "media": []
   },
   {
+    "id": 492291480,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "IDF/Israel Missile Strike — Minab, Israel, Gaza Strip: Irans envoy calls accountability over Israeli",
+    "location": "Minab, Israel, Gaza Strip",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "💬 Iran’s envoy calls for accountability over US, Israeli crimes against Iranian people📌 London, IRNA — Iran’s ambassador to the Netherlands, Hadi Farajvand, has outlined the crimes committed by the United States and the Israeli regime against the Iranian people, stressing the need to hold those responsible accountable.Addressing the 25th session of the Assembly of States Parties to the International Criminal Court (ICC) in The Hague on Thursday, Farajvand outlined the dimensions of crimes comm",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492296741,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Lebanon: Enemy_MediaHebrew Channel military correspondentThe Chief St...",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_MediaHebrew Channel 15 military correspondent:The Chief of Staff has approved the 2027 military operations plan, which has also been distributed to commanders.At the heart of the plan is returning the army to regular training, dismantling reserve forces, while simultaneously maintaining a broad routine of heightened alert in preparation for any developments across the border.However, there is an important caveat: the 2026 schedule lasted exactly two months before war broke out in southern",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 492186470,
     "type": "drone",
     "status": "confirmed",
