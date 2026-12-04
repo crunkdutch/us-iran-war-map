@@ -188745,6 +188745,102 @@
     "media": []
   },
   {
+    "id": 492375776,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-11-24",
+    "time": "TBD",
+    "title": "Hezbollah Drone Strike — Lebanon, Israel: Enemy_MediaMaariv Hebrew newspaper Ashkenazi During last",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_MediaMaariv Hebrew newspaper – Avi Ashkenazi:– During the last war, Hezbollah identified a weakness in the “Israeli” army’s ability to provide protection against the threat posed by fiber-optic-guided drones.– Hezbollah exploited this advantage and attacked maneuvering forces in southern Lebanon, as well as targets inside “Israeli” territory, using these drones.– The fiber-optic drone has become a weapon resistant to other methods of attack used in warfare. Since it operates through remot",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492381053,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-24",
+    "time": "TBD",
+    "title": "Saudi Arabia Airstrike — Jeddah, Red Sea: Armed Forces reiterate that Jeddah Port",
+    "location": "Jeddah, Red Sea",
+    "coordinates": [
+      21.5433,
+      39.1728
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "The Armed Forces reiterate that Jeddah Port and all Saudi enemy ports along the Red Sea coast will be targets for our forces if the enemy carries out its threats to bomb Al Hudaydah Port.We warn employees, workers, and anyone present near these ports to evacuate them immediately and stay away from them. We also call on all shipping companies to immediately withdraw their vessels from these ports.http://t.me/army21ye",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492386331,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-11-24",
+    "time": "TBD",
+    "title": "Hezbollah Interception — Lebanon, Israel: LebanonHighlights Hezbollah SecretaryGeneral Eminence Sheikh...",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#LebanonHighlights of Hezbollah Secretary-General His Eminence Sheikh Naim Qassem’s (may God protect him) speech at the ceremony marking the launch of the encyclopedia “Nahj Al-Balagha Explanation” by Martyr Sayyed Hashem Safieddine (may his soul be sanctified):– As Hezbollah, we accepted the Taif Agreement and Constitution as a political covenant for all Lebanese, bringing us together and correcting the course with regard to our one homeland under the umbrella of the Constitution.– According to",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 491462600,
     "type": "airstrike",
     "status": "confirmed",
@@ -192920,6 +193016,38 @@
     "media": []
   },
   {
+    "id": 492370500,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-03",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Tehran, Israel: Baqaei Europe Where were when Iran",
+    "location": "Tehran, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⚡️ Baqaei to Europe: Where were you when Iran was targeted by US and Israel?📌 Tehran, IRNA — Foreign Ministry spokesperson Esmaeil Baqaei has once again criticized Europe for its complete silence and putting a blind eye to the illegal and unjustified wars launched and the assassination drive carried out jointly by the United States and the Israeli regime against Iran over the past years.In a post on his X account on Friday, Baqaei reacted to recent remarks by French President Emmanuel Macron, w",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 492349406,
     "type": "airstrike",
     "status": "confirmed",
@@ -193051,5 +193179,37 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 492391610,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-04",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Syria, Israel: Enemy_MediaIsraeli media Israeli army helicopters apparently",
+    "location": "Syria, Israel",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_Media\"Israeli\" media: One of the “Israeli” army helicopters apparently sustained a direct hit from gunfire by armed individuals in southern Syria before managing to land safely.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
