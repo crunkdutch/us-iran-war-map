@@ -246353,6 +246353,21 @@
     "verified": false
   },
   {
+    "id": 1796364156066,
+    "type": "naval",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-02",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "💬 Security in Persian Gulf, Strait of Hormuz cannot be achieved at expense of Iran’s sovereign rights: Envoy📌 New York, IRNA – Iran’s Ambassador and Chargé d’Affaires to the United Nations in New York, Gholamhossein Darzi, says security in the Persian Gulf, the Sea of Oman and the Strait of Hormuz...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796284722415,
     "type": "drone",
     "location": "Bandar Abbas",
@@ -246416,6 +246431,51 @@
         "type": "photo"
       }
     ],
+    "verified": false
+  },
+  {
+    "id": 1796364126128,
+    "type": "rocket",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "date": "2026-12-03",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇱🇧 | Beirut Protests and Escalating Clashes with the Lebanese Army:• Demonstrators gathered at Martyrs’ Square in Beirut to reject the government’s decision to refer the Deir el-Qamar truck case to the Judicial Council, alongside protests against the prosecution and detention of Resistance members...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796364176165,
+    "type": "missile",
+    "location": "Qeshm Island",
+    "coordinates": [
+      26.95,
+      56
+    ],
+    "date": "2026-12-03",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Current Updates: December 3-4, 2026🇾🇪 YemenSaudi attacks on Saada: Saudi missile strikes targeted the eastern part of Saada city. Saudi forces also launched missile attacks on the border district of Al-Dhahir, west of Saada province. A Saudi attack on a house on the outskirts of Saada city kill...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796364139097,
+    "type": "airstrike",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-03",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇶 | #IraqiResistance | Media Office of Iraq’s Harakat al-Nujaba Islamic Resistance Movement:Reiterating the previously stated positions of Sheikh Akram al-Kaabi, Secretary-General of the Nujaba Movement, we once again declare that we will not lay down the Resistance’s weapons until the appearance...",
+    "media": [],
     "verified": false
   },
   {
