@@ -192918,5 +192918,138 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 492349406,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-04",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Lebanon, Israel: This confrontation between Hezbollah Resistance factions",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇱🇧 ✊ | This is not a confrontation between Hezbollah or the Resistance factions and the Lebanese government. What is unfolding is a direct confrontation between the Lebanese people and a Zionist-American-Saudi-backed ruling regime that claims to govern in the name of their sovereignty while acting against their national interests. This is not a battle being fought by Hezbollah alone, nor is it a struggle confined to Resistance supporters. It is a collective stand by the free people of Lebanon,",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492354678,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-04",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Tehran, Muscat, Syria: Ongoing Developments December 2026 MaritimeOil tanker",
+    "location": "Tehran, Muscat, Syria, UAE, Oman, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IDF",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Ongoing Developments: December 4, 2026🇦🇪 UAE / MaritimeOil tanker damaged: An oil tanker was damaged near the UAE coast, with a fire breaking out in its engine room.🇸🇾 Occupied SyriaAttack on Israeli military vehicles: Syrian militants fired RPG rounds at Israeli military vehicles in southern Syria, according to Hebrew-language Channel 15.Armed cell targets Israeli drone: Footage emerged showing an armed cell that targeted a drone belonging to the Israeli occupying army in southern Syria.",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492359951,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-04",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Syria, Israel: Enemy_Media Israeli Enemy Army Radio suspects",
+    "location": "Syria, Israel",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_Media “Israeli” Enemy Army Radio: The suspects in the Syrian area opened fire on an “Israeli” army drone that was taking part in search operations to locate them. Following the gunfire, the Air Force scrambled combat helicopters towards the suspects…",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492365225,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-04",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Israel: Enemy_MediaIsraeli media projectile fired during clash",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_Media\"Israeli\" media: An RPG projectile was fired during the clash towards an “Israeli” military position in the Golan Heights.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/gNDcfYndh2Rfbuy4YxPD4qv5OLHUOkgEYJk3ZItf9I-n2AxDmUDcUBFVGC5AbP9m9-6F0DGsQ_WndexlGq43Sz5wgtLiJW1Up_T1fWZ_RDftWlo-3RtFgJ6_Z4g2qTRmqisnyHBaSS0a8SiS1BEMJeB4olwb_kWlJdOiWgI6YQXatzCn77MhG7kgqyYd4kBm5IGTkn0FwtD3GmcnYNdydrX9FD5aM7LarWzJ2WLwqSfKuMcO5KMrabEyme2Wr8Sp5W3evovllsIyCBiW4p-7wBKoaWD-hS6mkthKVxp3uuVPYYtRhm7IQ_EfRNf0npc4CSddfft8smEPrko_aGFr-g.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]

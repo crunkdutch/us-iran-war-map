@@ -246848,6 +246848,131 @@
     "verified": false
   },
   {
+    "id": 1796391427185,
+    "type": "airstrike",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "date": "2026-12-04",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇱🇧 ✊ | The rise of the Resistance and free people across Lebanon is neither sudden nor spontaneous. It is the culmination of years of mounting anger against a regime that has remained silent in the face of israel’s aggression while turning against the very people who have borne the brunt of occupa...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796391467064,
+    "type": "drone",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-04",
+    "source": "IDF",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Ongoing Developments: December 4, 2026🇦🇪 UAE / MaritimeOil tanker damaged: An oil tanker was damaged near the UAE coast, with a fire breaking out in its engine room.🇸🇾 Occupied SyriaAttack on Israeli military vehicles: Syrian militants fired RPG rounds at Israeli military vehicles in southern...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796391419231,
+    "type": "airstrike",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "date": "2026-12-04",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media “Israeli” Enemy Army Radio: A short while ago, four armed suspects were spotted in the Syrian-“Israeli” border area, hundreds of metres from the border. Large forces rushed to the scene and began combing operations. Alert levels were raised in the Golan Heights adjacent to the area.#Mil...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796391453049,
+    "type": "drone",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "date": "2026-12-04",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media “Israeli” Enemy Army Radio: The suspects in the Syrian area opened fire on an “Israeli” army drone that was taking part in search operations to locate them. Following the gunfire, the Air Force scrambled combat helicopters towards the suspects…",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796391437600,
+    "type": "airstrike",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "date": "2026-12-04",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaKan Hebrew Channel: Some of the suspects on the Syrian border have been neutralized. The incident is still ongoing.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796391468905,
+    "type": "airstrike",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "date": "2026-12-04",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media Kan Hebrew Channel: Some of the suspects on the Syrian border have been neutralized. The incident is still ongoing. #Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796391506715,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-04",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media\"Israeli\" media: An RPG projectile was fired during the clash towards an “Israeli” military position in the Golan Heights.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796391494961,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-04",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media \"Israeli\" media: An RPG projectile was fired during the clash towards an “Israeli” military position in the Golan Heights. #Military_Media",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/gNDcfYndh2Rfbuy4YxPD4qv5OLHUOkgEYJk3ZItf9I-n2AxDmUDcUBFVGC5AbP9m9-6F0DGsQ_WndexlGq43Sz5wgtLiJW1Up_T1fWZ_RDftWlo-3RtFgJ6_Z4g2qTRmqisnyHBaSS0a8SiS1BEMJeB4olwb_kWlJdOiWgI6YQXatzCn77MhG7kgqyYd4kBm5IGTkn0FwtD3GmcnYNdydrX9FD5aM7LarWzJ2WLwqSfKuMcO5KMrabEyme2Wr8Sp5W3evovllsIyCBiW4p-7wBKoaWD-hS6mkthKVxp3uuVPYYtRhm7IQ_EfRNf0npc4CSddfft8smEPrko_aGFr-g.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",
