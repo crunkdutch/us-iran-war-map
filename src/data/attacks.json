@@ -192854,5 +192854,69 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 492338865,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-03",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Tehran, Strait of Hormuz, Persian Gulf: Three more tankers explode after hitting",
+    "location": "Tehran, Strait of Hormuz, Persian Gulf",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 Three more oil tankers explode after hitting mines in Strait of Hormuz: IRGC Navy📌 Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy has announced that three violating oil tankers caught fire after striking naval mines in the Strait of Hormuz.In a statement issued on Friday, the IRGC Navy said that three offending oil tankers struck naval mines in the Strait of Hormuz, triggering powerful explosions and intense fires.​Three oil tankers caught fire and exploded after striking nav",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492344135,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-03",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Lebanon: LebanonHezbollah Political Council Member Wafiq Safa",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#LebanonHezbollah Political Council Member Wafiq Safa:– The authority that cannot even remove firecrackers from you will never be able to take away your weapons. No one ever born can take away the weapons.– The group that beat the child who was shouting “O’ Watan&#33;” is the one that should be referred to the Judicial Council.#Popular_Friday_of_Wrath#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
