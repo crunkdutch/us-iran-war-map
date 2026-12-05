@@ -247453,6 +247453,52 @@
     "verified": false
   },
   {
+    "id": 1796470845263,
+    "type": "airstrike",
+    "location": "Doha",
+    "coordinates": [
+      25.2854,
+      51.531
+    ],
+    "date": "2026-12-04",
+    "source": "Egypt",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "On the sidelines of the Doha Forum , Iran's Foreign Minister Araghchi took a commemorative photo with his counterparts from Turkey, Egypt, Jordan, Norway, and Kuwait.📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/tIZ8riz-C5O-4qDYVoHAum2QjkWUPv0no6mJoWigCIpY30zOfhCNs31mI7zkR5xd6OFQhKkzMvygEcqqVJvNjxoslFJtyeJ_6D759MHur9szUR4zRNGj6jXJp8Clybmup1AUIe1Rju07BJubhwSnvq-ZJFwSa4YYFAZMTTLlJChzlUiKPcJz_em7WKyu7FUu1UeNq31X2e20TVA6849_UyxFBqwz5KUK0f_sPnlsFq_cNjdBF1imRF49l82TDx9l-OtVSTrzH86qi6owKxLawqeZNMbDeR_ON0nkbU4Tg2oj9x4h8m18nr9XXx78LOwYQVDhLGuNR8FkKex-R2ycHQ.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796470834103,
+    "type": "airstrike",
+    "location": "Bahrain",
+    "coordinates": [
+      26,
+      50.5
+    ],
+    "date": "2026-12-04",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "Several Bahraini citizens staged a demonstration in the Al-Bilad Al-Qadim area, protesting the trial of the country's religious scholars and calling for an end to the judicial proceedings and to mistreating religious figures.📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/c71be2079e.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/GIwqN04BQ3XM8YkAYmHJD9Ee34avn72_Yy1DIxMPlX4n4obC5khsNKhmOr-PGfhEfltngCHU2VyaCzee53SfbPObqpy0X_gltMCefsh31rVnUIXl1cbJQQd70apNmeB2QUokuWIfzbSTtZTKgQDju41EcSHpGTqm8IIbjmY9PbBs4Vf0Ihza6kzCltFOvoPfm1MPvc2UilvxwA-lSAgfhnUUh57NF8-SGtIhFOxFogal4tlLEIBAW2MXfrpd9LB5TvjTvTVAKW-MuPE8nh7fy15zIMiOE7r_z3sE03mBjLFR3kNLMThvackNlDqPJAIOgIfEteJpQQE0eRq5hP5plA"
+      },
+      {
+        "url": "https://t.me/Irna_en/42922",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/GIwqN04BQ3XM8YkAYmHJD9Ee34avn72_Yy1DIxMPlX4n4obC5khsNKhmOr-PGfhEfltngCHU2VyaCzee53SfbPObqpy0X_gltMCefsh31rVnUIXl1cbJQQd70apNmeB2QUokuWIfzbSTtZTKgQDju41EcSHpGTqm8IIbjmY9PbBs4Vf0Ihza6kzCltFOvoPfm1MPvc2UilvxwA-lSAgfhnUUh57NF8-SGtIhFOxFogal4tlLEIBAW2MXfrpd9LB5TvjTvTVAKW-MuPE8nh7fy15zIMiOE7r_z3sE03mBjLFR3kNLMThvackNlDqPJAIOgIfEteJpQQE0eRq5hP5plA"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",
