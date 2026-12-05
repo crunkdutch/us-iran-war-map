@@ -244587,6 +244587,10 @@
       {
         "url": "https://cdn5.telesco.pe/file/nnh8bL5y8PCx2ZwT4of29lDnZtZu1C-2_O92UOG3p8AU1Niu0dwGdfPGD8Iw8QNGi-FQMQKcbVLEY-VJIem-AHVPLExVmcywUa2Y_itTMnMaTOikBLZzC9IUUsD5MFPBcIeTkZ-2hcZQqi756vRJqudXX1tShKZtgV50LjSyflwGIQ8zG2ZOZzcBuEQe9CPT_X_UVC3piAKE031cXvy3EThn7imGvmMBL0DqA4ANoK9NuBkZIhwFz7SgJ8ysO4zrY_OmuA6wOVpOpXyfrEsLhvnkTbrrU54CC710pzytdfqC7mqh3gduvdm2tF4ko3sARTgPHO1Pg6NYmvyosnO-_w.jpg",
         "type": "photo"
+      },
+      {
+        "url": "https://cdn5.telesco.pe/file/jUL4pS0qsDVQ-5vJZ95MHiCF9EfJPzIzfIDtlRVifT3HshEWfTYPvoNGGYuRKPFrVnJl7q_NVIwxZhRfFcng3QXMQt6-RpXrB688slpZBg0kpk14IgWq29gS4LYAZLe9G111EwlzNN0zdaJuDaJ9A8QFWdy8SEnNfkU6RoxWhLYFEG2RdHUhAxNmtUQYhAtb3YVLiy9DHiQFjE4GdzhpwMd9uNFVq5nL4goSiH7O2KVeW7jIk0cF_ti3RmuRlUclEsf-jewLNFG1GjJrjmUbu6eoM9qiJxi3JSNFEfIHVamJkQ1cBtFBH-D848AxD5lgoNqoJnuIPkco4KTOw2c7-A.jpg",
+        "type": "photo"
       }
     ],
     "verified": false
@@ -246983,6 +246987,26 @@
     "verified": false
   },
   {
+    "id": 1796456490115,
+    "type": "missile",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-12-03",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Over the past 24 hours, Saudi warplanes carried out 94 airstrikes and missile attacks targeting civilian sites in the capital, Sanaa, and the governorates of Taiz, Lahj, Saada, Ibb, Hudaydah, Amran, Dhamar and Al-Jawf.The at...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/CFQsGerHqowVWZthutSmHAN2qyH_6c94PghUv_PG3o1StfX2SC3w-XzVzG34hJLv9t5W08Yh4iyvbvRvJxL1Dx_-cgRE7nlJI00SOSKdt2IzZ0aegIThMLV_aHxepBP3om-VbSVqOqS1q9QBf_CgfB4CFs5Y7Bsfq0vz2W-HQYzsRC90NfbohasO6MC9sgMEEhLAcXNNrrzK9jl8t1Rq2ktiLA0Go5sUiD6RHhnyfC7CNFrAeaA9lw2N5TXyz8pzW1D5SL0A5j4jdXW3FDYO6E5a7xZTMcXu3bbj1ge5WIhv_q7i0l51v3uW-BWVjDs_uHpz--43tZZTlXC0nLdUHg.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1796384231030,
     "type": "airstrike",
     "location": "Lebanon",
@@ -247300,6 +247324,41 @@
     "source": "Telegram (enemywatch)",
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "— The gathering of Muqtada al-Sadr’s supporters in Iraq is part of a project, just like the issue surrounding Abdolhamid. The enemy is seeking to provoke disputes on multiple fronts.We must respond, but we must not become emotional. Every point should be addressed with evidence, courtesy and composu...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796456437643,
+    "type": "intercept",
+    "location": "Gilan",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "date": "2026-12-04",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "⚓️ | Capture of an unmanned vessel belonging to the American terrorist army in the strategic Strait of HormuzNavy of the Islamic Revolutionary Guard Corps:With the help of Almighty God, last night an American unmanned vessel was caught by the brave and vigilant IRGC Navy personnel in the waters of t...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/d5Edxl4T0hI_iPGLnsU4Rc19V02cjFfkaIUl4oTXusRjX6Wt7JolLR6e25o1WF2jf_cA6daTKW3RCTwwh-jL3IsNx76DIE_vpSKap9sFbELm3HoSiDEteNCRcKJAB45PUn0lC6b6lrOEGCcWChk4xPPhgUEFHo6J14qkVF5DwQWIecYP3O1xvCE6mEc_Ld0tZi8CVBJAT-w6-6CTjW0cfDi9zSqfNLZO9duRSFKAOFMMH3X74TURSaVkQJ8GdG1LvhUH5mKPhGM_Y98FrkDWsk2OQgDuH_NEc2u1gvyjFjhn3aesP-psl066EiCABSQLzi6A3mKdHE61ZtMJ8RaXiA.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796456465835,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-04",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔻 Araghchi in Qatar to attend Doha Forum📌 Tehran, IRNA — Foreign Minister Abbas Araghchi has arrived in Qatar to participate in the Doha Forum.Araghchi made the visit on Saturday morning. While attending the event and explaining Iran’s positions regarding regional and international developments, h...",
     "media": [],
     "verified": false
   },

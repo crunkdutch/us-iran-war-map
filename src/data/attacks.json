@@ -193048,6 +193048,43 @@
     "media": []
   },
   {
+    "id": 492444455,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-03",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Sanaa, Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Sanaa, Yemen",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Over the past 24 hours, Saudi warplanes carried out 94 airstrikes and missile attacks targeting civilian sites in the capital, Sanaa, and the governorates of Taiz, Lahj, Saada, Ibb, Hudaydah, Amran, Dhamar and Al-Jawf.The attacks were carried out by F-15 and Typhoon aircraft that took off from Khamis Mushait and Taif airbases, alongside missile attacks launched from Najran and Jizan. The strikes left dozens of people mar",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/CFQsGerHqowVWZthutSmHAN2qyH_6c94PghUv_PG3o1StfX2SC3w-XzVzG34hJLv9t5W08Yh4iyvbvRvJxL1Dx_-cgRE7nlJI00SOSKdt2IzZ0aegIThMLV_aHxepBP3om-VbSVqOqS1q9QBf_CgfB4CFs5Y7Bsfq0vz2W-HQYzsRC90NfbohasO6MC9sgMEEhLAcXNNrrzK9jl8t1Rq2ktiLA0Go5sUiD6RHhnyfC7CNFrAeaA9lw2N5TXyz8pzW1D5SL0A5j4jdXW3FDYO6E5a7xZTMcXu3bbj1ge5WIhv_q7i0l51v3uW-BWVjDs_uHpz--43tZZTlXC0nLdUHg.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 492349406,
     "type": "airstrike",
     "status": "confirmed",
@@ -193386,7 +193423,12 @@
     "description": "🇮🇷 ❌ 🏴‍☠️ | BREAKING: An American F-16 reportedly “went down” today in the Strait of Hormuz, and the pilot was rescued using an unmanned vessel. Notably, the initial wording explicitly described the aircraft as having “gone down,” rather than having crashed.However, subsequent reports state that the pilot ejected and was rescued by the US Air Force before being transferred for medical treatment. The pilot’s actual condition remains unclear, and the possibility of fatal injuries has not been r",
     "satelliteImage": null,
     "videoUrl": null,
-    "media": []
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/LzzSCmclQUO_iI4S0tq2dRCr4FWJHZFmrbxQbZGqfHXLRFQn8lC1hfPEddGsBGhuLOvgoFHsbd-8mMOrm08MrbpKqRwJ09-0z-ohsianyMnSHQ1dfYNjpdzGp5a6x9M4GTKsfS0KOZVhpz-LOzi8QOKyGVPmBK_KoxbQJ8f9FZPQfb70yPALUqthVS2LKLOeOWMjf-JirXG8daznZErs3QwuiWc09VNG7WEBgmz3__sXfYp1q8ZmPkBGkfsrjQybdvwuYiNoW-e_QiKYAlPzAMV8D-gABR0VyAfZdzXzOEVMe-PFmmIAh8HYoTymFSLLqSvgzTI44bx_hDnLocmdcg.jpg",
+        "type": "photo"
+      }
+    ]
   },
   {
     "id": 492423305,
@@ -193517,6 +193559,43 @@
       "other": 0
     },
     "description": "— The gathering of Muqtada al-Sadr’s supporters in Iraq is part of a project, just like the issue surrounding Abdolhamid. The enemy is seeking to provoke disputes on multiple fronts.We must respond, but we must not become emotional. Every point should be addressed with evidence, courtesy and composure. The people of Iraq are dear to us. We witnessed their remarkable participation in the Leader’s funeral procession. However, every country has people with different schools of thought and political",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/d5Edxl4T0hI_iPGLnsU4Rc19V02cjFfkaIUl4oTXusRjX6Wt7JolLR6e25o1WF2jf_cA6daTKW3RCTwwh-jL3IsNx76DIE_vpSKap9sFbELm3HoSiDEteNCRcKJAB45PUn0lC6b6lrOEGCcWChk4xPPhgUEFHo6J14qkVF5DwQWIecYP3O1xvCE6mEc_Ld0tZi8CVBJAT-w6-6CTjW0cfDi9zSqfNLZO9duRSFKAOFMMH3X74TURSaVkQJ8GdG1LvhUH5mKPhGM_Y98FrkDWsk2OQgDuH_NEc2u1gvyjFjhn3aesP-psl066EiCABSQLzi6A3mKdHE61ZtMJ8RaXiA.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 492449745,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-04",
+    "time": "TBD",
+    "title": "Unknown Interception — Strait of Hormuz: Spokesperson Khatam alAnbia Central HeadquartersAccording do...",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Spokesperson for the Khatam al-Anbia Central Headquarters:According to documented information and data obtained from the country’s air defense systems, the crash of a U.S. F-16 fighter jet in the Strait of Hormuz was the result of a missile launched by another U.S. F-16 fighter jet. Technical and informational investigations indicate that this incident occurred due to a grave operational error and misjudgment by the Centcom command center; the frustrated and exhausted U.S. military, facin",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
