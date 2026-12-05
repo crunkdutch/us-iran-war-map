@@ -245037,6 +245037,152 @@
     "verified": false
   },
   {
+    "id": 1796485349709,
+    "type": "intercept",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-11-27",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Current Updates: November 26-27, 2026🇾🇪 YemenSaudi airstrikes targeted Sanaa and Hodeidah. In Hodeidah, several Saudi airstrikes struck the sewage treatment station in Al-Mina district, destroying the facility and putting it out of service. The station served the densely populated district.Saud...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796485292826,
+    "type": "airstrike",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-11-27",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "— Saudi massacres of Yemenis have intensified. Today, Saudi warplanes bombed a gathering of children, while reports of further massacres emerged yesterday. Eleven civilians, most of them children, were killed in a Saudi-led airstrike targeting a residential building in the city of Al-Turbah, south o...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796485313670,
+    "type": "naval",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-11-27",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Iranian Revolutionary Guards: This morning, two oil tankers attempted to secretly pass to the north of Gonom Island via an illegal route in the Strait of Hormuz. One of the tankers exploded after colliding with naval mines. The other tanker accompanying it was forced to turn back. 🔻@enemywat...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/4900f11c45.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/uojK-xBgHuy58xJrsOG-Ffpql85jUJqb5SIrdR_ej7zANw_5oDCUpEL_9R4P2ebzf0Qzv3WGWdMhKf0gpSdZYpNlOdjLHFeu6LEXxheiDVpWRHPkgY0AFhmZnvOikqBudc3O6uab5UnfW6PMtBEfWzOvo1niI6uL23cA481zVhVVXsCxPKoVFMRUvNbRwMAaMMgrNquoL1L_rAtkOCQt7Zjr5VaTQHhdoMG-oMuokfMzpDUKwh2YWLdbRjyMc-I4po7j53Vn6fmiuv0R8NoE7YcG3MEq_Wob1y9Yuy7aViSbh3izVqrKWsPqD84Uql1Lr-08i9Eu_oHOWxUdvwoFpg"
+      },
+      {
+        "url": "https://t.me/enemywatch/65105",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/uojK-xBgHuy58xJrsOG-Ffpql85jUJqb5SIrdR_ej7zANw_5oDCUpEL_9R4P2ebzf0Qzv3WGWdMhKf0gpSdZYpNlOdjLHFeu6LEXxheiDVpWRHPkgY0AFhmZnvOikqBudc3O6uab5UnfW6PMtBEfWzOvo1niI6uL23cA481zVhVVXsCxPKoVFMRUvNbRwMAaMMgrNquoL1L_rAtkOCQt7Zjr5VaTQHhdoMG-oMuokfMzpDUKwh2YWLdbRjyMc-I4po7j53Vn6fmiuv0R8NoE7YcG3MEq_Wob1y9Yuy7aViSbh3izVqrKWsPqD84Uql1Lr-08i9Eu_oHOWxUdvwoFpg"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796485282918,
+    "type": "airstrike",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-11-27",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796485307102,
+    "type": "naval",
+    "location": "Gilan",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "date": "2026-11-27",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "— The pressure exerted on Iran through the external trade blockade is now being compounded by rising market prices and inflation. However, the internal market situation is also being deliberately manipulated by certain Iranian government officials and their affiliated mafia.This is the real issue th...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796485293959,
+    "type": "airstrike",
+    "location": "Bahrain",
+    "coordinates": [
+      26,
+      50.5
+    ],
+    "date": "2026-11-27",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "We urgently call upon activists and defenders of free expression to strongly condemn the targeting of the opposition channel Lualua TV. https://x.com/Ofcom/status/2126270412090663361?a=SxAl81hpC-TeOg1_6Zs&s=19As an essential voice documenting the suffering of Bahrainis—including repression, torture,...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796485349275,
+    "type": "drone",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-11-27",
+    "source": "IDF",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Current Updates: November 27-28, 2026🇾🇪 YemenSaudi airstrikes continued across Yemen. Twelve airstrikes targeted Sahar district in Saada Governorate. Saudi aircraft also struck areas recently brought under the control of Yemeni forces in Taiz Governorate. In Al-Bayda, a series of airstrikes tar...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796485306331,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-11-27",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷/🇮🇶 | An Iraqi delegation led by the National Security Advisor arrived in Tehran to meet with Iranian officials.🔹@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796485346663,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-11-27",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇦🇪/ 🇮🇷 | A Global 5000 ceremonial jet operated by the Emirati company RoyalJet, bearing flight identifier ROJ022 and registration number A6-RJC, has arrived in Tehran from Abu Dhabi.🔹@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1795887627524,
     "type": "airstrike",
     "location": "Tehran",
@@ -247569,6 +247715,107 @@
     "source": "Saudi Arabia",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "🖥 Iranian, Saudi foreign ministers hold talks on sidelines of Doha Forum📌 Tehran, IRNA – Iranian Foreign Minister Abbas Araghchi and his Saudi counterpart Prince Faisal bin Farhan Al-Saud have held talks on the sidelines of the Doha Forum 2026 in Qatar.The two ministers met in the Qatari capital o...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796485297429,
+    "type": "airstrike",
+    "location": "Tel Aviv",
+    "coordinates": [
+      32.0853,
+      34.7818
+    ],
+    "date": "2026-12-05",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇱🇧 | The declaration of a “Phase of Existential Defence” by Sheikh Mujahid Naim Qassem should be understood as a strategic warning and an indication of a shift in the framing of the conflict in Lebanon.Within this framework, the issue is no longer merely the defence of Hezbollah’s weapons or its p...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/MgBh4muw_IS2q9LWFKnbvGdA-2gj5ClQ0L2d3bZwanGa1ktWpe34IBlahBhJeVZnHoXkrzin5YmSEtjNVUUaNikbaQcYrC2hoG-exTrwxASWOVFutWITbMZ7dqhV2FuR3g1FaP9XujV-kTrukNmYeHeUkDPQRi0K9t-30aN3ez2dv0rXniSilACZMVnz9Ucacbo705Bg51HmPZEXxKlSrwQ_wqeBA8KNa4dd00crLvy-49Uv7jMr7oT1WiH8r1l-Wll73rjyMPxw_6xVtMSNi-BWJ6WYNxnp9aROtClbvN5YVY1ZQ0rJISfb7KLQGYeYecMMrrbR20wXqqNpGvsU_w.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796485294195,
+    "type": "naval",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-05",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇱🇧 | Popular mobilisations, road blockades and protests have now begun across Lebanon following Sheikh Naim Qassim's (H) speech.💇@enemywatch+",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796485312944,
+    "type": "airstrike",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-12-05",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | AnsarAllah Yemen has released footage showing its forces driving out Saudi enemy forces, led by Saudi officer Fares al-Shammari, and destroying their vehicles and armoured vehicles east of Al-Jawf. December 5, 2026.🔻@enemywatch",
+    "media": [
+      {
+        "url": "https://t.me/enemywatch/65368",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/BN6XinTeYGg7nkqfVlHAQHRQ2or8cC3xCi-p1KtvFZ8r_0OtJVenmVFScycrTgqeytXGKQmifb0_KlEHT0ZKULn_uJezMJi_OjR9BGgh3zfz2Wu5527LarEQG-Wx7VpZ9mlZn7ZO430PVK66JJIx5jS-rdDnh6JeGFHje3Jb_sAfw6owipvskH-ZUnAlg0OsVmuB00hMfges5ADPWD9uuB0sSMTLYz_CNVJlvRMjlvl_aVBfhTxm-aZosenZvKBwIL9p7I1_K-UZrV6Vp9WfWRTBpTZpoqJndjeQauWmjqMMNk31RbX7kqaKdxcqs2tZEKiZk9SzBW-QcKOF2NWAOA"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796485326328,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-05",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "💬 Hezbollah chief warns of danger of West-backed ‘Greater Israel’ project📌 Tehran, IRNA – Secretary-General of Lebanon’s Hezbollah resistance movement, Sheikh Naim Qassem, has renewed his warning about the Zionist regime’s expansionist agenda of “Greater Israel.”Addressing the Lebanese people, who...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796485309947,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-05",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Islamic_RepublicIranian Foreign Minister Dr. Abbas Araghchi:– There is no military solution to the crisis, nor can it be resolved through sanctions.– We have engaged with Washington three times, and each time, the engagement ended in war.– The main problem is the absence of trust.– We emerged stron...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796485368592,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-05",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Islamic_RepublicIranian Foreign Minister Dr. Abbas Araghchi:– Clashes between countries in the region are regrettable, and Iran is seeking to establish peace between Saudi Arabia and Ansar Allah.– Iran does not interfere in Lebanon’s internal affairs and considers that addressing domestic issues in...",
     "media": [],
     "verified": false
   },
