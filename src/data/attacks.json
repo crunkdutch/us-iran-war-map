@@ -190425,6 +190425,70 @@
     ]
   },
   {
+    "id": 492455036,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-11-27",
+    "time": "TBD",
+    "title": "IDF/Israel Interception — Tehran, Iraq, Israel: Army ground force ready defend Irans",
+    "location": "Tehran, Iraq, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🖥 Army ground force ready to defend Iran’s borders: Deputy cmdr.📌 Tehran, IRNA – Brigadier General Sirous Amanollahi, deputy commander of the Iranian Army’s Ground Force for operations, says the force is at its highest level of combat readiness and had prepared plans to counter threats.Speaking to IRNA on Friday, Amanollahi said Ground Force units were deployed along Iran’s borders, from the northwest to the junction of Iran, Turkmenistan and Afghanistan, in line with orders from the Armed For",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492460328,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-11-27",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Missile Strike — Tehran, Strait of Hormuz: Iranian navy commander says maritime conflict",
+    "location": "Tehran, Strait of Hormuz",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 Iranian navy commander says maritime conflict has extended to oceans📌 Tehran, IRNA – Iranian Navy Commander Rear Admiral Shahram Irani says the conflict at sea has expanded into the oceans, noting that Iranian forces have prevented adversaries from entering the country’s territorial and nearby waters.Speaking before Friday prayers sermons in Tehran, Irani said the Strait of Hormuz remained closed and opposing forces had failed to send a vessel through despite deploying their available capabi",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 491765270,
     "type": "drone",
     "status": "confirmed",
@@ -193596,6 +193660,38 @@
       "other": 0
     },
     "description": "🇮🇷 | Spokesperson for the Khatam al-Anbia Central Headquarters:According to documented information and data obtained from the country’s air defense systems, the crash of a U.S. F-16 fighter jet in the Strait of Hormuz was the result of a missile launched by another U.S. F-16 fighter jet. Technical and informational investigations indicate that this incident occurred due to a grave operational error and misjudgment by the Centcom command center; the frustrated and exhausted U.S. military, facin",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492465621,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-04",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Interception — Tehran, Strait of Hormuz: Iranian military command says another American",
+    "location": "Tehran, Strait of Hormuz",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🌍 Iranian military command says US F-16 was hit by another American fighter📌 Tehran, IRNA — Iran’s Khatam al-Anbiya Central Headquarters says the crash of a US F-16 fighter jet near the Strait of Hormuz was caused by a missile fired by another American F-16.Citing documented evidence and data received from Iran’s air defense systems, the headquarters said technical and intelligence assessments indicated that the incident resulted from a major operational error and misidentification by the US C",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
