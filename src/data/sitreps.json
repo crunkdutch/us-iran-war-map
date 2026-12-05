@@ -247499,6 +247499,80 @@
     "verified": false
   },
   {
+    "id": 1796478098861,
+    "type": "airstrike",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-12-04",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 ❌ 🇸🇦 | Breaking — Yemen’s AnsarAllah is launching multiple operations against targets in Saudi Arabia.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796478084753,
+    "type": "airstrike",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "date": "2026-12-05",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "Syria's UN Envoy: Israel's actions are to blame for Syria's security troubles.📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/sgoNO8kltnyUO5fW2oGQqS7gIVmrOMUYKYOgQo_DRE93XxP33FHaRzcV-F_MzAThbARTHJJLLKLoaHMn7EjXzcvkDysVaMzAyUYmby0wVBIpCIjxad9e5UOztLcm6K36NPzwZwWWbdYMbDSwU5gEwnlnVtG1-RzyOKSY6fDFADXC3HsXCMF3hUA_UZILnf3YGae7NMB3udEwoT1cF2lFcw7n3iitKVhO0dOMb2pzWmvjzphWGEKnSPZVOyo5o9BuMzxT6S7OvNe1ivm4iE4Zy0vCcb1r31OZKv1TAVTBDPvLFJdOf1m-4oXYymOQp0g4eEuTBFNgzCwmGtwunYbuNw.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796478120746,
+    "type": "airstrike",
+    "location": "Doha",
+    "coordinates": [
+      25.2854,
+      51.531
+    ],
+    "date": "2026-12-05",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "Foreign Minister Araghchi has met with his Saudi counterpart Faisal bin Farhan on the sidelines of Doha Forum in Qatar.📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/OQP2hBQqybJt1Z6wBOsOQIYBQQIdG4zmCnvTKuJppB0fMwPeMfOvP4NzCtxxZ4RZ33D_zNxx7CFrvIjVDOnhKbNXt9eLJUVXhnrcx0CKECrhl8BcW2yls4zXvQjlKk-S3XBO2j22o6Nv_sREf_YW1tpwsitEkHg_mo96FgO2QxhxEHJ_uJCq9SiOMh2Saf8Yc2slaVvl0h3rspVzIdsssvN4WWOPRWyiJJFmKfRB3LtzKcbGcBkljc-apm2bKYwUES23niLroGSS6D6zWvqWs63at9BUhSzwzJz8K_kJi6u2yGwFQUhbbvm-_W6vhKiCzP0fWxKXZTI6erGDVfxqIQ.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/tCDVQe0_14lVF2NjHuB7dgAT1ptvIh6nhmx2nQmvqsG0uJ50XZUAmtVqCuWPT0--qBR61fFQy4-0qe0s8Lsm4Mx9lmu4PZirkjbpjQkAfgYsBeC5trCcZUNiQy2PDSewvPid5mQd8qbqI-AWMj4h4WF-f7kqonsNhPVgsDAnq9cA9VN6MbiNA-OOiiRggslE-xr2xeZvOVcf6-eRM8tUwyTljSBTv1o-JpJiYYSoZRdv56xq6Syvcw7effya2NdeJzA0eI2akGY4gK2JRrow1mJSDYGFBCVyEU5_FcSoiaZkoOPqK1G3gY6mfTIeWzu8-r6aSSMl7xVo5pUtNfezHg.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796478138030,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-05",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🖥 Iranian, Saudi foreign ministers hold talks on sidelines of Doha Forum📌 Tehran, IRNA – Iranian Foreign Minister Abbas Araghchi and his Saudi counterpart Prince Faisal bin Farhan Al-Saud have held talks on the sidelines of the Doha Forum 2026 in Qatar.The two ministers met in the Qatari capital o...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",
