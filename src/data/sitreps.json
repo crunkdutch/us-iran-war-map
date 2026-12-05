@@ -247213,6 +247213,56 @@
     "verified": false
   },
   {
+    "id": 1796441980310,
+    "type": "missile",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-12-04",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Ongoing Developments: December 4-5, 2026🇾🇪 YemenSaudi massacre in Yemen: The death toll from the Saudi attack on the Al-Sahn area of Saada province rose to 10 children, with two other children injured. The attack struck the area where the girls were playing. Saudi warplanes struck a residential...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796442007033,
+    "type": "airstrike",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-12-04",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Ongoing Developments: December 4-5, 2026 🇾🇪 Yemen Saudi massacre in Yemen: The death toll from the Saudi attack on the Al-Sahn area of Saada province rose to 10 children, with two other children injured. The attack struck the area where the girls were…",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796442040354,
+    "type": "rocket",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "date": "2026-12-04",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪🏴| Yemen: Ten females killed in Saudi attack on Saada, including four sisters:Ten females, including four sisters, were killed in a Saudi attack in Saada, Yemen. Reports indicate that they were targeted while playing near their home. The joint Saudi-Pakistani-Syrian shelling campaign has inflic...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/lgIHL8i0OGsnOzKD2UYlHN6dgdTW7z-ypOmLo7QXSb9fIdnjHef3ClWRYjpUFR2zjrL58OfH1bQN2c0ndUex_-i1_K5TdJW42B6WYOb-vRO68tsaiLVFSTIZJDHd2Kn0bTQqbUuzbjVnHi9Qp0uii8SAYVsQxJfjYCwZgyC_zDJJ7VYL_N5uTyur8TqGEI3yh48HmBtbNwrwAqtiG25JOzYSZmWma5HiP-LNr2FBsrZ0xfjpgsnrnMsx1nWD-Z3tw_SlMyhMWKmOehhR9etF_CVxCExEZeHUGaGaZC9Xvb8nCk_NTJYPpQrvGWJ26O9fBItAFTa4kvMo92k_t3HQ-Q.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",
