@@ -193972,7 +193972,12 @@
     "description": "#LebanonKey points from the speech delivered by Hezbollah Secretary-General His Eminence Sheikh Naim Qassem (may God protect him) at the Fatimi gathering “Rise for Allah”:– The impact of the achievements of our sisters, mothers, daughters, and women in righteousness and noble morals is radiant, influential, and effective, bringing forth great blessings. This is why there is such a major attack on our society, the Resistance community.– This major attack on our society by global arrogance and its",
     "satelliteImage": null,
     "videoUrl": null,
-    "media": []
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/rSRoTqViPFVDiI-3jqUVnhXm9E_DcXLmFT9MpcFFuyH4UwWUUMTe177BjpVQVnl4GIem0dJe7nbxSeqW8DMclI6hHreEZE1PrCHkbEEe6wYODQC-Gn1-ISnnsbgghXuw39_P9REA_Shgm19JoYPMuKh8nBvsHYf4cFyA6_STfCzpBwTbRjsyz9AGzmbSsYjhn7NKZRWdpSPb0rUO4JY6-VKHeuUgG43DiwhEAcM3THpSfh7nIKiAPQvKqHnDaqfP-Pf92jrVrf96FvCQKs1LuT0nuqCWWQyCGOAR29IzP75rY2vxLuOWPDSfhLPQ72f34bMzEeCq-Aqv9eqpjzSxaw.jpg",
+        "type": "photo"
+      }
+    ]
   },
   {
     "id": 492513303,
@@ -194076,6 +194081,38 @@
       "other": 0
     },
     "description": "🎙 Hormuz disruptions a result of US-Israeli aggression against Iran: FM spokesperson📌 Tehran, IRNA – Foreign Ministry spokesperson Esmaeil Baqaei has emphasized that disruption of navigation in the Strait of Hormuz is a direct consequence of the US-Israeli aggression against Iran.In a post on his X account on the sidelines of the Doha Forum in Qatar on Saturday, Baghaei said Iran has exercised its legitimate right to self-defense against attacks launched from US military installations located ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492529215,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-05",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Tehran, Doha, Persian Gulf: Araghchi Doha Forum tell Iran defend",
+    "location": "Tehran, Doha, Persian Gulf, Bahrain, Kuwait, Qatar",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "💬 Araghchi at Doha Forum: No one can tell Iran not to defend itself📌 Tehran, IRNA – Foreign Minister Abbas Araghchi says no country can deprive Iran of its legitimate right to self-defense and that Iran’s military operations in the region have been directed against American military bases and facilities involved in attacks on Iranian territory, not neighboring countries.Speaking at the 24th Doha Forum in Qatar on Saturday, Araghchi said Iran had repeatedly made clear to regional countries that",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
