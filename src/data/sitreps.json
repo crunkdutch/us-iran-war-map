@@ -247263,6 +247263,47 @@
     "verified": false
   },
   {
+    "id": 1796449273899,
+    "type": "airstrike",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "date": "2026-12-04",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇸🇾| so called-Syrian commander breaks down in tears after Syrian mercenaries are killed in Saudi Arabia: A so called-Syrian commander was seen breaking down in tears following the deaths of Syrian mercenaries in Saudi Arabia. The scene carries a bitter irony: months earlier, Julani, the rebranded ...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/fe1ef5c346.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/ijaIxvIVGl86iKUO5uhPhRF7TVvdBT6JQsXZLFbnP5EXezVOx_vVz5l6Xc91sPyxbGXXCR10aa9YIqMQJRvu01diwU5eU5JRWYPFTpgW3BiVI9e-hoXxDNudHVfICz8b7pAiLIIfOcInYYc1pU1ACjSdwVfNhQCuwcqDN1S1hm0odYn415YBScH7pUoYPL1w6Vqrbn0x53oDE2WpPLdiXBELp24Yqy9pUeUFuWTHRZbY9A1wRFpeLSU-jETt7_qGT4E5SRmAsC6bujVP3yC4X9X1wVQALXXA2nQfWEXq4Js6AY3rThBP_U5q_jRMBNYrBH_IqWdbw4mbHecdhHNYRg"
+      },
+      {
+        "url": "https://t.me/enemywatch/65354",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/ijaIxvIVGl86iKUO5uhPhRF7TVvdBT6JQsXZLFbnP5EXezVOx_vVz5l6Xc91sPyxbGXXCR10aa9YIqMQJRvu01diwU5eU5JRWYPFTpgW3BiVI9e-hoXxDNudHVfICz8b7pAiLIIfOcInYYc1pU1ACjSdwVfNhQCuwcqDN1S1hm0odYn415YBScH7pUoYPL1w6Vqrbn0x53oDE2WpPLdiXBELp24Yqy9pUeUFuWTHRZbY9A1wRFpeLSU-jETt7_qGT4E5SRmAsC6bujVP3yC4X9X1wVQALXXA2nQfWEXq4Js6AY3rThBP_U5q_jRMBNYrBH_IqWdbw4mbHecdhHNYRg"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796449200418,
+    "type": "intercept",
+    "location": "Gilan",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "date": "2026-12-04",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "— The gathering of Muqtada al-Sadr’s supporters in Iraq is part of a project, just like the issue surrounding Abdolhamid. The enemy is seeking to provoke disputes on multiple fronts.We must respond, but we must not become emotional. Every point should be addressed with evidence, courtesy and composu...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",

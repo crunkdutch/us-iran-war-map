@@ -193210,7 +193210,18 @@
     "description": "#Enemy_Media\"Israeli\" media: One of the “Israeli” army helicopters apparently sustained a direct hit from gunfire by armed individuals in southern Syria before managing to land safely.#Military_Media",
     "satelliteImage": null,
     "videoUrl": null,
-    "media": []
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/fe1ef5c346.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/ijaIxvIVGl86iKUO5uhPhRF7TVvdBT6JQsXZLFbnP5EXezVOx_vVz5l6Xc91sPyxbGXXCR10aa9YIqMQJRvu01diwU5eU5JRWYPFTpgW3BiVI9e-hoXxDNudHVfICz8b7pAiLIIfOcInYYc1pU1ACjSdwVfNhQCuwcqDN1S1hm0odYn415YBScH7pUoYPL1w6Vqrbn0x53oDE2WpPLdiXBELp24Yqy9pUeUFuWTHRZbY9A1wRFpeLSU-jETt7_qGT4E5SRmAsC6bujVP3yC4X9X1wVQALXXA2nQfWEXq4Js6AY3rThBP_U5q_jRMBNYrBH_IqWdbw4mbHecdhHNYRg"
+      },
+      {
+        "url": "https://t.me/enemywatch/65354",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/ijaIxvIVGl86iKUO5uhPhRF7TVvdBT6JQsXZLFbnP5EXezVOx_vVz5l6Xc91sPyxbGXXCR10aa9YIqMQJRvu01diwU5eU5JRWYPFTpgW3BiVI9e-hoXxDNudHVfICz8b7pAiLIIfOcInYYc1pU1ACjSdwVfNhQCuwcqDN1S1hm0odYn415YBScH7pUoYPL1w6Vqrbn0x53oDE2WpPLdiXBELp24Yqy9pUeUFuWTHRZbY9A1wRFpeLSU-jETt7_qGT4E5SRmAsC6bujVP3yC4X9X1wVQALXXA2nQfWEXq4Js6AY3rThBP_U5q_jRMBNYrBH_IqWdbw4mbHecdhHNYRg"
+      }
+    ]
   },
   {
     "id": 492396890,
@@ -193477,5 +193488,37 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 492439166,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-04",
+    "time": "TBD",
+    "title": "Unknown Interception — Gilan, Iraq: gathering Muqtada alSadrs supporters Iraq part",
+    "location": "Gilan, Iraq",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "— The gathering of Muqtada al-Sadr’s supporters in Iraq is part of a project, just like the issue surrounding Abdolhamid. The enemy is seeking to provoke disputes on multiple fronts.We must respond, but we must not become emotional. Every point should be addressed with evidence, courtesy and composure. The people of Iraq are dear to us. We witnessed their remarkable participation in the Leader’s funeral procession. However, every country has people with different schools of thought and political",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
