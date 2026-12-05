@@ -193307,5 +193307,42 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 492412736,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-04",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Strait of Hormuz: Explosion Noncompliant Tanker During Transfer Crude",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Explosion of a Noncompliant Oil Tanker During the Transfer of Crude Oil East of the Strait of Hormuz:Public Relations Department of the IRGC Navy: A few hours ago, east of the Strait of Hormuz, a noncompliant oil tanker suffered an explosion while transferring crude oil. This noncompliant oil tanker had transferred oil via an illegal route and then intended to use the ship-to-ship transfer (STS) method to remove its oil cargo from the area, but suffered an accident during this operation.A",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/qcDwsjzNXk9n3BQ2Nr8GKnEKLUXxpMlMuxukSyUs6Z-6unkojfS5C3QFq2m7-PABaAhZ-193Pboxs7UDqdvCBfl5LWqAv8qgh-3gcGnknlDytluRcuLN5oj40tgQ94JaICX0EpW4J6EZXlXu2MOUy3-VDmn4OVH7CboLxE05lKl9BA9eXU_r5KlN8ombHi6kvHiMNClzaXTRnuuUde632BzglnOOnn3Vu7w93Iby7azeaCoP8kShLk44OPlztCIbvq6A8GHXe2sizSdcz7vvidKc3HHDy0b0wxUZzlou7jJDzX5iUjqK2dSeEpm2t6DgpXFLIbWuJgkxPZPZUcncAg.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
