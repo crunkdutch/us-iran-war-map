@@ -194318,5 +194318,37 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 492566378,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-05",
+    "time": "TBD",
+    "title": "IDF/Israel Interception — Israel: Enemy_MediaIsraeli media interceptor missile launched short",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_Media\"Israeli\" media: An interceptor missile was launched a short while ago from the Galilee Panhandle towards a suspected aerial target flying in Lebanese airspace.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
