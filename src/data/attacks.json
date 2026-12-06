@@ -194350,5 +194350,80 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 492571691,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-05",
+    "time": "TBD",
+    "title": "IDF/Israel Interception — Shahroud, Doha, Hodeidah: Ongoing Developments December 2026 YemenYemeni strike",
+    "location": "Shahroud, Doha, Hodeidah, Riyadh, Strait of Hormuz, Lebanon, Syria, Yemen, Bahrain, Saudi Arabia, Iraq, Israel, Gaza Strip",
+    "coordinates": [
+      36.4181,
+      54.977
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Ongoing Developments: December 5-6, 2026🇾🇪 YemenYemeni strike on Farasan Island: A Yemeni attack targeted Saudi Arabia’s Farasan Governorate in the southwest. Alerts were activated across the governorate, and reports indicated that a power plant on Farasan Island was targeted. Explosions were also reported in Saudi Arabia.Saudi attacks on Hodeidah: Saudi aircraft struck a telecommunications network in northern Hodeidah province, killing two civilians, including a child, and injuring 10 othe",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492577005,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-05",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Airstrike — Iraq: They discussed bilateral relations expanding cooperation",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "They discussed bilateral relations, expanding cooperation across various sectors, reducing tensions and strengthening regional security.🇵🇰 PakistanAttack on a mine in Pakistan: The Baloch Liberation Army attacked a mine in Pakistan, killing five Pakistani army personnel, according to circulating reports. The group reportedly took foreign mine workers hostage.🇺🇸 America / 🇮🇷 Regional military activityAmerican aircraft incident: Reports circulated that an American F-16 had been downed in the",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/57df433480.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/IMysa5dlJxFxALGG1Tf8CuB9apPoiJmZtu8xH5guVXWOvHUMegijYT04yzP870WSYMoJfvAVDBLBStNNkAMoQLDCPF23N8oAQpPjpJ6L5nwD4CSUoWMiemeQFLCpbXA4n0wczNyZp6e0jzQagOOqCEkw2TflkY4edert6Ue73c4MC3xRbNNg6hj-feCofrEAv81GuoK5VHEJErajnzr5KGG0ZZq2-L0NiZuLrHSfBrJz1oIZq3erTXAOs9ZZ8M5W3ekDSonzgAEC16XyvElT8ZAbw6KGjvpMJgdcjYjpo2EZIxXnNOhhwLybod3fnItVV2IYr0-knkY7rNYwMVRPGw"
+      },
+      {
+        "url": "https://t.me/enemywatch/65357",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/IMysa5dlJxFxALGG1Tf8CuB9apPoiJmZtu8xH5guVXWOvHUMegijYT04yzP870WSYMoJfvAVDBLBStNNkAMoQLDCPF23N8oAQpPjpJ6L5nwD4CSUoWMiemeQFLCpbXA4n0wczNyZp6e0jzQagOOqCEkw2TflkY4edert6Ue73c4MC3xRbNNg6hj-feCofrEAv81GuoK5VHEJErajnzr5KGG0ZZq2-L0NiZuLrHSfBrJz1oIZq3erTXAOs9ZZ8M5W3ekDSonzgAEC16XyvElT8ZAbw6KGjvpMJgdcjYjpo2EZIxXnNOhhwLybod3fnItVV2IYr0-knkY7rNYwMVRPGw"
+      }
+    ]
   }
 ]
