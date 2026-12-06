@@ -191914,6 +191914,70 @@
     ]
   },
   {
+    "id": 492624876,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-11-29",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Naval Operation — Tehran, Strait of Hormuz, Persian Gulf: tanker catches fire east Strait Hormuz",
+    "location": "Tehran, Strait of Hormuz, Persian Gulf",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🖥 Oil tanker catches fire east of Strait of Hormuz as two others reroute📌 Tehran, IRNA — The Army Navy’s Public Relations has announced that a violating oil tanker caught fire east of the Strait of Hormuz after hitting a naval mine.At 23:00 on Sunday, three violating oil tankers with their identification and navigation systems turned off entered the prohibited zone east of the Strait of Hormuz, where one collided with a sea mine, caught fire, and came to a halt.​Following this incident, the tw",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492630200,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-11-29",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Drone Strike — Tehran, Sirik: missing after drone strike fishing boat",
+    "location": "Tehran, Sirik",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 One missing after US drone strike on fishing boat in southern Iran: Army📌 Tehran, IRNA — The Iranian Army says one person has gone missing after a US drone struck a fishing boat off the coast of Sirik in southern Iran.According to an Army statement, the incident occurred at 3:30 a.m. local time on Sunday.​It said an “enemy drone” struck the boat, which was carrying three people, including its owner.​Two of the occupants were found and taken to the hospital, while the boat owner remains missi",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 491904941,
     "type": "drone",
     "status": "confirmed",
@@ -194720,6 +194784,70 @@
       "other": 0
     },
     "description": "📄 Iran’s missile, air defense production lines at ‘strategic level’: IRGC deputy chief📌 Tehran, IRNA — Iran’s missile and advanced air defense production lines have reached a “strategic level,” while the country’s drone industry has the capacity to manufacture beyond operational requirements, the deputy commander-in-chief of the Islamic Revolution Guards Corps (IRGC) says.Major General Mostafa Izadi made the remarks during a visit to Iran’s southeastern borders, where he addressed tribal leade",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492619553,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-06",
+    "time": "TBD",
+    "title": "Ansar Allah Drone Strike — Sanaa, Riyadh, Yemen: Ongoing Developments December 2026 Saudi Arabia",
+    "location": "Sanaa, Riyadh, Yemen, Oman, Saudi Arabia",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Ongoing Developments: December 6, 2026🇸🇦 Saudi Arabia— Explosions rocked Riyadh after the Saudi government said drones launched from Yemen had targeted the capital.— The Yemeni Armed Forces reportedly carried out a drone attack on southern Saudi Arabia, triggering explosions across the region.— The Yemeni Armed Forces reportedly targeted Faisal Tower in Riyadh, with further violent explosions reported in the Saudi capital.🇾🇪 Yemen— Saudi warplanes launched four airstrikes on Bani Hashish ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492635525,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-06",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Tehran, Israel: Iran Belarus should draw strategic cooperation",
+    "location": "Tehran, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 Iran, Belarus should draw up strategic cooperation roadmap, Pezeshkian says📌 Tehran, IRNA – Iran and Belarus should draw up and implement a comprehensive roadmap for strategic cooperation to advance joint programs and expand bilateral relations, President Masoud Pezeshkian said during a meeting with Belarusian Industry Minister Andrei Yevgenyevich in Tehran on Sunday.Pezeshkian stressed the need to make greater use of the two countries’ considerable potential to expand cooperation in economi",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
