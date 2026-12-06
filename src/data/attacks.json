@@ -194624,6 +194624,43 @@
     ]
   },
   {
+    "id": 492614231,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-05",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Tel Aviv, Lebanon: LebanonJaafari Grand Mufti Sheikh Ahmad Qabalan",
+    "location": "Tel Aviv, Lebanon",
+    "coordinates": [
+      32.0853,
+      34.7818
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#LebanonJaafari Grand Mufti Sheikh Ahmad Qabalan addressing President Aoun:– You occupy a position that must serve national interests alone, not the interests of Tel Aviv and Washington.– By preventing the Lebanese army from carrying out its national defense duty and insisting on the Zionist framework agreement, you have granted Tel Aviv security, geographical, and terrorist authority to exterminate Shiite border villages and towns.– You know that a regional world war will break out if the Shiit",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/MgBh4muw_IS2q9LWFKnbvGdA-2gj5ClQ0L2d3bZwanGa1ktWpe34IBlahBhJeVZnHoXkrzin5YmSEtjNVUUaNikbaQcYrC2hoG-exTrwxASWOVFutWITbMZ7dqhV2FuR3g1FaP9XujV-kTrukNmYeHeUkDPQRi0K9t-30aN3ez2dv0rXniSilACZMVnz9Ucacbo705Bg51HmPZEXxKlSrwQ_wqeBA8KNa4dd00crLvy-49Uv7jMr7oT1WiH8r1l-Wll73rjyMPxw_6xVtMSNi-BWJ6WYNxnp9aROtClbvN5YVY1ZQ0rJISfb7KLQGYeYecMMrrbR20wXqqNpGvsU_w.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 492603590,
     "type": "naval",
     "status": "confirmed",
@@ -194651,6 +194688,38 @@
       "other": 0
     },
     "description": "⚡️ Iran ready for regional cooperation to ensure Persian Gulf security: Envoy📌 Tehran, IRNA — Tehran is ready to cooperate with Persian Gulf countries to establish a collective security system based on mutual respect, national sovereignty, and freedom of navigation, Iran’s ambassador to France says.Mohammad Amin-Nejad made the remarks at a conference titled “The Persian Gulf: An Inevitable Destiny; The Necessity of Sovereignty, Security, and Strengthening Friendly Relations” at the Paris Academ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492608910,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-06",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Interception — Tehran: Irans missile defense production lines strategic",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📄 Iran’s missile, air defense production lines at ‘strategic level’: IRGC deputy chief📌 Tehran, IRNA — Iran’s missile and advanced air defense production lines have reached a “strategic level,” while the country’s drone industry has the capacity to manufacture beyond operational requirements, the deputy commander-in-chief of the Islamic Revolution Guards Corps (IRGC) says.Major General Mostafa Izadi made the remarks during a visit to Iran’s southeastern borders, where he addressed tribal leade",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
