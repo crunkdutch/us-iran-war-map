@@ -246291,6 +246291,26 @@
     "verified": false
   },
   {
+    "id": 1796564750735,
+    "type": "airstrike",
+    "location": "Bushehr",
+    "coordinates": [
+      28.92,
+      50.83
+    ],
+    "date": "2026-11-29",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Grand Ayatollahs Safayi Bushehri, Hosseini Bushehri, and Abbas Kaabi have announced and affirmed the marja‘iyyah of Ayatollah Mujtaba Khamenei.With this announcement, Ayatollah Mujtaba Khamenei is recognised by these senior religious authorities as a source of emulation (marja‘ al-taqlid). Sh...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/i_y4fjUVMzS1Po2fBDOVnzrOTLcwpxJBsJqFTRVSr5M0So2F4OR14sp5RUsMuPSGPN-rmREtkpbVdx-GbRN_cKIOnebjIgUgmBGADjn94bzixVsDAl0kAqvf02AsesmEnnOEMCXs-6jaqf6O2cN5B-poF3NSGezlXjVdXfFsL6uIuZHKjIIBfWTs0JR7bJ7DsPpcY7Lyw2Govjn8fkrme3x5IJBN6B4n7Fc4s5i9wLdj6xEWg7vhQZgpv2ZH9L4LPkyuGoo8vjz5U6_8MAekv4bnw8iHew2sxN1H1TcAF5KXgMztUurZGz-4LcXn0GoTY1beYgjfgfYUfbp3fnNzJA.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1796032088364,
     "type": "drone",
     "location": "Tehran",
@@ -248523,6 +248543,41 @@
     "verified": false
   },
   {
+    "id": 1796564699420,
+    "type": "airstrike",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-05",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "— With the latest stunts by Molavi Abdolhamid in Sistan and Baluchestan, Iran, and Muqtada al-Sadr in Iraq, we once again raise a serious warning.The presence of certain mafia-linked individuals, who have led movements against the Islamic Republic, the values of the Islamic Revolution, Quranic Islam...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/DOz1Tbno4AG8mE8BZ_O2YbK_KWlyPASmQzQnYYPgCsWjxUJ1-GDJA_-JDli0Qmv8q82nUgA9-ZP3gqRGXDmA3rPTpi_Iwjuw3dg_XH--U7unlU43abkAyF7ET_deiF8aSZhen4YBEVzKEVJg1D9wobOQrEKHM46KyIi4UNlQ3rEHgSPYMro716FUh_R05xZld6_PVRp8TytSIYg815MynUi7MkLXEZD8MyU6iuZlhK-OUs2YxhSzlTVeIt_30qvdrKqXIFtFMIWVb22vLdx_UOHasM3MUbiURWyyWp7hbD8V7Z_LcizWUG510gvROyOFpaRYcGtz_CI_37Q5M7Kn1Q.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796564770814,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-05",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonMember of the Loyalty to the Resistance Bloc, MP Hussein Hajj Hassan:– These authorities have worked to criminalize the Resistance in exchange for signing the shameful “framework agreement.”– There are no grounds whatsoever in the case of the Dahr Al-Baydar truck for referring it to the Judi...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796557515384,
     "type": "intercept",
     "location": "Tehran",
@@ -248534,6 +248589,21 @@
     "source": "Iranian Army (Artesh)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "📄 Commander: Iranian Army Ground Forces fully prepared along all borders📌 Tehran, IRNA — The commander of the Iran’s Army’s Ground Forces has announced the full readiness of the force’s units along all the country’s borders, saying special forces, armored, airborne, and mobile units have been depl...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796564743688,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-06",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📡 Universities key for generating national power, creating strategic advantages: IRGC chief📌 Tehran, IRNA — Commander-in-Chief of the Islamic Revolution Guards Corps (IRGC) Major General Ahmad Vahidi, in a message addressed to Iranian students, has highlighted the importance and advantage of acade...",
     "media": [],
     "verified": false
   },
