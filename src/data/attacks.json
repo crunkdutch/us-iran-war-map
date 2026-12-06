@@ -194925,5 +194925,37 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 492651506,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-06",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Drone Strike — Tehran, Qeshm Island, Qeshm: IRGC captures 11th American MQM170 reconnaissance",
+    "location": "Tehran, Qeshm Island, Qeshm, Persian Gulf",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 IRGC captures 11th American MQM-170 reconnaissance drone📌 Tehran, IRNA - The Islamic Revolution Guards Corps (IRGC) says it has captured the 11th US MQM-170 reconnaissance drone, according to a statement.The IRGC public relations office said on Sunday night the drone was brought under control through an electronic warfare operation by the force’s Aerospace Division over the waters south of Qeshm Island.​It described the operation as a precise and calculated action by the IRGC Aerospace Divis",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
