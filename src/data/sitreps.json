@@ -248748,6 +248748,81 @@
     "verified": false
   },
   {
+    "id": 1796579187468,
+    "type": "airstrike",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "date": "2026-12-06",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇸🇾 | Statement Issued by the Islamic Resistance Front in Syria: Uli al-Ba's: In the name of God, the Most Gracious, the Most MercifulRather, we cast the truth against falsehood, and it crushes it, and behold, it vanishes.The Islamic Resistance Front in Syria, in reference to the statement issued y...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796579217927,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-06",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🎙 Iranian, Norwegian foreign ministers hold talks on sidelines of Doha Forum📌 Tehran, IRNA – Foreign Minister Abbas Araghchi and his Norwegian counterpart, Espen Barth Eide, have held talks on the sidelines of the Doha Forum 2026 in Qatar.The two ministers met in the Qatari capital on Sunday to di...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796579134746,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-06",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "⚡️ Iranian students at forefront of countering enemy’s hybrid war: Army chief📌 Tehran, IRNA — Chief Commander of the Islamic Republic of Iran Army, Major General Amir Hatami, referring to the defensive deterrence based on domestic know-how, says Iranian students have been at the forefront of counte...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796579222938,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-06",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🎙 Araghchi meets European Council on Foreign Relations co-chair in Doha📌 Tehran, IRNA – Foreign Minister Abbas Araghchi has met Carl Bildt, co-chair of the European Council on Foreign Relations (ECFR), on the sidelines of the Doha Forum in Qatar.The meeting took place on Sunday evening as part of ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796579145220,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-06",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🌍 FM Araghchi meets senior Munich Security Conference official in Qatar📌 Tehran, IRNA – Foreign Minister Abbas Araghchi has met with Helga Maria Schmid, Vice-President of the Munich Security Conference Foundation and President of the European Institute of Peace, in Qatar.On Sunday, Araghchi met wi...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",

@@ -194851,5 +194851,42 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 492640851,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-06",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Riyadh, Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Riyadh, Yemen",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:With the help of God, our armed forces carried out a precise strike against the Al-Faisaliyah Tower in Riyadh, the capital of the Saudi enemy. By the grace of God, the strike was a direct hit, causing significant damage to the tower. This operation comes as a response to the aggression carried out yesterday by the criminal Saudi enemy against the capital, Sana’a, and in fulfillment of the warnings previously issued by th",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/sIMN6EpnNUP--pvCjZGRrZrWdZFuqxassjI9Hw2S8JWXb4_h2KJfcTu4vqc5mzm8I1ZKH0NJRsFzg1uVpfnRIC3d__SRy-F45BsTgh4dMAv-tqpKvfZflBB7ujV8-44NPmVJJdM62_NXgK5jQbIa14UVFnc7dj0LGxUXaj_s6nl8S1L1nxJ2uSk0Xa47WDLMeQtVR0sEY7qTMP6VLYiOU15LQo9SNjNeYSLqEoNpS7YZksbe5UukqoTIFLgAOhZ74MXgLLfcTfgGbixNp3szBJmnK_yVy4Z0CYIwjKZyTN5lK6oaB0hWEBijgiJUoAH-XiphoL5YP4e6WHNz7JOuKQ.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
