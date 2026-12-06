@@ -248039,6 +248039,32 @@
     "verified": false
   },
   {
+    "id": 1796528637097,
+    "type": "naval",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-05",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | The IRGC Navy released footage showing vessels engulfed in flames off the coast of Oman after attempting to transit an unauthorized route through the Strait of Hormuz.🔻@enemywatch",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/7046203a0f.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/iXq45J3IBocecpgEBnoYn9Cbbf9pC4pRn-vgQXFkYSWEwfK_onMJiLCAF5I0CvW4_kD82qGR7NiXzCk3klz9uZ0jpxwp0FQzvHmNh8gLs3IMNNTGU3YkHjIb3x4Me5qf9vsIQkgtlEJNjtHgnpOAyrAJTq5rjDopfaPDH4663-ievf20O3bGjAmXOUgeNMetjoeMdcmH7ZrxMS9TJ4Mg0kSDaGcWb9cyX49umZkrLoBRd9TiouWhPyfsrdzomb0PP6TB60TwqKXB0eGvSMOAH6m4sbtwxi3oWdIQl1nsLBV_RZgbv5wytbmztQBT8qioeJC4wyUz9HPLShdkEN3SSA"
+      },
+      {
+        "url": "https://t.me/enemywatch/65379",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/iXq45J3IBocecpgEBnoYn9Cbbf9pC4pRn-vgQXFkYSWEwfK_onMJiLCAF5I0CvW4_kD82qGR7NiXzCk3klz9uZ0jpxwp0FQzvHmNh8gLs3IMNNTGU3YkHjIb3x4Me5qf9vsIQkgtlEJNjtHgnpOAyrAJTq5rjDopfaPDH4663-ievf20O3bGjAmXOUgeNMetjoeMdcmH7ZrxMS9TJ4Mg0kSDaGcWb9cyX49umZkrLoBRd9TiouWhPyfsrdzomb0PP6TB60TwqKXB0eGvSMOAH6m4sbtwxi3oWdIQl1nsLBV_RZgbv5wytbmztQBT8qioeJC4wyUz9HPLShdkEN3SSA"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",
