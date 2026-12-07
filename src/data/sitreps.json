@@ -248668,6 +248668,51 @@
     "verified": false
   },
   {
+    "id": 1796654182626,
+    "type": "naval",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-05",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "Hezbollah Statement Offering Condolences on the Martyrdom of the Chief of Staff of the Martyr Ezzeddine Al-Qassam Brigades:Hezbollah extends its heartfelt condolences and sympathy to our brothers in the Islamic Resistance Movement Hamas and the Martyr Ezzeddine Al-Qassam Brigades, and to the great P...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796654223882,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-05",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media“Israeli” War Minister Israel Katz: Eisenkot rushed to announce “I have succeeded in the mission” solely to prevent the possibility of a joint “Israeli”-American attack on Iran before the government is formed.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796654223329,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-05",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonMember of the Loyalty to the Resistance Bloc, MP Hussein Jishi:– Referring the case of those detained in Dahr Al-Baydar to the Judicial Council under the pretext that they threaten the country’s security and safety constitutes a conspiracy by the Lebanese authorities against the Resistance a...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796557515384,
     "type": "intercept",
     "location": "Tehran",
@@ -248880,6 +248925,311 @@
     "source": "Telegram (irna_en)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "📡 Iran seeks ‘nothing beyond its rights’: Pezeshkian📌 Tehran, IRNA - President Masoud Pezeshkian has said that the United States and Israel launched an attack on Iran over its uranium enrichment program, adding that “Iran seeks nothing beyond its rights.”“The United States and the Zionist regime i...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796654206884,
+    "type": "intercept",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-12-06",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:With God's help, air defenses managed to shoot down 11 enemy Saudi drones that attempted to target civilians in the capital Sanaa and the Al-Jawf and Hajjah governorates over the past 48 hours.🇾🇪@enemywatch",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/KMOQKDFxbrensauFL04utZ1toFJWLW7MCC7r82DEyshF-bq1_Yy1vq2706XORJqU30yp--Fm--PaNvz4mz95a9a3o6v86B_nADHkMVP-ZK_xC9hn49A5bjb553T-T1wTdM4CMhDzGTyFFFv0eKqLYykGioA6XhEWkyWfVCaG-5q579uGjZMJWpfW07-mRNzEauj3SXvVqH2hisLBvelo4A_hu3hyB82OPwh7tzGf6WUXyN3Bh_TvwIeZWOBPuVBgYkNXDC1CDWxn6KR6CcQ8R5La0YUDhrolqD3QJAUCmcyCTfwR69Sqq1LL-RFej3woXxVZ199X7ol9BplPaL0t8Q.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796654160673,
+    "type": "airstrike",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-06",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Oil tanker explodes and catches fire east of the Strait of Hormuz; US military air escort fails to protect itIRGC Navy Public Relations Office:🔹 A non-compliant oil tanker attempting to navigate the fabricated and unauthorised southern route through the Strait of Hormuz exploded and caught f...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796654227035,
+    "type": "drone",
+    "location": "Qeshm Island",
+    "coordinates": [
+      26.95,
+      56
+    ],
+    "date": "2026-12-06",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Eleventh American MQM-170 drone captured intact:IRGC Public Relations Office:Moments ago, another American MQM-170 reconnaissance drone was brought under control and captured by specialists and young officers of the IRGC Aerospace Force in the skies over the southern part of Qeshm Island, in ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796654239591,
+    "type": "naval",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "date": "2026-12-06",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇱🇧 | Field movements by resistance supporters in Lebanon enter a new phase:The road leading to the Presidential Palace in Baabda has been completely blocked, while the Hafez al-Assad Highway, a key artery connecting to Beirut International Airport, has also been closed by the deployment of a large...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/fced8b2066.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/bdNT4UQ-NIKK5aXvpXg5njYm_CQiQQlBVYkSNEAf2CsLe9fouvC5vjLdwtGuj5cMT88yo0EDAOTpEfmpNf6mp7UTO3KjvPOHtc1ZZCBOO2bzlIAcICSVqEZ2M1Zn_lbg4z_NDF7leIQFrirhpvf-I0nye2YIk77dO7e1wTnjW_u3htlYb3m6M1QN-4wpdGj9uoDdCdjjxN-AuXTjSL4oq92C63q3CkvtcbATWTGXGlRqGfjOb4DI44fbGyDxJwcvhqxv8WTHA9U1futOV4hizfRTETgFT-nS-k7qny-NZ_YLSKlr-IUbv2y_EE21xkFbwBObaMsYOU_BMNpPcQ91DQ"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/81302f535c.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/bdNT4UQ-NIKK5aXvpXg5njYm_CQiQQlBVYkSNEAf2CsLe9fouvC5vjLdwtGuj5cMT88yo0EDAOTpEfmpNf6mp7UTO3KjvPOHtc1ZZCBOO2bzlIAcICSVqEZ2M1Zn_lbg4z_NDF7leIQFrirhpvf-I0nye2YIk77dO7e1wTnjW_u3htlYb3m6M1QN-4wpdGj9uoDdCdjjxN-AuXTjSL4oq92C63q3CkvtcbATWTGXGlRqGfjOb4DI44fbGyDxJwcvhqxv8WTHA9U1futOV4hizfRTETgFT-nS-k7qny-NZ_YLSKlr-IUbv2y_EE21xkFbwBObaMsYOU_BMNpPcQ91DQ"
+      },
+      {
+        "url": "https://t.me/enemywatch/65413?single",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/bdNT4UQ-NIKK5aXvpXg5njYm_CQiQQlBVYkSNEAf2CsLe9fouvC5vjLdwtGuj5cMT88yo0EDAOTpEfmpNf6mp7UTO3KjvPOHtc1ZZCBOO2bzlIAcICSVqEZ2M1Zn_lbg4z_NDF7leIQFrirhpvf-I0nye2YIk77dO7e1wTnjW_u3htlYb3m6M1QN-4wpdGj9uoDdCdjjxN-AuXTjSL4oq92C63q3CkvtcbATWTGXGlRqGfjOb4DI44fbGyDxJwcvhqxv8WTHA9U1futOV4hizfRTETgFT-nS-k7qny-NZ_YLSKlr-IUbv2y_EE21xkFbwBObaMsYOU_BMNpPcQ91DQ"
+      },
+      {
+        "url": "https://t.me/enemywatch/65414?single",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/eKbH2ksj9o-EqJ3xx3TCbZ8Sk21o3zBtqsGFuxGagb9sWzPtu9gP3Vbv3GOrkBHreeevF-_QVtaLh3UrNflMmw1D5FMMYUxTdlgjC3j7_AqQoZNB417pfMVka_Aeolgj0OSTQ87Ig6bB_wTxVTwVUx9wv-hKzcucVVyc6iQXZGv6pyBHioaCZ92f1ISwJoCEOQmtoQ45hpVQjPQ6o0NMoDzRC-Qj3d5WKYilqmz5nJzXzadEQBcIsog6FV_Iri3oLbhpUR_cD14JXIB_O71iK88GqckvQDZZtkXcu-VPGlhobl6JpnYwI2A4vQEzcUbPhwnlVPgtEvMDjeVEEDwDIQ"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796654209975,
+    "type": "naval",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-12-06",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇵🇸 | Telegram of condolences from Major General Yusuf Hassan al-Madani, Chief of the General Staff of the Yemeni Armed Forces, to the Mujahideen of the Al-Qassam Brigades following the martyrdom of senior military commander Nafiz Mahmoud Subeih (Abu Jalal), Chief of Staff of the Al-Qassam Bri...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796654147793,
+    "type": "airstrike",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-12-06",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "We reaffirm Yemen’s steadfast position alongside Palestine and its brotherly people. Yemen will remain at the forefront of those defending Palestine and the Noble Al-Aqsa Mosque. Today, just as in the past, Yemen stands ready to take positions as necessity demands and religious, fraternal and humani...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796654184282,
+    "type": "airstrike",
+    "location": "Gaza Strip",
+    "coordinates": [
+      31.4,
+      34.4
+    ],
+    "date": "2026-12-06",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇱🇧 | Hezbollah statement offering condolences on the martyrdom of the Chief of Staff of the Martyr Izz al-Din al-Qassam Brigades:Hezbollah extends its heartfelt condolences and sympathies to its brothers in the Islamic Resistance Movement Hamas and the Martyr Izz al-Din al-Qassam Brigades, as well...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796654209034,
+    "type": "airstrike",
+    "location": "Bandar Abbas",
+    "coordinates": [
+      27.1832,
+      56.2666
+    ],
+    "date": "2026-12-06",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "UNICEF delegation holds press conference in Iran’s Bandar AbbasA press conference of UNICEF delegation members was held on December 6, 2026, in the presence of Edouard Beigbeder, UNICEF Regional Director for the Middle East and North Africa, with foreign and domestic reporters attending, in the conf...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/bPbxR46HqiA65O0EWwTv_5kVSpvAa16C3L-l3EIZZvBM55RdZdA7SH9x6STLa7ekvRKjNjiEzBSIwWp2m_XJ-FBan9dm_rR1iGeBq0QRpl3C3UEDNISDWJzw4Mdf6QADScgYgTw_F8626MYMaJ4ERVcuXTLY04NQer5-M4F9TkHPq55hxlao5rTQGDnekRVYfP13bV33h8tvIGV7qdkGpy-54FZpAyJZ4rc0zAbKL8ZpSKYhq_rHLQ0ZCIzAVV3jRQgYofqeTtBk56mA5OpMRuI3jKrFWWPuTJ-PXTRp-MdlDCHqbwytmnf80a5cZrsq-Yj2eWYptO1YVybUgpNkRQ.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/IXFAU9IYBsqpVRPbX6VEmslREJuZ1nNn5cYfg7YkSm_PEp4ULVHlWfEAxoljfOzh-ZkbI4kCvAB74hhPl1bdzfgbcIiKv7l0E3nc8WJVyLHWKB7QwfraGKU43L8v3uHCzVdKqxgnAiE0UhqwbeE4THHib8_b8YlFweqDmb5jocP_PBN1C9lWDs8MvcNkVcKnv8sDXpD_0bhZchGXNSOGp4yWRRRnZTWzKTM3JOB37Ika0E2j7ZmHDxTWQmSIpmamvhSE_EVYmzYmVZdx0uAGRg8pHHfFn9KPLlOZPdXwAJBCOWXekAQLxkYKz1g3Rtpdgy2c4AFWDHz_odgY-8-l-A.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/gdw3obWvWyyH02o9eo89cWSOFFpS1ZKakm69RQ8buRSLoiu-OxcXeGi6mCE9_wSG4-Z5vUQkfqJpaWZuXvu5c4ceb0U86px5V6qMzjZnO8iGRd2wkt3VHAXnsy7QHG0DjvfHkq38ZAJRhLrTq7bKsqPh0MQ7qtqB4dpZcP4q3WcyMB_wimd8DpPrRN04T5Pe0AGG_gbFloVdt-gXkM5RBI6bTaTt9Izk4rqZgfgh7ghb4wjX86qFwv2K7G5EHlqT5-6D5xuo2UgAMvkPDmvk2y64Gm53hpvEDVbKaNqnU5MX04mJbzw5u3s5dxJu--PTQcPCWxHBsK2A9UMsPrOoMQ.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/Xj5ZueGbAEwECyuz_NuYIbpaFR7QfZ7N6_Jg_9y13Kk5ENWhCakUcApKQkYr9rJfimH9w_9CsXrWjPi759JqEtla_VRkSBkX2z7u_W8oTTu9EbRpvE4wvbdIG6u772UPQyTPwMRzwYQXHMVVwsijujDuv_soxdO4PcrST_rccXC1yibcpquGz8B1lbjxNPk_1xw2gtgQpmk1PPPuTgsx9rUQAKBRsG-ZPJ8sZqfy-66yItdyUekOK9YpxaOHN-qTwDWM1ZtVndHhb9gJheHHwJM8K3ZvU644A94LrGMOJ5sJ-WX4MR_IM0OPysUT9i6WSKdSUMdZKMkMjfeA72kyCQ.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/iix-5oXP6ZrOjvIrAQIxygv3Imc0wRmzBLKcSwKtBYMFqZpEuB_YQZFPxQTfurxhTZwCGNIWAWGusU4y6cTFcFAldap4eOFE9uJlogzYqsiz4A_YJ1hwneZTzDIPVmhwOO2scpaPr8ZsE29aM7aed7OLdbVUNmVNt0WtcYpCvFpQpN5U3amIB83R2G8sc5BxCHnKUtCusCcLxW9rD5jlIDiIrZSJFpdgBVrapgwusp-uSKHF40xbErtFXOoPlD8KGnqsZFKg5BYU34UU8VuBwnbPSQFIcXSs2TesXVuWwvNIVsqbIMZE_r0wEX6HRMupVt4pkzYtkAqfULt1l56WvA.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/cq-saebqUGiAKO1ZNysi0Paf7DUy5l0wU6ZuPpC_z48Ix-FLXD8iCAypkFhBXCTCVd33mDJCZlt_eZ9sDoZIiEBYikTDmeUnJSjWIg_M6JTRc-55gl3nx9YcbiOsF-R4VSr6UeQuXFBxwwMPc4lz5xCb7vCxl60kdOFtpM8QggTZ51Gw7RMcv_r2Pg5MXoA-_tcO_IMeHwqDqCCTYp3wqTbyu4TIPRRm3ZLPJi10Pa49zhU4yXfURvhW56WcZblFKKdxjLu9rvP5giY5twE9frrPxFw6yXEIMtsH8xONLnoODESR3UfXoohRsX2crX3WHqn_XsokVuEavjP1nN2ijg.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/e8MRTqlaxQ8cJb0Y0jZQMURrEmZOp4tkvNVOPBAuNFZmVvlb7tk7qc0qpXX8AwxGU22tlQXbQZbdGWN1oIlmSo0B-g89ezYBKUxXS07ZBAcM4XmCgyHlUbfDuCneBW2CPBqmeX8RHUXqs7T6jGUKhRHZ7uoAkZyqf2ArvuXoCnBLaGtdJVCurne7kz5wn1T27jMmCNypWaW8a7EjAkmFq7j84tWZzOhKP4QP_RgGAIF7ZMzEFmn-E1R-SbpOBDIGaSkWEJflBKAWOx928YBivLbgYDEalpxmlVXBCcwNPnPn9BeKlkLfxRcX2DdonFjMO5H6l6H_YFddOj8gEKFQTw.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/F4615y-qMQyLBpTF-xChJ3IqskxbvKXOX8VRsRSXiCF99d285NP-nLWaf96VWqNVGUesgS0B811wAOuQKlfQ7nOO-CdDHdb8-kWftymqc8LDylyoC4eRPoVIBfRakdwYptWxdKI6ew0Jth_0t1iXawipywD9KP-qKsHbkzdu2IO1pzywmie13zMeajeDdY2ql4nfu3RuH5GjYN5wARcKvf_FkhFzCJfCzh2w8yjLHj1crFjbzTxrz-IQtNdJzXWwF1iSWMf89ENzSojlETgQReaCe63AGPDJrtiGs4Q4VySsjjKEzRrHZvCWVWNnOk-SbS1RFnlw8WOmTi7AnOCXwA.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/H-cnK4bVFrALMp3qM6KrFcPrRFPn0SquCjZYaOtBy1-iNgTFxw4U-ALC8LCGHAyBO1V1fwkdl7sTdp26yXAVzkZ3-MyS6z8TNoTgGKe5dkhKZIRGzcQMwLspebIV6tgsC68ctKFvcgqloB2gR5mZ-CTOJdpVnaa9_fZxbmmNXO7smN5DLd9kigbRDmgGpnSZyZtM8h1AcTwi_1r9WqffxWMnaPBVgi2ywoV_HCc8e_9lDfi52OFM4S8XsDusRngl3tAH6cpSrDyjoz4FSyKeVuWNKxw5ZRw_pbzfMrEq5quk0bMgFdnuJzozILGU3XyMqaeLrKbsyj4TadWhZBdHsw.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/tJzZ_ffB4ksyopOMcga9akSNMzBG3PJCepX-JDkZc2iixahrxid_gJcXr12b4IZBNddhyHjfRH9uvp_prJhOdtd-etRI75ZU6FRTSzwsO6ZPPMd7iYyMKDjz29xlHmskHRr9JtP-zn0GUt4IjTXCNe8ynCa6FG1ErDXCetJEiiqSfvTbdemsAaWpVL6dO4-J-r-5TOePg63ynYVTDmSxbtQw5iCV8vll6WXguQ8ILwx0frUnoNvB_9iEDYpWocP4TOy2BAwcWsyUMigi2wnU6xNuOZUlnkIwoheCvLA4AFQg3cLqWwFaoZVsV-g0XJzzdaCP6AppBO08830o-70k6g.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796654191406,
+    "type": "airstrike",
+    "location": "Bandar Abbas",
+    "coordinates": [
+      27.1832,
+      56.2666
+    ],
+    "date": "2026-12-06",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "A press conference of UNICEF delegation members was held on December 6, 2026 in the presence of Edouard Beigbeder, UNICEF Regional Director for the Middle East and North Africa, with foreign and domestic reporters attending, in the conference hall of Homa Hotel in Bandar Abbas.📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/rjz10sTGuUb7MISYLxMGCJkuhF7wps6Ri-rzLIZ6zA-sTfvD-xkPfKImv5dEERoeG-0jbhxsbHq19pW2-_AkhstGrlQZP79IGnGY8VX1pOX5dtc_2NjZtaGP029gy4_0e92UXe2x_znOrKbnBIRCQYMebdEsQ7g-_5fZbuyhHpJvKDyeDMzjVTxmf1FkR-QHEutdfbad993EjjS8x1XD0kBLmJMPDDzdHg3vCheL4UUAUONvegkc9RQKVVno72ZaIAvGFU8BAX6qoVDkiozTz2se65LIrDgqdKN8sccYSyLXQFd-4ejKKgYSU8pirercWuCXUyalCzwufjs9TIAZWw.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/jhqs9ZYcaejTOoPorpzdPF2FSkpX6b64_B8-Ly3WQtKIhI84OPeEw6Rp6BwjxA2yYahDe2gKU7bJurvvYlSQQU-lvBVZzDWB4epUM1OClRYD3nwjPZ0OO3DNsfIzwc_kYP4fOooWBtL-g0L0pKK_U09TpiWTgeUHZclroBw1EWeHcNjxIp2AGlSITT3Q_YlO7t5NAdGVtMFzmSdM0Wn74yzVjDQBPP4W-h3V4SOgENZzero1Fj6ueyQV0hr1XN4YKA1GJf7d876zJgxC4g8-_NuoV2S-oEY0uJKZSfXD4Smaa1WlYZ6ZBWPM-4V32jnfVamvsvN2ivFnELia8Woujg.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/slUgrNNfzsBTKcpJJCyTokyjv63MjqZ59aY6JYEOlP9TEaCbagFxNYx-Gt-UntPimkOLTJT0aR2XxZN7spj3Nd4sRQ_gW9rm78oKtdFb1BIrgeqtvdh3Z0eUKLce8x1ulmR6WZiCsOS3RzVjdiM8457bG3KIYoFYiLdRqin515ktAb7FGlYeNIYmp6bhTdCzcnAvFBb4odeFYmafWr59yT_xAVsBMWUYIV_GTSEUi3R0dB_LInMZJcnQy_mcflCOb-pMjnBv4UEBHao2I20tmXKL5PKn3Hs5PXftFpTbUQ8Lo3WkAol0CIpEWsMbyDzArS90tfEOx9BmKRFc6QkxYQ.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/i5QTf1cLC5V3VgZLG6xiGuudK_ZsBBSp-F2f0a2Pt2LO0EzRTM3DVippzBFSn5ykIQEk6jEURywPmDKGCy6ED0ISnMB0IH19RRsk_mZBvPBv1V6u5NiFRLKnzVP8Z9-TAssCdujiw9xkesQbDho1km5-fuH2_lmOBiNxLjokz_B203hkwYxU_2_Yk_pIEAw6YJSPNO-3IvjClNFOOzlCfYre-ByDcsUEF1jzeKMjHY8gm8RZFKmRfNlNMdAW_wsaI3ZNGovGsuK5xz8th6UAzFDReZzIcfw1P_hq4sR3xk26TnAGqf3rtmunP-rZRT3tW4OZKq4-B3QTVGbUO2UmzQ.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/LDY-cdXKoR3a3v-ab1GA88m_rkcUmzu_SItJOqAV7onNrmtlXRNMSVKXBxX3sz0THEzkAx84D9AgpO6p3ywl9VJUBWG--jiIsRBaLc3qZL3xrKjkzatECqghyYoxr-VTcqzELiK7sD3XiSlDkNIdKt_21jiZipII4ib7YrLzQ2IVWMajCF_c5EWKCPA4M6cGjwx8sUi-BWjXwGtUQD80Q0W1tY2Z5TTyUSmYwyZ29YH6SFf5Mt-AUOVYyXoz7RT6P_WqCliSEhKR8L9ZAZWinkXVUY-HKhGOtsSuW0jpKDW-hfn0gWnIwMt2p6ZZtALNUrCcTKScEAAmP3bzKrH7aw.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/jV5fr5HGAcKotsPBU-gfGZJ-fITIWR4c9niVvMnErx3Bkaqogi36kqzW5nSbPL4eBSfcVmNASSQ5vxkSndlJy3KznF7FOxLprgwTVRHT10VDB78nrxlvPOTXMV1esY4zfWzx4zK0YdqpgS-Y5h0rxOTfMDEvMZayy1J8r8uj3NlS3XczXeX4Kb3Q9YjVWTL5hoaHg1bFYXSliFwDBhxzXW4hPpZq7mepJAjb98-RhCT4wxgA0kMLPrfv5t9LJIfNq5cRSYwHg52FSP6-_FunIJw2yHuUVl6ac8heOMlMoGateCa2nJxiqvGRXPVaHp4IEPiXs7pEBi39bcZ3PhGRJQ.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/lXu--bqcIXQNlsAeV1xZUXriN-JOW-5ZAmRM50zIcMirL6BycV4vDrNf5YiNEWxnpPzGmOY5SFFoSRXE3Kr5Izpr5ciHH56mgnw2HQg2yqqdwB5ME6Bpm4M64UqAceLs6guTF739So2yK2B96rZSVnpLC_H41IWt_EIfL8Sz5gn6RH-QZIIZsJtYQ9ZsKoENlAPh1mqe5lARTuzFA5Z9wGdDWT7PUDHFba9cNpVg20DLE8o70xOLSBNs9fCQW5nnOU2kFZA7U7lHGAXtMg_3Z2P_lm9XyaDXSXFzIWQWZunrG6WDNQE40SheegyvRlLzmbVQK-g1iGY41P0NUWjRpQ.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/jM3ASmhALFO0c5E0Ae_zTpfIxH2w0WWZJgMp6N4PLhhtz30yjvk7-AU4KHLA89gKtJKbhBSAG0l5muDNenDNeC0pJEZMBvd96BamKgaNaUa4V4u7JyT4WykK2qgslboPfwMniYrcSbH_6tYyCPiPSIxBXhFXrF0BQm9XF4wEYaiorCkJV-lGaeTxzan3P0d3Y_W3N_zln07SNf1lwxCv1V9M4oJmIW7L9_wshnUCpHQBMCJGYm7nhU84OGzq7V9SIgSVpgVAk2qwIWvrp-naub-nD0CReg82do2PKnojeW7l51rTdaagBAkqOxRGEdIY0ug1KuOk-iLuNaVUXTCKjg.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796654196291,
+    "type": "airstrike",
+    "location": "Bandar Abbas",
+    "coordinates": [
+      27.1832,
+      56.2666
+    ],
+    "date": "2026-12-06",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🖥 UNICEF delegation holds press conference in Iran’s Bandar Abbas📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/Q2kVTraxT89-oGXVY14R0s8UN9RvdAwlz8bgq_WN82WwQaw2ejhugPMlvXwJ7_62oKeC2yvlwNiF-A3QGrOkEodtUWhfVr7zGKvcDhGEYZeZobmaJ87YPHeqAIaKq3ONeudoqwlCdcLmMqrDSeNRj1Tth5JDx7A9-GHeT5vguFqrji0wY8JdUa3_0ZM6gZX58V45nLke2CTRfBkHjx1NQAv5NeGiYNlfzI07vwYMty1xgWTU2vP49ufJ6Onnsf_j6_aDN5iarZNGR2emEX7-To11_aYrmAffOu8O6xL2eqOWnNvjUHW18TFlbmS4Hbm6MWK42PIyy6s0LYgNVYNlUg.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796654198813,
+    "type": "rocket",
+    "location": "Baghdad",
+    "coordinates": [
+      33.3152,
+      44.3661
+    ],
+    "date": "2026-12-07",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Ongoing Developments: December 7, 2026🇸🇦 Saudi Arabia— Saudi Civil Defense acknowledged material damage to an office tower in Riyadh following an attack.— Explosions were reported at Buraidah International Airport and Jeddah International Airport. Further details remain unavailable.🇾🇪 Yemen— ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796654235774,
+    "type": "airstrike",
+    "location": "Doha",
+    "coordinates": [
+      25.2854,
+      51.531
+    ],
+    "date": "2026-12-07",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "At today's Asian Gymnastics Union (AGU) Congress in Doha, Qatar, a photo of six Iranian child gymnasts killed in enemy airstrikes was shown on the hall's screen. Attendees rose to honor the children and held a minute of silence.📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/C-khjE5ZGBZotLJaDdYYJxuNT-6LxXWNKNVal-vM4j38yowBna_RQSleutZrUetofsqEj5NdNyOJZkcCKEJQqAw0j_vHL0GwH8GR2HKLHXBzJmuv4flJENkLhP2Fc-vP6VOA4e62NJP0ylDLLufgaFdIxARu1bJIytZMBWlk0v6nveCo_TOUqb-NGcHA5zgWCVQ4fuv5SICdDAflGfZ3hLugJbNUkMlwQyTjnCf_LpOQBtAH-ic0HMN-pGNzFYrBVds2xAidiX9vAdNshT9P3vUq5SmENblXzmD1dIERDDZ6Jab4f1jM5fBeEVcNomYDXvjm26Spp8Kx_BQMHGW9FQ.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796654179625,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-07",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "💬 UNICEF delegation, foreign media representatives arrive in Minab📌 Tehran, IRNA – A high-level UNICEF delegation and representatives of several foreign media outlets have arrived in the southern Iranian city of Minab to meet students, families of schoolchildren killed in an attack on Shajareh Tay...",
     "media": [],
     "verified": false
   },
