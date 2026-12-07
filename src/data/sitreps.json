@@ -246937,6 +246937,106 @@
     "verified": false
   },
   {
+    "id": 1796669595395,
+    "type": "intercept",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-11-30",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Current Updates: November 29-30, 2026🇾🇪 YemenSaudi Arabia continued its attacks across Yemen. On November 29, Saudi artillery shelled the Shada border district west of Saada Governorate. Saudi airstrikes also targeted Ras Isa port in Al-Hudaydah and residential homes in the Al-Hatash area of Sa...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796669624819,
+    "type": "airstrike",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-11-30",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796669576310,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-11-30",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Assassination attempt against Sunni Friday Prayer Leader in Khash foiled:Molavi Abdol Sattar Hosseinzahi, the Sunni Friday Prayer Leader of Khash County, was targeted in a terrorist assassination attempt and wounded by gunfire. Fortunately, his condition is improving. Attacks on Sunni religio...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/FzXEys_gjf_6YdLxRcfElMDXxbIPxIM24UivPrpknPndcyjRmCMgdkT3Z9CwumCFHcqqLikbsU-zgMjOiV6qcVCn9ojoCeDh7RBn9BW52CXoq0E7flRM10Ij8EhPYOsAOQcITO17vF4722zLSupsxDHoFyQ7U-6iQ9M1HS_p4GtwJJJXj0wa22UQa_LZ9CfM5ePYsAy5mIDvFuROaZ9phNHvjUFlsObyD7D5NIgcdesQZmn6GzaigClsocQmkFvczVuntrCQ3SvsZDc1aR0lLK3jGV_g5cZxUb1T5tdrO4b8xxrvMDTr-43NeWOHal-ke3YO8ASGzp_EMtMhmX8joA.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796669618400,
+    "type": "airstrike",
+    "location": "Taba",
+    "coordinates": [
+      29.4915,
+      34.8954
+    ],
+    "date": "2026-11-30",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Office of the Supreme Leader Imam Mujtaba Khamenei to be established within the Ministry of Intelligence:During its review of the bill to amend the law establishing the Ministry of Intelligence and the legislation governing the qualifications for appointing the Minister of Intelligence, the I...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/rhKNehWFFinZxvJMHt3XEIwpcU7qyuw_g-oUPUfda8VlnUuy0GyLi2E4GSxvo8vbseMt2uTbgVQfG5DkbCg4ytRolTrwAiw5Ch-o6bk7SsmE4fDDBFTL9UFuWyY_8BEZPh2P7_ZYyoF2FmsMn96MW2ath7-TiME6oijsePL3AWkLz0ik3K4CztcYZ6ESxNGro0fHahN4i-umbAZL37GlnsGzUXU5iDzBTxeKonK-dLeaCx0g7QE9bxhQDDBby_uUklCaA_lBraZSWa78ML5Chv9GsLgN33Af3meqZeCSJZYmqc7rtXqm7vxTV9I8yS4YP3eyMDSfdKdozIyK1y5MmQ.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796669600774,
+    "type": "airstrike",
+    "location": "Oman",
+    "coordinates": [
+      21.5,
+      57
+    ],
+    "date": "2026-11-30",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 🇮🇷 🇮🇷 | Message from Imam Mujtaba Husayni Khamenei (H) on the auspicious birth anniversary of Hazrat Fatima al-Zahra (S): (1/3):First and foremost, I extend my congratulations and felicitations to the dear people of Iran and to all her devotees and followers throughout the world, particular...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796669576378,
+    "type": "missile",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-11-30",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796104291392,
     "type": "drone",
     "location": "Sanaa",
@@ -249339,6 +249439,21 @@
     "verified": false
   },
   {
+    "id": 1796669584399,
+    "type": "airstrike",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-06",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | IRGCIn the past hour, three oil tankers in Iranian territorial waters of the Strait of Hormuz exploded and caught fire after hitting naval mines. One of these oil tankers was in the eastern part of the Strait of Hormuz, while two others hit naval mines in the western region near Ganm Island, ...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796654198813,
     "type": "rocket",
     "location": "Baghdad",
@@ -249385,6 +249500,21 @@
     "source": "Telegram (irna_en)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "💬 UNICEF delegation, foreign media representatives arrive in Minab📌 Tehran, IRNA – A high-level UNICEF delegation and representatives of several foreign media outlets have arrived in the southern Iranian city of Minab to meet students, families of schoolchildren killed in an attack on Shajareh Tay...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796669656957,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-07",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🖥 Iranian ambassadors to Baku, Dhaka meet FM Araghchi📌 Tehran, IRNA – Iran’s ambassadors to the Republic of Azerbaijan and Bangladesh held separate meetings with Foreign Minister Abbas Araghchi to review the latest developments in bilateral relations.In the meeting with Araghchi, Mojtaba Damirchil...",
     "media": [],
     "verified": false
   },
