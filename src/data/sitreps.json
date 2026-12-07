@@ -248968,6 +248968,21 @@
     "verified": false
   },
   {
+    "id": 1796676903496,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-05",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Islamic_RepublicIranian Foreign Minister Dr. Abbas Araghchi: What matters to us is Lebanon. As for them not wanting peace in the Middle East, that is another matter. However, the war in Lebanon is linked to the war in Iran. For this reason, we consider the war to have ended only when the war in Leb...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796557515384,
     "type": "intercept",
     "location": "Tehran",
@@ -249515,6 +249530,41 @@
     "source": "Telegram (irna_en)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "🖥 Iranian ambassadors to Baku, Dhaka meet FM Araghchi📌 Tehran, IRNA – Iran’s ambassadors to the Republic of Azerbaijan and Bangladesh held separate meetings with Foreign Minister Abbas Araghchi to review the latest developments in bilateral relations.In the meeting with Araghchi, Mojtaba Damirchil...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796676925985,
+    "type": "airstrike",
+    "location": "Taba",
+    "coordinates": [
+      29.4915,
+      34.8954
+    ],
+    "date": "2026-12-07",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Breaking | 800 scholars request recognition of Ayatollah Seyyed Mojtaba Khamenei as a Marjaʿ:Approximately 800 Ayatollahs, Hujjat al-Islams, religious scholars, and senior and advanced-level instructors from the Qom Seminary have submitted a letter to the Society of Seminary Teachers of Qom, ...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/AnIkfuGpFyeVCCI_dxkCWNxex3LgtRPGkUbrQiDLgrqMBazN3QBSqTjkaY8SXZqE63G_S1EHMpy6YekUtzNj-UKRwA0adpsDslDKFl3tpAUU3q2Vjhna1SmEH9O0kMvENNfIsubqiAkMRjkbnD1LSJ5Vk3Fn45e4TDJCgk5gdknnOc3NlBXtwrDm8ms7gP9p3lKdGqQTkWTtxKcv_B5X_LzwvpcxKG8YGdS7i-u1iWSWbV1bb7A35RqG82wixIUU1hhSTuo4NBn3YTau-UzCyGBHLLbv9Ri-Eyt0ITtmko720fi907-UJN_KYgrxGsy1g7r2cq9VXXBgSPSaQ8dxLQ.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796676918955,
+    "type": "airstrike",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-12-07",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 ❌ 🇸🇦 | Breaking — Yemen’s AnsarAllah has launched multiple operations against Riyadh in Saudi Arabia.🔻@enemywatch",
     "media": [],
     "verified": false
   },
