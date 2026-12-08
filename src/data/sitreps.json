@@ -249058,6 +249058,21 @@
     "verified": false
   },
   {
+    "id": 1796741908567,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-05",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonMember of the Loyalty to the Resistance Bloc, MP Rami Abu Hamdan, via X:– Anyone listening to Joseph Aoun’s speech today would initially think that he was standing on Maroun Al-Ras Hill after liberating the country from the occupier, with people ululating all around him.– But the reality is ...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796557515384,
     "type": "intercept",
     "location": "Tehran",
@@ -249812,6 +249827,57 @@
         "type": "photo"
       }
     ],
+    "verified": false
+  },
+  {
+    "id": 1796741863128,
+    "type": "airstrike",
+    "location": "Bahrain",
+    "coordinates": [
+      26,
+      50.5
+    ],
+    "date": "2026-12-07",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "His Eminence Sheikh Aqeel al-Farhood: The Scholars of Bahrain Are Not Well&#33;The Khalifi Authority, after sentencing them to life imprisonment, is still practicing psychological and physical torture against them.#Bahrain #Scholars_of_Bahrain #Shia #Iraq #Iran🔗 Video on Instagram",
+    "media": [
+      {
+        "url": "https://t.me/enemywatch/65449",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/fHiW5avB5hJbv2HrJ5Q5xas1XvkrFunkK7K7I0aRHjsLdoSQJNJp2AO8CrBMoXXH8HUJiXns6nAdUio5-BTqBNqnfYY3K47xXes92dVP7FdGcfdIM1r_3o9cdQ3_4z7E87xT19WA60uepAIIk60jUVGXChV_he-0wRDLjDSfYPuNDaPXSi0TVa4BRF2Yw0LL8TyNOCEwvjNcQ2IqwDqBi8hB_nmhh4HfcbUy8d99qKkzpJNKRWk_pCojg-9E_5jRXD-0chhUtAhH4AVE_DUmVRI365vu0DUnuhZWjxZufOCXa-EJmz7i45YutIU99CT49ZD_sJphFoMGW8gyD8zuOw"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796741875021,
+    "type": "missile",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-08",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📄 UNICEF condemns martyrdom of Iranian schoolchildren in Minab, Lamerd, pledges follow-up📌 Tehran, IRNA – The United Nations Children’s Fund (UNICEF) has condemned the martyrdom of Iranian schoolchildren in US-Israeli missile attacks on the southern towns of Minab and Lamerd, stressing that the ob...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796741900680,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-08",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔊 Two IRGC Navy forces martyred📌 Tehran, IRNA – Two members of the 5th naval district of the Islamic Revolution Guards Corps (IRGC) were martyred after sustaining severe injuries in a bomb-disposal mission.In a statement, the IRGC said that the two guards, Moslem Nowruzi and Abolfazl Mazloumian,&n...",
+    "media": [],
     "verified": false
   },
   {

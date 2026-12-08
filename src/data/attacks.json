@@ -195828,5 +195828,69 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 492790385,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-08",
+    "time": "TBD",
+    "title": "IDF/Israel Missile Strike — Tehran, Minab, Israel: UNICEF condemns martyrdom Iranian schoolchildren Minab",
+    "location": "Tehran, Minab, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📄 UNICEF condemns martyrdom of Iranian schoolchildren in Minab, Lamerd, pledges follow-up📌 Tehran, IRNA – The United Nations Children’s Fund (UNICEF) has condemned the martyrdom of Iranian schoolchildren in US-Israeli missile attacks on the southern towns of Minab and Lamerd, stressing that the observations and testimonies gathered during a high-level visit to the affected areas will form the basis of the agency’s further consultations and follow-up efforts.Edouard Beigbeder, UNICEF Regional D",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492795740,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-08",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Airstrike — Tehran: IRGC Navy forces martyred Tehran IRNA",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔊 Two IRGC Navy forces martyred📌 Tehran, IRNA – Two members of the 5th naval district of the Islamic Revolution Guards Corps (IRGC) were martyred after sustaining severe injuries in a bomb-disposal mission.In a statement, the IRGC said that the two guards, Moslem Nowruzi and Abolfazl Mazloumian,&nbsp;suffered severe injuries and burns while defusing unexploded ordnance.​Abolfazl Mazloumian succumbed to his injuries last Sunday, while Moslem Nowruzi was martyred today.📲 @Irna_en​",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
