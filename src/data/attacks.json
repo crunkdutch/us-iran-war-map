@@ -189728,6 +189728,38 @@
     "media": []
   },
   {
+    "id": 492779678,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-11-25",
+    "time": "TBD",
+    "title": "Unknown Airstrike — West Bank, Gaza Strip: Name Allah Most Gracious Most MercifulPress",
+    "location": "West Bank, Gaza Strip",
+    "coordinates": [
+      31.8,
+      35.3
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "In the Name of Allah, the Most Gracious, the Most MercifulPress StatementOn the International Day of Solidarity with the Palestinian People: We call for pressure to be exerted on the occupation to halt its aggression, for its terrorism against our people in the Gaza Strip, the West Bank, and occupied Jerusalem to be criminalized, for forms of solidarity with them to be strengthened, and for them to be empowered to exercise their legitimate rights to freedom and independence.This year's Internati",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 491641730,
     "type": "intercept",
     "status": "confirmed",
@@ -195697,6 +195729,70 @@
       "other": 0
     },
     "description": "🇮🇷 | Public Relations of the Iranian Army's Navy:This morning, an oil tanker that violated safety and maritime regulations, and which had disabled its communication and navigation systems, struck a naval mine in the restricted area east of the Strait of Hormuz, resulting in a fire.We reiterate that the Strait of Hormuz will never be opened until Iran's goals and demands are met, and that any ship that does not comply with the requirements set by Iran will strike a naval mine and catch fire.🔻@",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492768975,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-07",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Strait of Hormuz: Explosion Fire Violating Tanker Waters North",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Explosion and Fire on a Violating Oil Tanker in the Waters North of Khasab Port:Public Relations Department of the Navy of the Islamic Revolutionary Guard Corps:This morning, a violating oil tanker suffered a powerful explosion and caught fire in the waters north of Khasab Port after striking a naval mine.The oil tanker, disregarding maritime regulations, had chosen an unauthorized coastal route north of Khasab for passage. While transiting, it struck a naval mine and, following the explo",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492774326,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-07",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Minab, Sanaa, Strait of Hormuz: Ongoing Developments December 2026 Iran Iranian",
+    "location": "Minab, Sanaa, Strait of Hormuz, Lebanon, Yemen, UAE, Oman, Saudi Arabia, Iraq, Israel",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Ongoing Developments: December 7-8, 2026🇮🇷 Iran— The Iranian Army Navy announced that a violating oil tanker caught fire after striking a naval mine while operating in the restricted area east of the Strait of Hormuz. The tanker had ignored previous warnings and switched off its communications and positioning systems while transiting the area.— Iranian Foreign Minister Abbas Araghchi and Russian Foreign Minister Sergey Lavrov held a telephone conversation, discussing bilateral relations and",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
