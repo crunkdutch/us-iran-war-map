@@ -195512,6 +195512,43 @@
     "media": []
   },
   {
+    "id": 492811811,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-06",
+    "time": "TBD",
+    "title": "Saudi Arabia Airstrike — Lebanon, Iraq: Name Allah Most Gracious Most MercifulThose",
+    "location": "Lebanon, Iraq",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "In the Name of Allah, the Most Gracious, the Most Merciful{Those to whom the people said, “The people have gathered against you; therefore fear them,” only increased them in faith, and they said, “Allah is sufficient for us, and He is the best Trustee.”} (Surah Aal-Imran, 3:173)We are following with profound interest the developments in Lebanon. We believe that the escalation directed against the Islamic Resistance in Lebanon comes within the framework of American and Zionist schemes aimed at co",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/J0P9OyIpKkceAkutyD_YNkH7TD7aCoNnOjQKy2nlOtKvxGPuoFdYpqrtbR9h4ZrZagcS_hs5emY61KGsFoluJAFcIrDCaQcWD6s1C3I-oQq6FD5aEueMvRVvdU4HzS9_oUxVg9g3Sj-jhWGS89eNJMvAGtdsh3w7y_ODNg8-O_GkKwgWbPBD6xNl0EZnNDq2gEA9hMpPf83VLkgnZhrel5tqSqf-4QO1l3sPTTcpxlQv8-aOi0eSp4Eb_374vlcdDirDUiGCc7D9XWRV8wG4vpbNewaURcqJPsm8VPdhoWI3ROb4sYJgxbrCi2rLJfJHqMEvQLds49UGtRGZPPP8Pw.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 492672828,
     "type": "airstrike",
     "status": "confirmed",
