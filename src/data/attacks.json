@@ -192931,6 +192931,38 @@
     ]
   },
   {
+    "id": 492801096,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-01",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Strait of Hormuz: Breaking Ballistic missiles were launched towards",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 492055770,
     "type": "drone",
     "status": "confirmed",
@@ -195889,6 +195921,38 @@
       "other": 0
     },
     "description": "🔊 Two IRGC Navy forces martyred📌 Tehran, IRNA – Two members of the 5th naval district of the Islamic Revolution Guards Corps (IRGC) were martyred after sustaining severe injuries in a bomb-disposal mission.In a statement, the IRGC said that the two guards, Moslem Nowruzi and Abolfazl Mazloumian,&nbsp;suffered severe injuries and burns while defusing unexploded ordnance.​Abolfazl Mazloumian succumbed to his injuries last Sunday, while Moslem Nowruzi was martyred today.📲 @Irna_en​",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492806453,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-08",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Interception — Tehran, Strait of Hormuz: Irans defense fully prepared counter threats",
+    "location": "Tehran, Strait of Hormuz",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔊 Iran’s air defense fully prepared to counter threats: Commander📌 Tehran, IRNA – The commander of the Khatam al-Anbiya Joint Air Defense Headquarters, Brigadier General Alireza Elhami, has stressed that the Air Defense Force of the Iranian Army, as well as all air defense units of the Armed Forces, are fully prepared to counter any threats.The air defense forces, benefiting from the experience gained over the past year, utilizing fully domestically produced systems and equipment, and employin",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
