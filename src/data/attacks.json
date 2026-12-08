@@ -192862,6 +192862,43 @@
     "media": []
   },
   {
+    "id": 492758276,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-01",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Yemen, Israel: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Yemen, Israel",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:By the grace of Allah, our armed forces successfully shot down an Israeli Orbiter reconnaissance drone while it was conducting hostile activities in the skies over Saada Governorate, using an appropriate weapon.The criminal Saudi enemy then directed its warplanes to target the wreckage in an attempt to conceal the Zionist role in the aggression against our country.The Zionist enemy is responsible for operating and deploy",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/aRgeFGRiUHkA3UrXOfbgh5tnftDTiT_0o7uYoZONFmQfyf-Yy3-DadrPDv0WbD0x--PtkCfRljrgFu0WeMzBoZ_V22D5OcujvUTkn8scdfzFiYx5ubzdZGdsh-ABXCFpFFnconHbRGBGnTEv0RJRsJSgIEYn7MlCgzA1eBmyIkbXaKR0k-psLXmDefqFwvqups50_X3a_-tWP_wUW6qwEqQsr52XF5y-2FtE3oc-vznvtYCkE6NEeMzJn6PVwyOKwv7ud5DaUNI8WjIGhPHXXqUmDm_Lzy_81sITlia0nhSfmhnhqBOepkI8Kx-eaK0j32fR_LPaD5v7pAN6nUZ2GQ.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 492055770,
     "type": "drone",
     "status": "confirmed",
@@ -195631,5 +195668,37 @@
         "thumbnail": "https://cdn4.telesco.pe/file/pstYWTh6loHvV5hFt8fkfKzJLnAKKnBTmv37hlfrDT2zu8o2TkfzLkZauEwgj7yYR-nIlupKDx6Rv1EUaA7HLgjBPxUwFlYvZK03jfp2O5FU0nJiAofe4YuAtAm32F0ivpJtAjxP5eJvxgKyauu8_4imduTiqk933ouDr-6rp2ZvxeYXo9LDofaFjaMe10k7gnsZZJIqP5SkjCzKNuSadHgYz7qjyaPnib8GEmiFhA4SdtzvhbfViZu7AYzdiC4ewbry0tg9CtfIBvzVnTk3zENCaEOsB-q0kdmMWyrGscrJu74ex6nDIgdEAy_ePpKnyKleNqI79axyIiFOPwZqMQ"
       }
     ]
+  },
+  {
+    "id": 492763625,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-07",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Airstrike — Strait of Hormuz: Public Relations Iranian Armys NavyThis morning",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Public Relations of the Iranian Army's Navy:This morning, an oil tanker that violated safety and maritime regulations, and which had disabled its communication and navigation systems, struck a naval mine in the restricted area east of the Strait of Hormuz, resulting in a fire.We reiterate that the Strait of Hormuz will never be opened until Iran's goals and demands are met, and that any ship that does not comply with the requirements set by Iran will strike a naval mine and catch fire.🔻@",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]

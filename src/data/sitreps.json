@@ -244500,6 +244500,21 @@
     "verified": false
   },
   {
+    "id": 1796720226459,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-11-25",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonHighlights of Hezbollah Secretary-General His Eminence Sheikh Naim Qassem’s (may God protect him) speech at the ceremony marking the launch of the encyclopedia “Nahj Al-Balagha Explanation” by Martyr Sayyed Hashem Safieddine (may his soul be sanctified):– Sovereignty begins with liberating a...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1795750440718,
     "type": "intercept",
     "location": "Tehran",
@@ -249635,6 +249650,36 @@
     "source": "IDF",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "🖥 Top Iranian, Russian diplomats discuss bilateral, regional issues📌 Tehran, IRNA – Iranian Foreign Minister Abbas Araghchi and his Russian counterpart Sergey Lavrov have held a telephone conversation, discussing Tehran-Moscow relations as well as regional and international developments.The two to...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796720173967,
+    "type": "airstrike",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-07",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Public Relations of the Iranian Army's Navy:This morning, an oil tanker that violated safety and maritime regulations, and which had disabled its communication and navigation systems, struck a naval mine in the restricted area east of the Strait of Hormuz, resulting in a fire.We reiterate tha...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796720224168,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-07",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🎙 VP Aref congratulates Iranian students on historic Gymnasiade triumph📌 Tehran, IRNA – First Vice President Mohammad-Reza Aref has congratulated Iran’s student sports team on winning the 2026 Gymnasiade in Brazil with 138 medals, praising the young generation’s determination to achieve success de...",
     "media": [],
     "verified": false
   },
