@@ -248983,6 +248983,21 @@
     "verified": false
   },
   {
+    "id": 1796712946705,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-05",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaJerusalem Center for Security and Foreign Affairs (JCFA): A poll published by the center showed that Iran’s recruitment and reserve mobilization top the list of the most urgent threats facing the next “Israeli” government, at 69%, followed by Hamas in the Gaza Strip at 51%, and Hezbollah...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796557515384,
     "type": "intercept",
     "location": "Tehran",
@@ -249606,6 +249621,21 @@
         "thumbnail": "https://cdn4.telesco.pe/file/pstYWTh6loHvV5hFt8fkfKzJLnAKKnBTmv37hlfrDT2zu8o2TkfzLkZauEwgj7yYR-nIlupKDx6Rv1EUaA7HLgjBPxUwFlYvZK03jfp2O5FU0nJiAofe4YuAtAm32F0ivpJtAjxP5eJvxgKyauu8_4imduTiqk933ouDr-6rp2ZvxeYXo9LDofaFjaMe10k7gnsZZJIqP5SkjCzKNuSadHgYz7qjyaPnib8GEmiFhA4SdtzvhbfViZu7AYzdiC4ewbry0tg9CtfIBvzVnTk3zENCaEOsB-q0kdmMWyrGscrJu74ex6nDIgdEAy_ePpKnyKleNqI79axyIiFOPwZqMQ"
       }
     ],
+    "verified": false
+  },
+  {
+    "id": 1796712929361,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-07",
+    "source": "IDF",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🖥 Top Iranian, Russian diplomats discuss bilateral, regional issues📌 Tehran, IRNA – Iranian Foreign Minister Abbas Araghchi and his Russian counterpart Sergey Lavrov have held a telephone conversation, discussing Tehran-Moscow relations as well as regional and international developments.The two to...",
+    "media": [],
     "verified": false
   },
   {
