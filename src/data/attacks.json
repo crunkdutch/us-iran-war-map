@@ -195796,5 +195796,37 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 492785031,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-07",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Minab, Taba: reformists still want blame potential difficulty",
+    "location": "Minab, Taba",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "— The reformists still want to blame any potential difficulty, economic pressure, or international confrontation on Iran’s possible withdrawal from the NPT and the evolving nuclear policies under Imam Mojtaba Khamenei. Their objective is to exert pressure on him, potentially creating conditions that could expose him to an assassination attempt on the scale of what happened to Martyr Mohsen Fakhrizadeh. This is nothing but an attempt to gaslight the public and manipulate the political narrative b",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
