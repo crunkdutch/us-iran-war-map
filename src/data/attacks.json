@@ -195574,5 +195574,62 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 492752928,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-07",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Israel: Hezbollah begun method protest blocking roads",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇱🇧 | Hezbollah has begun a new method of protest by blocking roads with rubble from buildings demolished by Israeli airstrikes in the south.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/hE5WMmKPvsxIhgnj0SmVPjiXfc-ACOoudizlwfDrZ4fHKzsu5oJe5K6dNBl1jSOjrHH8bXiKDC5zyQu9mSJLZMOY-K7hPi0p65joUIH8LZqs5ghSVGlFvCKNFdHY56xfyfaqGYKiZTkaUjoAiFWKyf1nQhsn83pKiBC4c2slmfhSiXd-HJZM0OJt7sU6A5S8NP1Vn6sXuHcKJCa3KKZoBbuflSsy_icvspjkA38KrsmWkUF1QfqCE9SrAiMbNMwaRE6_QJbP1yjHK6DAyLToe7PbBCHPyofSgVg77m7sSyX4ulpqi-82A68u9Ts0sYMoKnPYWjwqVlz3gHpkhHvWtA.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/837235c1c9.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/sBeUSNzqrr372iaL3elh6s3SMdv2QinIQAMwWEkNMwmq4uxTqZeoSrY3KKhf4QFUeLdmfoWUJ3piBiZ52X3MzWj_HG8Yy7_zAY7mGhru6-EMSfIVMH9ufAPmNxrrCdqbYOF61wvGLQ9bPV3cByt08fQWwuN6PCNAdM5zs571O6j3NEZ8FmzzmBnxGAVkaC8keG5fWFQ1G3g5uQhRh9BDVinTA9if9gJXB9DurvgzUO7Hu5hnOIiH4ErX8EB8gQbpMcShPb3lo-wVbhz7Sk1u0VzwRkGoibyQKI19bd2BigyNNX1AHDjisA4W7ZywuJ7xHIgckhM58dYX61uXORQQiw"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/683aed1eef.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/sBeUSNzqrr372iaL3elh6s3SMdv2QinIQAMwWEkNMwmq4uxTqZeoSrY3KKhf4QFUeLdmfoWUJ3piBiZ52X3MzWj_HG8Yy7_zAY7mGhru6-EMSfIVMH9ufAPmNxrrCdqbYOF61wvGLQ9bPV3cByt08fQWwuN6PCNAdM5zs571O6j3NEZ8FmzzmBnxGAVkaC8keG5fWFQ1G3g5uQhRh9BDVinTA9if9gJXB9DurvgzUO7Hu5hnOIiH4ErX8EB8gQbpMcShPb3lo-wVbhz7Sk1u0VzwRkGoibyQKI19bd2BigyNNX1AHDjisA4W7ZywuJ7xHIgckhM58dYX61uXORQQiw"
+      },
+      {
+        "url": "https://t.me/enemywatch/65433?single",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/sBeUSNzqrr372iaL3elh6s3SMdv2QinIQAMwWEkNMwmq4uxTqZeoSrY3KKhf4QFUeLdmfoWUJ3piBiZ52X3MzWj_HG8Yy7_zAY7mGhru6-EMSfIVMH9ufAPmNxrrCdqbYOF61wvGLQ9bPV3cByt08fQWwuN6PCNAdM5zs571O6j3NEZ8FmzzmBnxGAVkaC8keG5fWFQ1G3g5uQhRh9BDVinTA9if9gJXB9DurvgzUO7Hu5hnOIiH4ErX8EB8gQbpMcShPb3lo-wVbhz7Sk1u0VzwRkGoibyQKI19bd2BigyNNX1AHDjisA4W7ZywuJ7xHIgckhM58dYX61uXORQQiw"
+      },
+      {
+        "url": "https://t.me/enemywatch/65434?single",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/pstYWTh6loHvV5hFt8fkfKzJLnAKKnBTmv37hlfrDT2zu8o2TkfzLkZauEwgj7yYR-nIlupKDx6Rv1EUaA7HLgjBPxUwFlYvZK03jfp2O5FU0nJiAofe4YuAtAm32F0ivpJtAjxP5eJvxgKyauu8_4imduTiqk933ouDr-6rp2ZvxeYXo9LDofaFjaMe10k7gnsZZJIqP5SkjCzKNuSadHgYz7qjyaPnib8GEmiFhA4SdtzvhbfViZu7AYzdiC4ewbry0tg9CtfIBvzVnTk3zENCaEOsB-q0kdmMWyrGscrJu74ex6nDIgdEAy_ePpKnyKleNqI79axyIiFOPwZqMQ"
+      }
+    ]
   }
 ]
