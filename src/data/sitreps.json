@@ -244545,6 +244545,21 @@
     "verified": false
   },
   {
+    "id": 1796818663455,
+    "type": "drone",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-11-25",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaMaariv Hebrew newspaper – Avi Ashkenazi:– During the last war, Hezbollah identified a weakness in the “Israeli” army’s ability to provide protection against the threat posed by fiber-optic-guided drones.– Hezbollah exploited this advantage and attacked maneuvering forces in southern Leba...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1795750440718,
     "type": "intercept",
     "location": "Tehran",
@@ -249984,6 +249999,36 @@
     "verified": false
   },
   {
+    "id": 1796818680763,
+    "type": "airstrike",
+    "location": "Gilan",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "date": "2026-12-07",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Islamic_RepublicLeader of the Islamic Revolution, Supreme Leader Ayatollah Sayyed Mojtaba Khamenei (may his shadow endure), in a message to the Conference of Sunni Friday and Congregational Prayer Leaders and the Families of Their Martyrs:– The need for vigilance in confronting the cognitive war an...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796818631575,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-07",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media\"Israeli\" Enemy Army Radio: The coalition agreements of Eisenkot’s government have been revealed: Eisenkot pledges to “ensure that Iran does not acquire nuclear capabilities, maintain ‘Israel’s’ superiority in confronting the Iranian threat and its ‘proxies,’ including Hezbollah, safegua...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796741875021,
     "type": "missile",
     "location": "Tehran",
@@ -250121,6 +250166,120 @@
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "🌍 Iran, Egypt FMs discuss regional developments, de-escalation efforts📌 Tehran, IRNA – Foreign Minister Abbas Araghchi and his Egyptian counterpart, Badr Abdelatty, have held a phone conversation to review the latest regional developments and explore avenues to restore peace and stability in West ...",
     "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796818660499,
+    "type": "intercept",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-08",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🌍 Leader hails Sunni community’s sacrifices, calls for national unity📌 Tehran, IRNA – Leader of the Islamic Revolution, Ayatollah Sayyid Mojtaba Hosseini Khamenei, has praised the sacrifices of Iran’s Sunni community in defending Islam and the country, while calling on the nation and religious sch...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796818586983,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-08",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🖥 Araghchi meets Iraqi president in Baghdad📌 Tehran, IRNA – Foreign Minister Abbas Araghchi has met with Iraqi President Nizar Amidi in Baghdad as part of his official visit to the neighboring country.Araghchi met with Amidi on Wednesday during his official visit to Baghdad.​The Iranian foreign mi...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796818619699,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-08",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📄 Western support paves way for continued genocide in Gaza: Iran📌 London, IRNA – Iran’s Permanent Mission to the United Nations in Geneva, citing the findings of the UN Commission of Inquiry, says the all-out support of Western states for the Zionist regime is the underlying factor for the continu...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796818663680,
+    "type": "airstrike",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-12-09",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 ❌ 🇸🇦 | Damage to Riyadh’s Kingdom Tower caused by a Yemeni attack, resulting in damage to 17 floors.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796818638580,
+    "type": "rocket",
+    "location": "Baghdad",
+    "coordinates": [
+      33.3152,
+      44.3661
+    ],
+    "date": "2026-12-09",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Ongoing Developments: December 9, 2026🇱🇧 LebanonIsraeli attacks in southern Lebanon• Israeli artillery shelling targeted Kfar Tebnit, the outskirts of Zautar al-Sharqiya and Mayfadoun, Wadi al-Salouqi, the outskirts of Baraachit, Wadi al-Hujeir and Haddatha. Illumination flares were also fired ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796818641229,
+    "type": "rocket",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-09",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Ongoing Developments: December 9, 2026 🇱🇧 Lebanon Israeli attacks in southern Lebanon • Israeli artillery shelling targeted Kfar Tebnit, the outskirts of Zautar al-Sharqiya and Mayfadoun, Wadi al-Salouqi, the outskirts of Baraachit, Wadi al-Hujeir and…",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796818652297,
+    "type": "airstrike",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "date": "2026-12-09",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇸🇾 Sneako has officially arrived in Syria to whitewash the Jolani-led ISIS regime in powerHe is only able to go there because the Mossad and CIA activated the Syrian front following the Zionist regime's defeat at the hands of Hezbollah in the war following the martyrdom of Sayyed Hassan Nasrallah....",
+    "media": [
+      {
+        "url": "https://cdn1.telesco.pe/file/rD17bxLlnURdiKlQRlKdwwCanCg35lzMQbHtv4B0hpoYAkEbJTG3VYUmUiXCkoze1K7D2o1IJh3CQ98GD_JZKkdB3CFG7NCPzF2LUo8HLkLLqJLECjd-NBC-7BikQwe_POFpf-Y4IxoK74NawU8jwkKpYi_AOIDPwrsE4AZeU2erB-d7XcaL62xYkJh3_Kr04zgUhh-hBnD4XabbO7d4CPjXFu16P_cGbzMd2O3uVOfKPVOrVQ_X0VR7GRvfHgx-lcDtfVKZfiwBF20-SOvjNy4wZs__iE6qoLbJTJwSH6ra9-MY5YJqEUzn--FqdA2qKyOI_yZaLqiY6bVAupKaug.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn1.telesco.pe/file/TGRFp0sbtqcKs-Y976BLoulgzqEQw0Mf32ePAu6AzVAuLxF3BmTTayRUrX0z9ZYjgGhOTFlNpQkrNGXtqb2otP-uUVJdXWG_DZ1QnrQyN6y9-NM9FHaAvz20HbbQY0FGQfk4iDRlr17lCu-DbXv0rbxBnytcJFAR3PhQ0LQ3B_VoOpYeFrb2hrZyK5raQOfC28o63iu4vz3OUhuTWlpE2Dw05ySjgbSSj9X3XrLSKvQRyEtOJKWGFflzkuVuaeYMhz_j3bxglQogjwZuSLq7aNjJciEFZedEPEr16qQLM0we7oOLLMPFaHPmUANx7mHQH7bHbDQyhpnocMONZbxeUA.jpg",
+        "type": "photo"
+      }
+    ],
     "verified": false
   },
   {

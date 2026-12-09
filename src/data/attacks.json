@@ -189760,6 +189760,38 @@
     "media": []
   },
   {
+    "id": 492860078,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-11-25",
+    "time": "TBD",
+    "title": "Hezbollah Drone Strike — Lebanon, Israel: Enemy_MediaMaariv Hebrew newspaper Ashkenazi During last",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_MediaMaariv Hebrew newspaper – Avi Ashkenazi:– During the last war, Hezbollah identified a weakness in the “Israeli” army’s ability to provide protection against the threat posed by fiber-optic-guided drones.– Hezbollah exploited this advantage and attacked maneuvering forces in southern Lebanon, as well as targets inside “Israeli” territory, using these drones.– The fiber-optic drone has become a weapon resistant to other methods of attack used in warfare. Since it operates through remot",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 491641730,
     "type": "intercept",
     "status": "confirmed",
@@ -195899,6 +195931,43 @@
     "media": []
   },
   {
+    "id": 492865446,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-07",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Gilan, Taba: Islamic_RepublicLeader Islamic Revolution Supreme Leader Aya...",
+    "location": "Gilan, Taba",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Islamic_RepublicLeader of the Islamic Revolution, Supreme Leader Ayatollah Sayyed Mojtaba Khamenei (may his shadow endure), in a message to the Conference of Sunni Friday and Congregational Prayer Leaders and the Families of Their Martyrs:– The need for vigilance in confronting the cognitive war and avoiding anything that diverts national attention from the main enemy toward internal disputes.– The Sunni community is an integral part of the united and steadfast Iranian people. Its members have ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/DNnVH0ukNczuSLeic4gkfTjEQSXGl6YT6h0LceAUgaNpW55cJLUoR6dhOnRy9AbCFK58-otRlDhaHT4BMaBKStFGRJiEsv9OKPJFpq53ZCe24aaKlV70SupuQVG_Usk6GxD5Iwy2I0bnGMaeRe7s_AfWPOpQv094LFfnntmtYG_m6i0p6KpRovpCPZC043mamiJKeleL2UgOav_bnTQL9kRQxyDQlgdz1OnYqMdj0wM2iChn3dhASPpkyDuCeNLaDUYlbyCYpaf-4GRZKHQ8BaJqMTba0g8tRUCC-2aW7BLz43QK3-jhNzUjOMQDnWIFFNR2ph9HqTmvu267QW-V0A.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 492790385,
     "type": "missile",
     "status": "confirmed",
@@ -196169,5 +196238,110 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 492843980,
+    "type": "rocket",
+    "status": "confirmed",
+    "date": "2026-12-09",
+    "time": "TBD",
+    "title": "Hezbollah Rocket Attack — Baghdad, Sanaa, Riyadh: Ongoing Developments December 2026 LebanonIsraeli attacks",
+    "location": "Baghdad, Sanaa, Riyadh, Beirut, Lebanon, Yemen, Saudi Arabia, Iraq, Israel",
+    "coordinates": [
+      33.3152,
+      44.3661
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Ongoing Developments: December 9, 2026🇱🇧 LebanonIsraeli attacks in southern Lebanon• Israeli artillery shelling targeted Kfar Tebnit, the outskirts of Zautar al-Sharqiya and Mayfadoun, Wadi al-Salouqi, the outskirts of Baraachit, Wadi al-Hujeir and Haddatha. Illumination flares were also fired over Kfar Tebnit.• Israeli forces conducted machine-gun sweeps toward Bayt al-Sayyad and al-Mansouri.• Israeli military vehicles and soldiers moved through Eastern Zawtar, accompanied by machine-gun f",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492849345,
+    "type": "rocket",
+    "status": "confirmed",
+    "date": "2026-12-09",
+    "time": "TBD",
+    "title": "IDF/Israel Rocket Attack — Lebanon, Israel: Ongoing Developments December 2026 Lebanon Israeli",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Ongoing Developments: December 9, 2026 🇱🇧 Lebanon Israeli attacks in southern Lebanon • Israeli artillery shelling targeted Kfar Tebnit, the outskirts of Zautar al-Sharqiya and Mayfadoun, Wadi al-Salouqi, the outskirts of Baraachit, Wadi al-Hujeir and…",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492854711,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-09",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Syria, Oman: Sneako officially arrived Syria whitewash Jolaniled",
+    "location": "Syria, Oman",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇸🇾 Sneako has officially arrived in Syria to whitewash the Jolani-led ISIS regime in powerHe is only able to go there because the Mossad and CIA activated the Syrian front following the Zionist regime's defeat at the hands of Hezbollah in the war following the martyrdom of Sayyed Hassan Nasrallah. He is only able to go there because Netanyahu celebrated the fall of the Assad government.Just like how Elon Musk gets \"the call\" from Jewish Zionists after he says anything a bit off script and then",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn1.telesco.pe/file/rD17bxLlnURdiKlQRlKdwwCanCg35lzMQbHtv4B0hpoYAkEbJTG3VYUmUiXCkoze1K7D2o1IJh3CQ98GD_JZKkdB3CFG7NCPzF2LUo8HLkLLqJLECjd-NBC-7BikQwe_POFpf-Y4IxoK74NawU8jwkKpYi_AOIDPwrsE4AZeU2erB-d7XcaL62xYkJh3_Kr04zgUhh-hBnD4XabbO7d4CPjXFu16P_cGbzMd2O3uVOfKPVOrVQ_X0VR7GRvfHgx-lcDtfVKZfiwBF20-SOvjNy4wZs__iE6qoLbJTJwSH6ra9-MY5YJqEUzn--FqdA2qKyOI_yZaLqiY6bVAupKaug.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn1.telesco.pe/file/TGRFp0sbtqcKs-Y976BLoulgzqEQw0Mf32ePAu6AzVAuLxF3BmTTayRUrX0z9ZYjgGhOTFlNpQkrNGXtqb2otP-uUVJdXWG_DZ1QnrQyN6y9-NM9FHaAvz20HbbQY0FGQfk4iDRlr17lCu-DbXv0rbxBnytcJFAR3PhQ0LQ3B_VoOpYeFrb2hrZyK5raQOfC28o63iu4vz3OUhuTWlpE2Dw05ySjgbSSj9X3XrLSKvQRyEtOJKWGFflzkuVuaeYMhz_j3bxglQogjwZuSLq7aNjJciEFZedEPEr16qQLM0we7oOLLMPFaHPmUANx7mHQH7bHbDQyhpnocMONZbxeUA.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
