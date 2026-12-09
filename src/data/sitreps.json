@@ -250079,6 +250079,51 @@
     "verified": false
   },
   {
+    "id": 1796801002448,
+    "type": "airstrike",
+    "location": "Taba",
+    "coordinates": [
+      29.4915,
+      34.8954
+    ],
+    "date": "2026-12-08",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | A message from the Supreme Leader of the Islamic Revolution Imam Mujtaba Khamenei, addressed to the conference of Sunni Friday and congregational prayer leaders and families of Sunni martyrs, will be published within the next few hours.🔹@enemywatch+",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796800969755,
+    "type": "drone",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-12-08",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Ongoing Developments: December 8, 2026🇸🇦 Saudi Arabia— Saudi authorities said a Yemeni drone targeted a civilian gas station in Khamis Mushait, leaving four people injured. Several of the injured were reported to be in serious condition.🇾🇪 Yemen— Saudi airstrikes targeted western Sanaa and tw...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796800996264,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-08",
+    "source": "Egypt",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🌍 Iran, Egypt FMs discuss regional developments, de-escalation efforts📌 Tehran, IRNA – Foreign Minister Abbas Araghchi and his Egyptian counterpart, Badr Abdelatty, have held a phone conversation to review the latest regional developments and explore avenues to restore peace and stability in West ...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",

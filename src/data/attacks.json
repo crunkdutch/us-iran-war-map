@@ -196105,5 +196105,69 @@
         "thumbnail": "https://cdn5.telesco.pe/file/OPhwgGlECLqlT-HlaXOzdZOzZSlBRvSKSI0LnTNlpqZ_RyGNJPFvgFKQKUhU0ESInT6M95Fh9XKpeydRx7Rz3zkS3pIu4juNNyv4AVh88DcCIRw4wKNI6NDRmrcwnZ3ozwyJqk8nkxGMVRI-E9Xq-uRm62UxrfDkMSDuAR10xYL9QwsRkUGS0Y3PrmuupoHJoKNrp1F4-PHuYMChNMk28q_7qpETU5jDPjKxfpy4HiPSsTEpFwpQID1vTbefPF5yrw8zufruhFcBTj1E_5Z5IjeW4q4sr1bOZ7nuaG_Ndd-ai_5_rTjtyagsigcC0G9M5YxxCj2eEZAlBKYPBKca1A"
       }
     ]
+  },
+  {
+    "id": 492833253,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-08",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Sanaa, Lebanon, Yemen: Ongoing Developments December 2026 Saudi Arabia",
+    "location": "Sanaa, Lebanon, Yemen, Saudi Arabia, Israel, Qusayr",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Ongoing Developments: December 8, 2026🇸🇦 Saudi Arabia— Saudi authorities said a Yemeni drone targeted a civilian gas station in Khamis Mushait, leaving four people injured. Several of the injured were reported to be in serious condition.🇾🇪 Yemen— Saudi airstrikes targeted western Sanaa and two residential houses in Dhi al-Barah.— Nearly 30 vehicles belonging to patients and medical staff were burned in Saudi strikes targeting Al-Khamsin Hospital, also referred to as Fifty Hospital, in Al-",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492838616,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-08",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Naval Operation — Tehran, Strait of Hormuz: Another violating tanker catches fire Strait",
+    "location": "Tehran, Strait of Hormuz",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⚡️ Another violating tanker catches fire in Strait of Hormuz: Iranian Army📌 Tehran, IRNA – The Iranian Army’s Naval Force announces that another violating oil tanker caught fire after striking a naval mine in the eastern part of the Strait of Hormuz.In a statement issued late on Tuesday, the Navy said that the offending oil tanker had entered a restricted area east of the Strait of Hormuz without authorization and with its communication systems switched off, before striking a naval mine, catchi",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
