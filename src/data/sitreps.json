@@ -247900,6 +247900,51 @@
     "verified": false
   },
   {
+    "id": 1796825839751,
+    "type": "airstrike",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-12-02",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 | Saudi aggression targets the vicinity of Sanaa Airport.▪️@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796825904633,
+    "type": "airstrike",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-02",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796825846802,
+    "type": "naval",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-02",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Iranian Armed Forces:A foreign oil tanker caught fire after colliding with a naval mine. This occurred after the tanker disabled its identification and navigation systems and entered a restricted area in the eastern part of the Strait of Hormuz.Another foreign oil tanker also collided with a ...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796284722415,
     "type": "drone",
     "location": "Bandar Abbas",
@@ -250280,6 +250325,21 @@
         "type": "photo"
       }
     ],
+    "verified": false
+  },
+  {
+    "id": 1796825826936,
+    "type": "intercept",
+    "location": "Taba",
+    "coordinates": [
+      29.4915,
+      34.8954
+    ],
+    "date": "2026-12-09",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 🇮🇷 🇮🇷 | Message of the Leader of the Islamic Revolution Imam Mujtaba Khamenei to the Conference of Sunni Friday and Congregational Prayer Leaders and Families of Sunni Martyrs: In the Name of Allah, the Most Compassionate, the Most Merciful▪️ The Sunni community has, as demonstrated by the ...",
+    "media": [],
     "verified": false
   },
   {

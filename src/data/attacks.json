@@ -193678,6 +193678,70 @@
     "media": []
   },
   {
+    "id": 492870815,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Damascus, Lebanon, Syria: Statement Issued Islamic Resistance Front Syria",
+    "location": "Damascus, Lebanon, Syria",
+    "coordinates": [
+      33.5138,
+      36.2768
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇸🇾 | Statement Issued by the Islamic Resistance Front in Syria: Uli al-Ba's: In the name of Allah, the Most Gracious, the Most Merciful\"And Allah will surely support those who support Him. Indeed, God is Powerful and Exalted in Might.\"O masses of our proud Arab and Islamic nation, O steadfast people of Syria, and O our cadres and supporters in every arena,In these decisive moments when the forces of arrogance and their tools gather to undermine the steadfastness of Lebanon and its valiant resi",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492876185,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "Saudi Arabia Airstrike — Sanaa: Saudi aggression targets vicinity Sanaa Airportenemywatch",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 | Saudi aggression targets the vicinity of Sanaa Airport.▪️@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 492186470,
     "type": "drone",
     "status": "confirmed",
@@ -196240,6 +196304,38 @@
     "media": []
   },
   {
+    "id": 492886928,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-08",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Baghdad, Aden, Iraq: Iraqi president stresses stronger ties cooperation",
+    "location": "Baghdad, Aden, Iraq",
+    "coordinates": [
+      33.3152,
+      44.3661
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔊 Iraqi president stresses stronger ties, cooperation with Iran📌 Baghdad, IRNA – Iraqi President Nizar Amidi has stressed the need to strengthen bilateral relations and expand cooperation with Iran during a meeting with Iranian Foreign Minister Abbas Araghchi.According to a statement from the Iraqi Presidency’s Media Office carried by the Iraqi News Agency (INA), the meeting discussed bilateral relations and ways to broaden cooperation across various fields.​Amidi underscored the importance of",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 492843980,
     "type": "rocket",
     "status": "confirmed",
@@ -196343,5 +196439,37 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 492881556,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-09",
+    "time": "TBD",
+    "title": "Unknown Interception — Taba: Message Leader Islamic Revolution Imam Mujtaba",
+    "location": "Taba",
+    "coordinates": [
+      29.4915,
+      34.8954
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 🇮🇷 🇮🇷 | Message of the Leader of the Islamic Revolution Imam Mujtaba Khamenei to the Conference of Sunni Friday and Congregational Prayer Leaders and Families of Sunni Martyrs: In the Name of Allah, the Most Compassionate, the Most Merciful▪️ The Sunni community has, as demonstrated by the events of recent decades, held a special position among the united, conscious and resistant ranks of the Iranian nation. Its contribution of nearly 11,000 distinguished martyrs and approximately 20,00",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
