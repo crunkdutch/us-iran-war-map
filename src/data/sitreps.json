@@ -250074,6 +250074,36 @@
     "verified": false
   },
   {
+    "id": 1796847479198,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-07",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media Knesset Member and Prime Minister-designate Gadi Eisenkot: I express deep regret over the remarks of outgoing Prime Minister Benjamin Netanyahu, who has chosen this evening as well to deepen division and hatred in \"Israeli\" society, while continuously using dangerous lies.Netanyahu has ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796847467103,
+    "type": "airstrike",
+    "location": "Taba",
+    "coordinates": [
+      29.4915,
+      34.8954
+    ],
+    "date": "2026-12-07",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "Prominent Sunni LeadersIndeed, the mujahideen of the Palestinian factions and their prominent leaders—such as the two martyrs Ismail Haniyeh and Yahya Sinwar—are a testament of pride to the jihad of Sunnis and their steadfastness in the face of oppressors and criminals.Ayatollah Sayyed Mojtaba Husse...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796741875021,
     "type": "missile",
     "location": "Tehran",
@@ -250370,6 +250400,26 @@
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "🇾🇪 | Yemeni Armed Forces:In the name of Allah, the Most Gracious, the Most Merciful.Allah Almighty says: {So whoever has assaulted you, then assault him in the same way that he has assaulted you.} Allah the Almighty has spoken the truth.In the framework of responding to the brutal Saudi aggression...",
     "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796847517490,
+    "type": "airstrike",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "date": "2026-12-09",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "✡️✍️ The Zionist media have published an image that they claim depicts the new power structure in Syria.However, of those pictured, around 15 are already dead:5 were killed in Yemeni Ansarullah strikes, and according to Syrian officials, 10 died of natural causes, namely 'heart seizure.'@SimurghRes",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/Jd244Mb4rehxbJK1awktt4zVt2xBAIvXX5l1gzlLhMni2WbFu5CraMaDE1iskGJRWg7zYLtHY2Xyl4BHk4TyMOMIBKyBEDBftI0uGIn9gcCC6CqOcs955J05Qa1ng1joQRqiJ5pjQXKXgSIp1zzk4KMcC00i51Xhb_Gki10NmDulI176eNojbHdKJ4zjTiT7lnWhgZfRsRfTc2_6MsTa0PH-bLukudk-rQ3TngIONBeMVzfF5Yj2Q8Nycl_T3ZdMZVxpmHmGU7eJPRN-8vE9pNelZsjU5K0X41H6k-T_rvFtSHcu1XcgK5cNEYrAY7XgpV6HGiGMhiyHv5czDComdA.jpg",
+        "type": "photo"
+      }
+    ],
     "verified": false
   },
   {
