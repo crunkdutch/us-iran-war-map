@@ -196701,5 +196701,42 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 492929940,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-09",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Israel: USIsraeli attacks Irans cultural heritage assault",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔊 US-Israeli attacks on Iran’s cultural heritage an assault on shared history of humanity: Minister📌 London, IRNA – Minister of Cultural Heritage, Tourism and Handicrafts, Reza Salehi-Amiri, referring to the recent US-Israeli strikes on Iran’s historical and cultural sites, says the assaults not only caused a national loss but were a blow to the civilizational memory and the shared heritage of humanity.Speaking at 10th ministerial meeting of the Ancient Civilizations Forum in Rome on Thursday,",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/Y4K2cb41cLplLynU2sJVjsTanFc9VdDA-2BBdoi8EZSpGOMH_6jTlPfwRPVAUByqhg0IK_Bivcts5RkATiNuMfDAyVIEsTHR0p2TgB8fo7nZ48YF019KAwbfTknuqpaZwrwK0gYboTrpNSfqL7zyPLPceHyYCNpdtaWaVSpz56oq7i9YI-vXLyRBD3tAn5-ylHdyj80xsQY_oEicuzDGwb8ySE__RQTR71TTlgdWjFwrs2Xd_y0p9-JJk1B-aVl2wUbh06d1nVQHriTkjM0loXl-YPrkpN8YWfCvV6SwM46eOkf_eaYLl4Ut-xSWT116Zt8-BA6i0zNPvw5okeIPgg.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
