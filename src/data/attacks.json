@@ -193806,6 +193806,134 @@
     "media": []
   },
   {
+    "id": 492978405,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "Hezbollah Interception — Lebanon, Israel: Statement issued Hezbollah regarding authorities unjust",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Statement issued by Hezbollah regarding the authorities’ unjust decision to refer the Dahr Al-Baydar explosives case to the Judicial Council:By referring the Dahr Al-Baydar explosives case to the Judicial Council today, the authorities have acknowledged that they are an authority of tutelage, subordinate to and held hostage by external dictates. Through their unjust decision, they have exposed their hostility towards the very people whom the Resistance defends, as well as their disregard for the",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492983795,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "IDF/Israel Interception — Israel: Enemy_MediaIsraeli Enemy Army RadioNew details about",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_Media\"Israeli\" Enemy Army Radio:New details about the test of the “Arrow 4” interceptor system:– The “Arrow 4” system will intercept ballistic missiles both inside and outside the [Gaza] envelope, with its missiles capable of maneuvering.– The latest test examined the interceptor missile’s maneuvering and launch capabilities, without conducting an operational interception. The system will integrate artificial intelligence capabilities into interception operations.– The “Arrow 4” will comp",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492989186,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Israel: Footage showing wreckage Israeli Orbiter reconnaissance",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Footage showing the wreckage of an Israeli “Orbiter” reconnaissance aircraft that was shot down while carrying out hostile activities in the skies over Saada Governorate – 2 December 2026",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492994578,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-02",
+    "time": "TBD",
+    "title": "Unknown Interception — Bahrain: American media November Iranian drone strike",
+    "location": "Bahrain",
+    "coordinates": [
+      26,
+      50.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "American media: On November 21, an Iranian drone strike destroyed a radar system belonging to a Patriot air defense battery in Bahrain, according to two officials.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 492186470,
     "type": "drone",
     "status": "confirmed",
@@ -194227,6 +194355,219 @@
       "other": 0
     },
     "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492940703,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-03",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Airstrike — Strait of Hormuz: Explosion Noncompliant Tanker East Strait HormuzPublic",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Explosion of a Noncompliant Oil Tanker East of the Strait of Hormuz:Public Relations Office of the Islamic Revolutionary Guard Corps Navy:According to the report received, a noncompliant oil tanker exploded and caught fire after striking a naval mine while transiting the unauthorised southern route of the Strait of Hormuz.The tanker, which was operating under the futile air cover provided by U.S. military fighter jets, was attempting to secretly exit through a “fake” route south of the St",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492946086,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-03",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Drone Strike — Strait of Hormuz, Persian Gulf: Destruction enemy reconnaissance drone over Persian",
+    "location": "Strait of Hormuz, Persian Gulf",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Destruction of an enemy reconnaissance drone over the Persian Gulf:Iranian Army Public Relations:An enemy reconnaissance drone was detected over the Persian Gulf, west of the Strait of Hormuz. After being brought under the control of the country’s integrated air-defence network, it was targeted and destroyed by the Army’s air-defence systems.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/ll87eM72ZoIxqGXWQ5w-sbgR8k_AnWg0C0t-vEcA2RYr-B3eroA8ou3n1P6-gjEFiL66_2VeqiTihHWkGjr8QgEKpBxiho39fnWyt8I5GNfnOGs0wq2dZ_IUSjn-TjkDtqVxH4rJeWFQ_zmoZU9IaZjjMkoxHu237VdNZ-qMyiV0P5fF9uXK9lAwt0mfzJx7VUzlNh0ZuuT_gjP_BRb15rIXHYFH3oD9dT9oEjwQtQJJe_3xta3dUwpGecsvbhlDqgs4ksDqJmqdfyFnj4_0lq1BD02A3EXC5yvlJ0JB5SZ1_PwF3xWk5P5CPiuS_yXfTpwZyAhMGm-FMKcRCTfkVQ.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 492951470,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-03",
+    "time": "TBD",
+    "title": "Ansar Allah Naval Operation — Syria, Yemen: Syrian Regime Suffers Early Blow YemenThe",
+    "location": "Syria, Yemen",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇸🇾| Syrian Regime Suffers Early Blow in Yemen:The Syrian HTS regime has suffered an early severe blow in Yemen, with the Yemeni Army targeting several military commanders while they were monitoring frontline positions and operational axes.Those identified among the liquidated include:• Brigadier General Mohammed Saud: Commander of the Naval Forces• Abu Othman Zakaria: Chief of Staff of the Navy• Abu Subhi Talhadiya• Abu al-Hassan al-Khattabi: Republican GuardSeveral additional field commanders",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/osPJPfQSqmsI8FFeYBH8FBt5JrIiYIEe2hDcJ3T3eLmHUvkhw4Mbwce1JNk2_Tk90Oj0Tbenm1eHp83caxHRggPa_IsqgdhTQRyEAEiq7GCjzWHKieSI7U3-T6DDtdX-1JF6vLm_v-Z7m0W4KY0iqOCAByV7cZR5_lZSOJb2m2t34_URbGZ9kDvwmj5-9zdhIpzlioc_k5H9qcveonELbzEX-VCqYPpUPNQlp1x0heuEfuGKUF19eqArFuEH2D6BB3_x9geldlosN89v5y_z8km_k5za-bxzTEsBiteCNrGzEPiqR0aEy32MRR_hoMNNh2JJRg_wVQr1-d5xfWuDXg.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 492956855,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-03",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Riyadh, Yemen: Taawun Tower Olaya Riyadh Extensive destruction",
+    "location": "Riyadh, Yemen",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇸🇦 | Al Taawun Tower, Al Olaya, Riyadh: Extensive destruction reported across the upper floors following a precision missile strike by the Yemeni Armed Forces last night.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/36ec1b1a0d.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/IewZ4lqPxnSNRzKvvB3VrGjNaa2L1BJnykT1lbZzF2M4PQ5PWLkD3bYJhLrIkTa16iNX1M-yVFYZ0YCpdjsA08igW6zldwJI1G8l7GCCQfV-ZNMzGVxa7N68OjwRi7edXN4JU8q1Y6h5CoBZYEJOrvZvXf_zcbl_4UCHqZcT_UjIjm-Rrw358LO88YICQzuJvpH1j6OuIe6c7ya7RZr841KEhThyJmY93AC1V103DXYJl5Ks6MseMIdPU752vFCylt9zM9pj5GTHntbE4vQo-iNjouQAhzvs7YWtCvalbFrucBTsLRpGHUPWCBvc-cAJPNZAKnc8OrSA3Bkp7GGxqg"
+      },
+      {
+        "url": "https://t.me/enemywatch/65281",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/IewZ4lqPxnSNRzKvvB3VrGjNaa2L1BJnykT1lbZzF2M4PQ5PWLkD3bYJhLrIkTa16iNX1M-yVFYZ0YCpdjsA08igW6zldwJI1G8l7GCCQfV-ZNMzGVxa7N68OjwRi7edXN4JU8q1Y6h5CoBZYEJOrvZvXf_zcbl_4UCHqZcT_UjIjm-Rrw358LO88YICQzuJvpH1j6OuIe6c7ya7RZr841KEhThyJmY93AC1V103DXYJl5Ks6MseMIdPU752vFCylt9zM9pj5GTHntbE4vQo-iNjouQAhzvs7YWtCvalbFrucBTsLRpGHUPWCBvc-cAJPNZAKnc8OrSA3Bkp7GGxqg"
+      }
+    ]
+  },
+  {
+    "id": 492962241,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-03",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Syria, Yemen: Syrian Regime Suffers Early Blow Yemen",
+    "location": "Syria, Yemen",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇸🇾| Syrian Regime Suffers Early Blow in Yemen: The Syrian HTS regime has suffered an early severe blow in Yemen, with the Yemeni Army targeting several military commanders while they were monitoring frontline positions and operational axes. Those identified…",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492967628,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-03",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Hodeidah, Riyadh, Strait of Hormuz: Current Updates December 2026 LebanonIsraeli attacks",
+    "location": "Hodeidah, Riyadh, Strait of Hormuz, Lebanon, Syria, Yemen, Oman, Saudi Arabia, Israel",
+    "coordinates": [
+      14.7979,
+      42.9545
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Current Updates: December 2-3, 2026🇱🇧 LebanonIsraeli attacks and field movements until 10:00 a.m. on December 2Israeli artillery shelled Wadi Zibqin, the outskirts of Shebaa and Baraachit, Wadi Nahla between Majdal Salm and Shuqra, the Khiam plain, and the outskirts of Kafr Tebnit. Illumination flares were fired over Shebaa, while enemy tanks moved in the Khiam area. Two detonations were carried out in Ainatha.Further attacks on December 2: Israeli artillery shelling also targeted Al-Mansou",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
@@ -196767,6 +197108,38 @@
       "other": 0
     },
     "description": "🔊 Approach our shores if you have guts, Iranian commander challenges enemy📌 Tehran, IRNA — If the enemy has the courage for the battlefield, let them approach the Iranian territorial waters to face the Armed Forces, says Rear Admiral Habibollah Sayyari,Deputy Chief of the Iranian Army for Coordination, in an open challenge to the enemy.“Did the enemy not plan to reach our shores? Why, then, does it not enter the field now?” recalling anti-Iran threats during an event, Admiral Sayyari noted on ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492973016,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-09",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Tehran, Israel: Martydom Leader part enemies agenda deprive",
+    "location": "Tehran, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "💬 Martydom of Leader part of enemies’ agenda to deprive Iran of most efficient individuals: President📌 Tehran, IRNA — President Masoud Pezeshkian, referring to the US-Israeli assassination drive, including martyring the Leader of the Islamic Revolution, says targeting the nation’s human capital was aimed at plunging the country into crisis.“Our enemies deprived us of our finest, most knowledgeable, most self-sacrificing, most impactful, and most efficient individuals,” Pezeshkian said during a",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
