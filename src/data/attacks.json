@@ -196128,6 +196128,38 @@
     ]
   },
   {
+    "id": 492924560,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-07",
+    "time": "TBD",
+    "title": "Hezbollah Drone Strike — Lebanon, Israel: Israeli army tank commander speaking Hebrew",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "An “Israeli” army tank commander, speaking to Hebrew Channel 14, recounts the details of a Hezbollah operation in Kfar Tebnit, southern Lebanon:– During that period, we were facing repeated attacks by Hezbollah drones, which targeted our forces almost daily.– After a nighttime attack had ended, we were searching for concealed locations to park the tanks. I stopped for a moment with the platoon commander to talk. During that time, I saw a drone approaching from behind him, so I shouted over the r",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 492790385,
     "type": "missile",
     "status": "confirmed",
@@ -196634,6 +196666,38 @@
       "other": 0
     },
     "description": "🇾🇪 | Yemeni Armed Forces:In the name of Allah, the Most Gracious, the Most Merciful.Allah Almighty says: {So whoever has assaulted you, then assault him in the same way that he has assaulted you.} Allah the Almighty has spoken the truth.In the framework of responding to the brutal Saudi aggression against our country, and in retaliation for its savage crimes against our people and its targeting of islands and ports in the Red Sea, power stations, factories, and civilian objects in the capital,",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492919181,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-09",
+    "time": "TBD",
+    "title": "Unknown Naval Operation — Tehran, Baghdad, Iraq: Araghchi dominance West Asia over Tehran",
+    "location": "Tehran, Baghdad, Iraq",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "💬 Araghchi: US dominance in West Asia is over📌 Tehran, IRNA – Foreign Minister Abbas Araghchi says the era of US dominance in West Asia has come to an end, declaring that Iran has emerged stronger from more than nine months of war, while calling for a new regional order built on cooperation among regional countries rather than foreign intervention.In an interview with Al Sharqiya News on Wednesday, Araghchi said the United States has failed to achieve any of its objectives in its war against I",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []

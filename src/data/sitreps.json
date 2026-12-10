@@ -250269,6 +250269,21 @@
     "verified": false
   },
   {
+    "id": 1796898098451,
+    "type": "drone",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-07",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "An “Israeli” army tank commander, speaking to Hebrew Channel 14, recounts the details of a Hezbollah operation in Kfar Tebnit, southern Lebanon:– During that period, we were facing repeated attacks by Hezbollah drones, which targeted our forces almost daily.– After a nighttime attack had ended, we w...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796741875021,
     "type": "missile",
     "location": "Tehran",
@@ -250585,6 +250600,45 @@
         "type": "photo"
       }
     ],
+    "verified": false
+  },
+  {
+    "id": 1796898062831,
+    "type": "intercept",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-09",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "Foreign Minister Araghchi, and Bafel Jalal Talabani, the head of the Patriotic Union of Kurdistan of Iraq, met and held talks.📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/BBmHVntb42kerh-MqfcytdQ2ZqqLqn-NzTwjphmLgDtWHvhbNMH4aSMtnlSMG9_Q72tWb8YgeBSgNNb-vsVpq_sYPxtO9EEbxS_GuNiXXnGO8lZ1laKKCtkch2xNaxyRexbeSBY2Do0M57WKi1pNAZPeDGM_DpBMIT-QetQE-OSMxOnWVp7aBB0DQ9JOAcZUhoNicRASwYH0pgkxlBW3JwKuvO9vycM9-Of1YTGnO17nVtLwTLnrcfC5XpkAFKDCAkapKHuO-VKmzYrh52sgBEq8KmZpGP4cGWXr1ateA71a_uM5wixB_TyQADEz62ozDDqnDGWbVnt2uGJwsAZ5yw.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/Sk0-Fsb9BSz8TI-n86ftjxRQMcUNnQut-VUYmQaAQGQChf7uzNKuEA5gkQA__GQaHohwQFCiSrn6eYS_Xo1zSdC-h2yVTIBNvUSU3I0SeO0ph6QjFcd44J8d-dHBkr5-Zj0axYuJ8rEuXnUsqeqAqdBUCyyOhc5YTSTRm4CFdfAIQUk1TJAIwA7w3Vm6IRFAPDXlG7dAw4yjsA-rhWtvWcV46daqACieBrCdQM1q4xVUIzQR_LX_Dlt7_GTDH11s-3DTA88tOFLEeQptOgoucKFkkiNmKxd8QD_rRdUXn6nNw6pRCQfN8d7at7oTtWSVCbqafi3SY4K4gHmxABoj0g.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796898055719,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-09",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📡 Aref says Iran’s priority is national unity against threats to its territorial integrity📌 Tehran, IRNA – First Vice President Mohammad Reza Aref has highlighted national unity against threats to Iran’s territorial integrity, warning that any form of domestic polarization would distract from buil...",
+    "media": [],
     "verified": false
   },
   {
