@@ -192995,6 +192995,70 @@
     "media": []
   },
   {
+    "id": 492908426,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-01",
+    "time": "TBD",
+    "title": "IDF/Israel Interception — Israel: Enemy_MediaIsraeli Enemy Army RadioNew details about",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_Media\"Israeli\" Enemy Army Radio:New details about the test of the “Arrow 4” interceptor system:– The “Arrow 4” system will intercept ballistic missiles both inside and outside the [Gaza] envelope, with its missiles capable of maneuvering.– The latest test examined the interceptor missile’s maneuvering and launch capabilities, without conducting an operational interception. The system will integrate artificial intelligence capabilities into interception operations.– The “Arrow 4” will comp",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 492913803,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-01",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Israel: Footage showing wreckage Israeli Orbiter reconnaissance",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Footage showing the wreckage of an Israeli “Orbiter” reconnaissance aircraft that was shot down while carrying out hostile activities in the skies over Saada Governorate – 2 December 2026",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 492055770,
     "type": "drone",
     "status": "confirmed",
@@ -194134,6 +194198,38 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 492903050,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-03",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Strait of Hormuz: Breaking Ballistic missiles were launched towards",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   },
   {
     "id": 492349406,
