@@ -250680,6 +250680,92 @@
     "verified": false
   },
   {
+    "id": 1796919675224,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-09",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonMember of the Loyalty to the Resistance Bloc, MP Amin Sherri:– Today's gathering is just a drop in the ocean and the beginning of the path.– The authorities in Lebanon have lost their popular legitimacy.– The strategic patience of Hezbollah and the Resistance's supporters has run out.– The g...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796919683325,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-09",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media \"Israeli\" media: Prime Minister Benjamin Netanyahu has just entered the Minister of War's office to receive security updates.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796919706149,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-09",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media \"Israeli\" media: Prime Minister Benjamin Netanyahu leaves his office in the Knesset for the last time.#Military_Media",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/e7436475d3.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/jkN1yyRw7xwgqZIZ5fcMk3CvOpR6hCC9QiEWOTLVYeiVdiHpr8jcBe7wokVLpHYfKUNBZ7AMWRcAGaVHMbHYTi9TnHKWIHSeUduonGwUcUYTLc8tvgwwG5wOTmGnjig6_sBr9H6kG7WYRhYhu9Qki4VEQngKz3iGHszn4c6IdZefMXcZpg-VbF0-PO9bN9oO3t4zk8OgU2DlSC6l2AKCnRiphsaiuV9DdnmHC70TbheI_5IkCAcnsut7RxtnLvw4CGuQOj5P_mn_Oy2KxOEsZLZ_9KnE9BM1ZPzFl49lCNUzUpoK_pUdfit3wYUD20gRBQUwYgajsvYnbU7OY-EikA"
+      },
+      {
+        "url": "https://t.me/mmirlb/41606",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/jkN1yyRw7xwgqZIZ5fcMk3CvOpR6hCC9QiEWOTLVYeiVdiHpr8jcBe7wokVLpHYfKUNBZ7AMWRcAGaVHMbHYTi9TnHKWIHSeUduonGwUcUYTLc8tvgwwG5wOTmGnjig6_sBr9H6kG7WYRhYhu9Qki4VEQngKz3iGHszn4c6IdZefMXcZpg-VbF0-PO9bN9oO3t4zk8OgU2DlSC6l2AKCnRiphsaiuV9DdnmHC70TbheI_5IkCAcnsut7RxtnLvw4CGuQOj5P_mn_Oy2KxOEsZLZ_9KnE9BM1ZPzFl49lCNUzUpoK_pUdfit3wYUD20gRBQUwYgajsvYnbU7OY-EikA"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796919718935,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-09",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaPrime Minister-designate Gadi Eisenkot: Our challenge is to increase the ranks of the “Israeli” army.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796919694423,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-09",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media\"Israeli\" Enemy Army Radio correspondent: A message to the head of Shin Bet (who is affiliated with Netanyahu)? Eisenkot: “The only test will be loyalty to the kingdom, not to the king or to political interests.”#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",
