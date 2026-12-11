@@ -251054,6 +251054,32 @@
     "verified": false
   },
   {
+    "id": 1796963002104,
+    "type": "intercept",
+    "location": "Gilan",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "date": "2026-12-09",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | U.S. MQM-170 drone intercepted over the Strait of Hormuz:The brave air-defence personnel of the Islamic Republic of Iran Army’s Southeast Air Defence intercepted a U.S. MQM-170 drone over the Strait of Hormuz using an advanced electronic warfare system, as part of their continuous monitoring ...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/58cddf82a2.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/EmRm_aqCNr3uXk3ZWeNAwF-oi3irCgqb0vNncTvJpWMBadQmhSI1XpHRPSfIESJQbfo2W7GaPGpk3kQork4c-L51wvYhCZ9h_2HhDYsNmYzDZw1g3-kHr8TLq7LJDi__XThfGO852Qwanv5ifZIkm5oqv3HM9wTLR0XN9cb-JPrdK5fNF2cLBOSsa9sJtRikCLaAT1qDjkcTkkUSa9I-b883eItMPwEM0EVTkkvZhM03Zf1iZM1wQsk03g-LPyxie0CWMgGbA7BrnEmxwG9hRHmUK8cl6_3A99kujKU-YLbckaaTezu7lN5hrTQvWwb3WBupOqk8RpmJU4eoI0suyw"
+      },
+      {
+        "url": "https://t.me/enemywatch/65490",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/EmRm_aqCNr3uXk3ZWeNAwF-oi3irCgqb0vNncTvJpWMBadQmhSI1XpHRPSfIESJQbfo2W7GaPGpk3kQork4c-L51wvYhCZ9h_2HhDYsNmYzDZw1g3-kHr8TLq7LJDi__XThfGO852Qwanv5ifZIkm5oqv3HM9wTLR0XN9cb-JPrdK5fNF2cLBOSsa9sJtRikCLaAT1qDjkcTkkUSa9I-b883eItMPwEM0EVTkkvZhM03Zf1iZM1wQsk03g-LPyxie0CWMgGbA7BrnEmxwG9hRHmUK8cl6_3A99kujKU-YLbckaaTezu7lN5hrTQvWwb3WBupOqk8RpmJU4eoI0suyw"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",
