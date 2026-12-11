@@ -195625,6 +195625,38 @@
     ]
   },
   {
+    "id": 493026951,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-05",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Strait of Hormuz: Breaking Ballistic missiles were launched towards",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 492603590,
     "type": "naval",
     "status": "confirmed",
@@ -197311,6 +197343,38 @@
       "other": 0
     },
     "description": "🎙 Iranian Army says it has downed US MQM-170 over Persian Gulf📌 Tehran, IRNA - Iran’s Army says its air defense forces have intercepted and destroyed a US drone over the Persian Gulf and the Strait of Hormuz using an electronic warfare system.In a statement early Friday, the Army’s public relations office said air defense forces in southeastern Iran had detected and brought down the US MQM-170 drone amid continuous surveillance of the skies over the Persian Gulf and the Strait of Hormuz.​The o",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493032350,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-10",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Tehran, Gilan, Strait of Hormuz: Iran captures third underwater vehicle Strait",
+    "location": "Tehran, Gilan, Strait of Hormuz, Persian Gulf, Taba",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📡 Iran captures third US underwater vehicle in Strait of Hormuz📌 Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy has announced the seizure of a third unmanned underwater vehicle (UUV), belonging to the US terrorist military, in the Strait of Hormuz.In a statement released Thursday night, the IRGC Navy’s Public Relations Office said that the IRGC’s officers captured a second advanced REMUS 600 underwater vehicle. It added that a considerable number of the system’s acoustic device",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
