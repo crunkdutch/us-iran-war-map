@@ -251080,6 +251080,56 @@
     "verified": false
   },
   {
+    "id": 1796970270806,
+    "type": "intercept",
+    "location": "Gilan",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "date": "2026-12-09",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Capture of the third U.S. unmanned underwater vehicle by the IRGC Navy; a second “REMUS 600” was also seized.Public Relations Department of the Islamic Revolutionary Guard Corps Navy:🔹 By the grace and assistance of Almighty Allah, the third U.S. military unmanned underwater vessel was succe...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/iYVVfn_MXb7oSyg-yYxXGKR4sLCYwoLDPhSYKQZJzsL-UDdS8LvnPUfDW9Yi-XuX07AemqXO7BCBKItBsXxqY8dIz7FhROEkuK-TW241HK063CV1SgdvC0HqTPzLBCGv_yOueWVXQ64j64HBVL5mXbFHln83AFltMiN5mrXkCZ4GGKqRxPwHBx524mOXb1h2PmNC5fp1znqaCfo99WwT2k-Uv3ifdb5adVtYts49POIctYNC5ILi8XNacX9WwOcKwK2PHZhTLiF6JIV8KTYN2fho6zStO36XhV_cqLFYfiNJDDCHN1S5L82cWDo6CkYA9yedu9Lv1Z-u63QIKyoyQg.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1796970239964,
+    "type": "drone",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-12-09",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Ongoing Developments: December 9-11, 2026🇾🇪 YemenSaudi attacks across Yemen• Yemen’s Ministry of Health announced the martyrdom of an innocent child in continued Saudi aggression against Marib Governorate.• Saudi warplanes carried out 68 airstrikes and missile attacks over the past 24 hours, ta...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1796970300710,
+    "type": "drone",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "date": "2026-12-09",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🕰️ Other developments• The road near the Kuwaiti Embassy in Beirut was blocked.🇵🇸 PalestineFlooding in Gaza• Hundreds of displaced Palestinians’ tents were flooded in Al-Mawasi, Khan Younis. A water main burst at the intersection of Al-Muharrarat and Za’rab streets, adding to the floodwater cause...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",
