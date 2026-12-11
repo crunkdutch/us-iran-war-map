@@ -251605,6 +251605,36 @@
     "verified": false
   },
   {
+    "id": 1797003800830,
+    "type": "naval",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-10",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📄 Your second REMUS 600 says hi: IRGC mocks CENTCOM chief📌 Tehran, IRNA — The spokesperson for the Islamic Revolution Guards Corps (IRGC) has reacted to the US Central Command’s (CENTCOM) use of archival footage to portray smooth maritime traffic in the Strait of Hormuz, mockingly writing to CENTC...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797003893035,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-10",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🎙 Netanyahu is gone, his prosecution remains in force: Iran Leader’s adviser📌 Tehran, IRNA — Reacting to the end of Benjamin Netanyahu’s term as the Israeli regime’s prime minister, the adviser to Iran’s Leader said that Netanyahu is gone with a record full of crimes, but his removal does not exem...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",
