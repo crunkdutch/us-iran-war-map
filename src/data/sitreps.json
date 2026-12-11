@@ -251575,6 +251575,26 @@
     "verified": false
   },
   {
+    "id": 1797018313910,
+    "type": "missile",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-12-09",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Saudi airstrikes target civilian sites across YemenThe Saudi warplanes carried out 108 airstrikes over the past 24 hours, targeting civilian sites in the capital, Sanaa, and the governorates of Al-Jawf, Taiz, Amran, Lahj, Sa...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/omPcaCqwb7Tpv-ieiP0LLP911CjAus-VMdU1_Z6YVfN4VJREdBsersqwbsxjij50H6odCDfIDT5_a-mk1DBRARj4jfGgAUDjGrkVcDknypVpBmNhgUgB2KUw7QhFRPiXxmY2QpmmdrlQGNmuNRCeZPJl5Rs5fJnYvouEr5JUZdn6T3MkRMPI1wrSDpht9qmm7HwDP5XyAP0r4lDZNYuI2UU97hLUHMAWxuYplh6uPQDum6lPdDJsdI6TpAgVnDJCt8dK9J6OBXaQc2p9ST_mKbRoJ6Ii5duLnkAW41P1oFbiLDP7wa9m1B4hbTfHDRpuI5mWRp04pGPlTt9bhQJjIA.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1796981965701,
     "type": "airstrike",
     "location": "Tehran",
@@ -251722,6 +251742,62 @@
     "sourceUrl": "https://t.me/s/mmirlb",
     "description": "#LebanonFormer Minister Mustafa Bayram, during a protest rally against the authorities’ unjust decisions targeting the Resistance and its supporters, on the Siniq Bridge in Sidon:– The authorities have no legitimacy without the people, who have taken to the streets to make their position heard: Leba...",
     "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797018319956,
+    "type": "intercept",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-10",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonHead of the Loyalty to the Resistance Bloc, MP Mohammad Raad, in a message to those defending their very existence:– You have entered the second ten-day period of your peaceful protest movement against an authority that sheds the blood of your children, squanders your homeland’s sovereignty,...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797018248642,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-10",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "Above all, and before all else, they betrayed the blood of His Eminence the Secretary-General [Sayyed Hassan Nasrallah], who liberated Lebanon in 2000 and established the deterrence equation in 2006, along with Sayyed Al-Hashimi, the martyred commanders, and the Mujahideen.– More appalling still, th...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797018300459,
+    "type": "rocket",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-10",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "Ansar Allah Leader Sayyed Abdul-Malik Badreddine Al-Houthi on the occasion of Rajab Friday and the latest developments:– The Zionist enemy continues its occupation, destruction, shelling, and aggression in Lebanon.– We reaffirm our solidarity with Hezbollah, its popular support base, and the Lebanes...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/fab8a8febd.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/VrBSBAxA27Vzh1GA4I8Nm_IT-BEbafqHQZZfGH255UrwaJ5OK3JfNS6322XK8_-xE4BTwQwnUfrDcU3t_wdODM2r0y99FMV1T5T6HCJi_OEc3Agy58h4Ss_c1akjlzorsSsjxn_ZWYXCwOPs7_8le-XzZexIPDdyvwMFd1yTKIcMaf0soMZ_lBqr64h6fyHLVUepqnnNxkLj5L4ozL6r7vaqZOeb7ToJJQtGhJ9kRBRLIh1iWed86c_3qlD02nHIVs95AGfBf3P6yUckQuNQbNUzf8sJgCh6BNOpyCbdYG7kdcbLDOvok8c1KiFkYy5QTnOu5wZwwrWtZ41KBb0z1g"
+      },
+      {
+        "url": "https://t.me/mmirlb/41629",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/VrBSBAxA27Vzh1GA4I8Nm_IT-BEbafqHQZZfGH255UrwaJ5OK3JfNS6322XK8_-xE4BTwQwnUfrDcU3t_wdODM2r0y99FMV1T5T6HCJi_OEc3Agy58h4Ss_c1akjlzorsSsjxn_ZWYXCwOPs7_8le-XzZexIPDdyvwMFd1yTKIcMaf0soMZ_lBqr64h6fyHLVUepqnnNxkLj5L4ozL6r7vaqZOeb7ToJJQtGhJ9kRBRLIh1iWed86c_3qlD02nHIVs95AGfBf3P6yUckQuNQbNUzf8sJgCh6BNOpyCbdYG7kdcbLDOvok8c1KiFkYy5QTnOu5wZwwrWtZ41KBb0z1g"
+      }
+    ],
     "verified": false
   },
   {

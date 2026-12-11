@@ -197518,6 +197518,43 @@
     "media": []
   },
   {
+    "id": 493086395,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-09",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Sanaa, Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Sanaa, Yemen",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Saudi airstrikes target civilian sites across YemenThe Saudi warplanes carried out 108 airstrikes over the past 24 hours, targeting civilian sites in the capital, Sanaa, and the governorates of Al-Jawf, Taiz, Amran, Lahj, Saada, Marib, Dhamar, Al-Hudaydah, and Hajjah.The strikes were carried out by F-15 and Typhoon aircraft taking off from Khamis Mushait and Taif airbases, resulting in civilian deaths and injuries, inclu",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/omPcaCqwb7Tpv-ieiP0LLP911CjAus-VMdU1_Z6YVfN4VJREdBsersqwbsxjij50H6odCDfIDT5_a-mk1DBRARj4jfGgAUDjGrkVcDknypVpBmNhgUgB2KUw7QhFRPiXxmY2QpmmdrlQGNmuNRCeZPJl5Rs5fJnYvouEr5JUZdn6T3MkRMPI1wrSDpht9qmm7HwDP5XyAP0r4lDZNYuI2UU97hLUHMAWxuYplh6uPQDum6lPdDJsdI6TpAgVnDJCt8dK9J6OBXaQc2p9ST_mKbRoJ6Ii5duLnkAW41P1oFbiLDP7wa9m1B4hbTfHDRpuI5mWRp04pGPlTt9bhQJjIA.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 493005365,
     "type": "airstrike",
     "status": "confirmed",
@@ -197673,6 +197710,113 @@
       "other": 0
     },
     "description": "#LebanonHezbollah Foreign Relations Official Sheikh Khalil Rizq:– What you have witnessed is nothing more than initial signals.– The commitment to the ceasefire was not reciprocated by the “Israeli” enemy. Instead, the Lebanese authorities moved to pursue the Resistance through their decisions, rather than fulfilling their duties in the face of the ongoing “Israeli” attacks on the South.– The authorities’ decision against the Mujahideen and the Resistance is unjust and oppressive. Any retreat fr",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493097216,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-10",
+    "time": "TBD",
+    "title": "Unknown Interception — Lebanon: LebanonHead Loyalty Resistance Bloc Mohammad Raad",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#LebanonHead of the Loyalty to the Resistance Bloc, MP Mohammad Raad, in a message to those defending their very existence:– You have entered the second ten-day period of your peaceful protest movement against an authority that sheds the blood of your children, squanders your homeland’s sovereignty, hands over your human and national rights to the enemy, threatens your security and stability, and shows contempt for your dignity.– The authorities have turned a deaf ear to your voices and declared",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493102628,
+    "type": "rocket",
+    "status": "confirmed",
+    "date": "2026-12-10",
+    "time": "TBD",
+    "title": "Hezbollah Rocket Attack — Lebanon: Ansar Allah Leader Sayyed AbdulMalik Badreddine",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Ansar Allah Leader Sayyed Abdul-Malik Badreddine Al-Houthi on the occasion of Rajab Friday and the latest developments:– The Zionist enemy continues its occupation, destruction, shelling, and aggression in Lebanon.– We reaffirm our solidarity with Hezbollah, its popular support base, and the Lebanese people, and our readiness to take any necessary action in light of developments.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/fab8a8febd.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/VrBSBAxA27Vzh1GA4I8Nm_IT-BEbafqHQZZfGH255UrwaJ5OK3JfNS6322XK8_-xE4BTwQwnUfrDcU3t_wdODM2r0y99FMV1T5T6HCJi_OEc3Agy58h4Ss_c1akjlzorsSsjxn_ZWYXCwOPs7_8le-XzZexIPDdyvwMFd1yTKIcMaf0soMZ_lBqr64h6fyHLVUepqnnNxkLj5L4ozL6r7vaqZOeb7ToJJQtGhJ9kRBRLIh1iWed86c_3qlD02nHIVs95AGfBf3P6yUckQuNQbNUzf8sJgCh6BNOpyCbdYG7kdcbLDOvok8c1KiFkYy5QTnOu5wZwwrWtZ41KBb0z1g"
+      },
+      {
+        "url": "https://t.me/mmirlb/41629",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/VrBSBAxA27Vzh1GA4I8Nm_IT-BEbafqHQZZfGH255UrwaJ5OK3JfNS6322XK8_-xE4BTwQwnUfrDcU3t_wdODM2r0y99FMV1T5T6HCJi_OEc3Agy58h4Ss_c1akjlzorsSsjxn_ZWYXCwOPs7_8le-XzZexIPDdyvwMFd1yTKIcMaf0soMZ_lBqr64h6fyHLVUepqnnNxkLj5L4ozL6r7vaqZOeb7ToJJQtGhJ9kRBRLIh1iWed86c_3qlD02nHIVs95AGfBf3P6yUckQuNQbNUzf8sJgCh6BNOpyCbdYG7kdcbLDOvok8c1KiFkYy5QTnOu5wZwwrWtZ41KBb0z1g"
+      }
+    ]
+  },
+  {
+    "id": 493091805,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Israel: Irans envy Berlin censures German medias",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🖥 Iran's envy in Berlin censures German media's flawed claim📌 London, IRNA – Iran’s ambassador in Berlin, Majid Nili, has criticized German magazine Der Spiegel for targeting the Islamic Republic by publishing a biased report and distorted report on the country’s lawful defense of its sovereignty and territorial integrity.In a message on his social media account on Thursday, Nili, referencing an article published in Der Spiegel last week — dismissed the author’s claims that Iran was seeking to",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
