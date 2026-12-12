@@ -198510,6 +198510,49 @@
     "media": []
   },
   {
+    "id": 493227380,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Tel Aviv, Israel: Enemy_MediaIsraeli media Netanyahu supporters attack vehicle",
+    "location": "Tel Aviv, Israel",
+    "coordinates": [
+      32.0853,
+      34.7818
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_Media\"Israeli\" media: Netanyahu supporters attack a vehicle on the Ayalon Highway in Tel Aviv.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/dbe1214634.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/OilKpYoqNhiSsSncpTouru8UR2m-clMLgvh0NMF-Jsl9HQDhh0susrcvg5IG6yBEEluAuhZIdYllo6LHmhD-FftVOf3aeNe-U6tx0-uK6W8KVKfMH-kShV8vi2n97pB9RN6V3S7fkbWSRZKx-PUVRhQBaCmofIyaDYlMI1rxVgwhN3wEKXWGntIfhbNxNCkLk1fC00yrEergswhhjP8F5dwLms7XpswAWu_CvYGRjusCHUiH4oqyFYoAulSMDDyORfhVJXPPLoT87UOscQ1y8TwLbtoCaSp_HPbYdoujmjcbxWX2xIt4i_5xN6KWtvEGPgboKcGnE5PDRYIJLFin3Q"
+      },
+      {
+        "url": "https://t.me/mmirlb/41647",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/OilKpYoqNhiSsSncpTouru8UR2m-clMLgvh0NMF-Jsl9HQDhh0susrcvg5IG6yBEEluAuhZIdYllo6LHmhD-FftVOf3aeNe-U6tx0-uK6W8KVKfMH-kShV8vi2n97pB9RN6V3S7fkbWSRZKx-PUVRhQBaCmofIyaDYlMI1rxVgwhN3wEKXWGntIfhbNxNCkLk1fC00yrEergswhhjP8F5dwLms7XpswAWu_CvYGRjusCHUiH4oqyFYoAulSMDDyORfhVJXPPLoT87UOscQ1y8TwLbtoCaSp_HPbYdoujmjcbxWX2xIt4i_5xN6KWtvEGPgboKcGnE5PDRYIJLFin3Q"
+      }
+    ]
+  },
+  {
     "id": 493205646,
     "type": "airstrike",
     "status": "confirmed",
@@ -198537,6 +198580,70 @@
       "other": 0
     },
     "description": "⚡️ Iran urges stronger UNICEF role in protecting children in war📌 Tehran, IRNA – Iran has called on UNICEF to take a stronger role in protecting children in war, highlighting the martyrdom of 157 students in the US attack on the Shajareh Tayyebeh school in Minab as a tragic example of children falling victim to aggression.Mohammad Rasoul Jafari made the remarks at a joint meeting between the SCO and UNICEF’s East Asia Regional Office, held in Beijing with the attendance of Amakobe Sande, the UN",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493221945,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-12",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Sanaa, Riyadh, Jeddah: Statement issued Yemeni Armed ForcesIn name",
+    "location": "Sanaa, Riyadh, Jeddah, Yemen",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Statement issued by the Yemeni Armed ForcesIn the name of Allah, the Most Gracious, the Most Merciful.The Almighty says: “So whoever transgresses against you, then transgress against him in the same manner that he transgressed against you.” Allah Almighty has spoken the truth.In response to the blatant Saudi aggression against our country, its brutal crimes against our people, and its attacks on ports, islands, factories, and other civilian facilities in the capital, Sanaa, and the f",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493232816,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-12",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Riyadh, Jeddah, Yemen: Name Allah Most Compassionate Most MercifulAllah",
+    "location": "Riyadh, Jeddah, Yemen",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "In the Name of Allah, the Most Compassionate, the Most MercifulAllah the Almighty says:“So whoever transgresses against you, then transgress against him in the same manner as he transgressed against you.” Allah Almighty is Truthful In the context of responding to the brutal Saudi aggression against our country, and in retaliation for its barbaric crimes against our people and its targeting of ports, islands, factories, and other civilian infrastructure in the capital, Sana'a, and the free provin",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
