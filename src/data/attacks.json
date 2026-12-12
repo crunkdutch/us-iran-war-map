@@ -195918,6 +195918,70 @@
     "media": []
   },
   {
+    "id": 493162226,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-05",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Interception — Tehran, Strait of Hormuz: Iranian military command says another American",
+    "location": "Tehran, Strait of Hormuz",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🌍 Iranian military command says US F-16 was hit by another American fighter📌 Tehran, IRNA — Iran’s Khatam al-Anbiya Central Headquarters says the crash of a US F-16 fighter jet near the Strait of Hormuz was caused by a missile fired by another American F-16.Citing documented evidence and data received from Iran’s air defense systems, the headquarters said technical and intelligence assessments indicated that the incident resulted from a major operational error and misidentification by the US C",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493167650,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-05",
+    "time": "TBD",
+    "title": "Unknown Naval Operation — Tehran: Iran Wests rebranding sanctions cynical exercise",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🖥 Iran: West’s rebranding of sanctions ‘cynical exercise’ to legitimize crimes against humanity📌 Tehran, IRNA – Iran’s Ambassador and Chargé d'Affaires to the United Nations in New York, Gholamhossein Darzi, has blasted Western countries for using unilateral coercive measures under brands such as “targeted sanctions,” describing the practice as a cynical exercise aimed at legitimizing unlawful measures that constitute crimes against humanity.The Iranian ambassador made the remarks before the U",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 492603590,
     "type": "naval",
     "status": "confirmed",
@@ -197883,7 +197947,12 @@
     "description": "🖥 Iran's envy in Berlin censures German media's flawed claim📌 London, IRNA – Iran’s ambassador in Berlin, Majid Nili, has criticized German magazine Der Spiegel for targeting the Islamic Republic by publishing a biased report and distorted report on the country’s lawful defense of its sovereignty and territorial integrity.In a message on his social media account on Thursday, Nili, referencing an article published in Der Spiegel last week — dismissed the author’s claims that Iran was seeking to",
     "satelliteImage": null,
     "videoUrl": null,
-    "media": []
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/g5ZYbGyi-zz7ysP75dPeStVSwEdxUYcbYb9TMgeQ9uer4P2uRAcK9FSUKZRJH-rpsvVvCbqaP03HNtPHamnEWXNtQXGvUaFSL73TvFlaiqJst316BdWKpCqKQVum5ijJDvh4xl0b7THacQALLZQimd0DDnHXFEP-oUgP4cS0EGLXWRWgJcxr3R6qs0IXXNZzH2xfDL6EchzrMKEq-5w5rbtRzcfjaPqbWf2C21BNPMpKNVA3lEUbbRDWeaYQzGcUYzW5nXWQu5BSdA--ykRFt_fax4Z0RV_Lt5KIYQ1t5c6ie9PDhcTw7JKY3cFpS-Us7T4f_FrFOaBj6Ah6f8Wpzw.jpg",
+        "type": "photo"
+      }
+    ]
   },
   {
     "id": 493118870,
@@ -198052,6 +198121,140 @@
       "other": 0
     },
     "description": "📄 IRGC intercepts, brings down three US Red Dragon attack drones in southern Iran📌 Tehran, IRNA – The Islamic Revolution Gurads Corps (IRGC) Ground Forces has announced in a statement that three sophisticated US Red Dragon loitering munitions were brought down over southern Iran.The IRGC Ground Forces’ Electronic Warfare Command conducted a precise and intelligent operation, gaining control of three advanced American Red Dragon (Red Dragon OWA) loitering munitions via the IRGC’s modern electro",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493145960,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Yemen: Yemen released footage showing their sniper",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 | Yemen released footage showing their sniper operation against Saudi troops in the Najran border area.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://t.me/enemywatch/65514",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/hZORuMp2DhP_ap88IW2CrFsMYxVG2OKWewqhMjxG3Wk_6kB1WolmOVB2DniXDLbNpylWVSr3npiY7jZ2gqWHHCoCviCj2MnfepfnIvY2nByRvpBXaVlYiMuD9-YEFqBm4eSj7hwZ2Ld6rtZ9sLaXOKYMPmdyYi_LmUfLee4XHHb3Gk7MR7sMhNNtuFtiOqkUbkB_63RePbYWKznLtB-IwXUfpa1LpcATE5zF53rtZ8X-dyRBjJLY9vHnrWdW4YreXDwccxAv6RnA5S65f09a4Ol9amtWXVnGE-6RFXf2T_pERkHHA_Tl6gib4z1YNOuJeL1dyXQ6wkQ-8aK9V_L9uQ"
+      }
+    ]
+  },
+  {
+    "id": 493151381,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "Ansar Allah Drone Strike — Sanaa, Hodeidah, Yemen: Ongoing Developments December 1112 2026 YemenSaudi",
+    "location": "Sanaa, Hodeidah, Yemen",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 12
+    },
+    "description": "🟡 Ongoing Developments: December 11-12, 2026🇾🇪 YemenSaudi attacks on civilian infrastructure and residential areas• Saudi warplanes carried out three airstrikes on the capital, Sanaa.• Initial reports said at least eight people were killed and 12 wounded when Saudi-led coalition aircraft struck the Al-Sabahah fuel station in Bani Matar District, Sanaa. Yemen’s reports in Persian also confirmed the same casualty figures.• Saudi warplanes attacked Hodeidah Port in five separate raids.• Saudi ai",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493156803,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Sanaa, Yemen: Ongoing Developments December 1112 2026 Yemen",
+    "location": "Sanaa, Yemen",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 12
+    },
+    "description": "🟡 Ongoing Developments: December 11-12, 2026 🇾🇪 Yemen Saudi attacks on civilian infrastructure and residential areas • Saudi warplanes carried out three airstrikes on the capital, Sanaa. • Initial reports said at least eight people were killed and 12 wounded…",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493173075,
+    "type": "rocket",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "IDF/Israel Rocket Attack — Tehran, Tel Aviv, Israel: Zionists favor genocide Palestinians matter rules",
+    "location": "Tehran, Tel Aviv, Israel, Gaza Strip",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⚡️ All Zionists favor genocide of Palestinians, no matter who rules Israel: Popular Resistance Committees📌 Tehran, IRNA — The Popular Resistance Committees (PRC), a coalition of Palestinian factions, referring to the continued Israeli genocidal attacks on the besieged Gaza Strip, says a change in rulers at Tel Aviv does not make any shift in the regime’s policy towards Palestinians.In a statement published by the Shehab News Agency on Saturday, the PRC noted that there was no distinction betwee",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
