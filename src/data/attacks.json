@@ -197948,5 +197948,37 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 493129703,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "Unknown Naval Operation — Tehran, Israel: Baqaei claim offering medicine shipments Iran",
+    "location": "Tehran, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📡 Baqaei: US claim of offering medicine shipments to Iran ‘a shameful lie’📌 Tehran, IRNA – Iranian Foreign Ministry spokesperson Esmaeil Baqaei has dismissed claims by some US sources that Washington offered to send medicine to Iran, describing the reports as a shameful falsehood intended to wage psychological and cognitive warfare against the country.Responding to an IRNA question on Friday evening about reports that Iran had rejected an American offer to deliver pharmaceutical shipments, Baq",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
