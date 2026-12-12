@@ -198441,6 +198441,43 @@
     "media": []
   },
   {
+    "id": 493211078,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Drone Strike — Bushehr: IRGC announces destruction 59th advanced American",
+    "location": "Bushehr",
+    "coordinates": [
+      28.92,
+      50.83
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | IRGC announces destruction of 59th advanced American MQ-9 drone over southern Bushehr:The Public Relations Department of the Islamic Revolutionary Guard Corps announced that the 59th advanced MQ-9 reconnaissance and combat drone belonging to the American military had been detected, tracked, and destroyed over southern Bushehr after violating Iranian airspace.According to the IRGC, the operation was carried out by young and elite officers of the IRGC Aerospace Force using a new air-defence",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/ApjYcGsyoGKJIS3JECQS44bx48DzgnOI2jdvInsihYx18rhsWAEGhRIzP_q8zUcFRxHfJekI9qgWBucj3QEnFr6xen2GHS_G5kJjPoziNDAbIQJUJ1qVTAeNAMMbaJ5hQELmaxcXWrprA2UefsKpwPBnY77uQ2cyrFa3uKZm_qmrXvUPfbKeDtxd-kzgwg9_xEqv0kbAI7itnCe8-5kMgXC5MkWHLZaV8sintPZCeafmH_PJhLoI2AlNXkF6oKNHSvd56Ku1F8feUHjKuXasi1eFx0yux-3WMbR-2C3WxDfEt1wZeaQ5jh0YKK3Am7iaC9cVpk-A0M6n_s-PSTN09w.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 493205646,
     "type": "airstrike",
     "status": "confirmed",

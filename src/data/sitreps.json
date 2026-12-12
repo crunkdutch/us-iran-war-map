@@ -249071,6 +249071,10 @@
       {
         "url": "https://cdn4.telesco.pe/file/lgIHL8i0OGsnOzKD2UYlHN6dgdTW7z-ypOmLo7QXSb9fIdnjHef3ClWRYjpUFR2zjrL58OfH1bQN2c0ndUex_-i1_K5TdJW42B6WYOb-vRO68tsaiLVFSTIZJDHd2Kn0bTQqbUuzbjVnHi9Qp0uii8SAYVsQxJfjYCwZgyC_zDJJ7VYL_N5uTyur8TqGEI3yh48HmBtbNwrwAqtiG25JOzYSZmWma5HiP-LNr2FBsrZ0xfjpgsnrnMsx1nWD-Z3tw_SlMyhMWKmOehhR9etF_CVxCExEZeHUGaGaZC9Xvb8nCk_NTJYPpQrvGWJ26O9fBItAFTa4kvMo92k_t3HQ-Q.jpg",
         "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/TChGoFHDKNmp5o8Ec4tPJZ_6hHUViwhSdDA_evpWc6aJom0Mo-VE1hu6UPybHFq8qCf8FD6Aqx2eMUwOLjAT2UgNCewfpIuLUCYcO0BOMhwMCY2rHmkTmyfb3mKfkopwf-zlqWh7RGPyf3mqBMk82E6sDtzl-HnussEfsjkYp6i_WYXDSyEr_t57hzSUNE46o0sNUGf4NHsdlqbus7R1DzN1NeaRQj6k6XJAR2D7pYit-Op7GZEOLziZccB0B982DgDJL8YQuUq3i8XxYUHvMLE-kJtpXTYRbMRYEU7URDkHJ-QxtpTMuJ5i-n58XdGlANcsyZ_70tJENg64oWVnCQ.jpg",
+        "type": "photo"
       }
     ],
     "verified": false
@@ -252240,6 +252244,21 @@
     "verified": false
   },
   {
+    "id": 1797097734900,
+    "type": "airstrike",
+    "location": "Taba",
+    "coordinates": [
+      29.4915,
+      34.8954
+    ],
+    "date": "2026-12-11",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "— Wilayat al-Faqih is evolving under a leader who has demonstrated that true greatness lies not in the honours bestowed upon a person, but in the humility and sincerity with which one serves the faith. By declining the highest honour offered to him, Imam Sayyid Mojtaba Husayni Khamenei has demonstra...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797083287937,
     "type": "airstrike",
     "location": "Yemen",
@@ -252281,6 +252300,36 @@
     "source": "Telegram (irna_en)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "⚡️ Iran urges stronger UNICEF role in protecting children in war📌 Tehran, IRNA – Iran has called on UNICEF to take a stronger role in protecting children in war, highlighting the martyrdom of 157 students in the US attack on the Shajareh Tayyebeh school in Minab as a tragic example of children fall...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797097668854,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-12",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "💬 Iranian female weightlifter sets three records at Qatar Cup📌 Tehran, IRNA – An Iranian female weightlifter has delivered an impressive performance at the 11th Qatar International Weightlifting Cup in Doha, breaking three national records in the women’s 69kg category.18-year-old Hasti Sedighi&nbs...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797097683079,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-12",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔊 Leader says would not accept Marja’iyyah responsibility📌 Tehran, IRNA — Ayatollah Sayyid Mojtaba Hosseini Khamenei, the Leader of the Islamic Revolution, has issued a message in response to a request from a group of scholars, learned figures, and citizens regarding the acceptance of Marja’iyyah ...",
     "media": [],
     "verified": false
   },
