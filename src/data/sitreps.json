@@ -249600,6 +249600,21 @@
     "verified": false
   },
   {
+    "id": 1797061567971,
+    "type": "missile",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-04",
+    "source": "IDF",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔻 Iran’s envoy criticizes German media over biased report📌 London, IRNA – Iran’s Ambassador to Germany, Majid Nili, has criticized German magazine Der Spiegel for publishing a biased report about Iran’s martyred Leader while overlooking the Minab school tragedy in its review of 2026.In a message p...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796478084753,
     "type": "airstrike",
     "location": "Syria",
@@ -250062,6 +250077,21 @@
     "source": "Telegram (enemywatch)",
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797061571705,
+    "type": "airstrike",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-05",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
     "media": [],
     "verified": false
   },
@@ -251827,6 +251857,21 @@
     "source": "Telegram (enemywatch)",
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "— 🇺🇸/🇮🇷 NEW: The U.S. offered Iran ‘humanitarian aid’ like medicine and gasoline in exchange for suspending attacks in the Strait of Hormuz for 72 hours; Iran promptly refused, saying it did not need American aid – Axios@Middle_East_Spectator",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797061583459,
+    "type": "airstrike",
+    "location": "Minab",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "date": "2026-12-11",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔊 On UNICEF anniversary, Iran says Minab massacre must never be forgotten📌 New York, IRNA – Iran’s Permanent Mission to the United Nations says a US attack on a primary school in Iran’s southern city of Minab is a blatant war crime and violation of international humanitarian law, stressing that th...",
     "media": [],
     "verified": false
   },

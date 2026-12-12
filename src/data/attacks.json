@@ -195359,6 +195359,38 @@
     "media": []
   },
   {
+    "id": 493113455,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-04",
+    "time": "TBD",
+    "title": "IDF/Israel Missile Strike — Tehran, Minab, Israel: Irans envoy criticizes German media over",
+    "location": "Tehran, Minab, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IDF",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 Iran’s envoy criticizes German media over biased report📌 London, IRNA – Iran’s Ambassador to Germany, Majid Nili, has criticized German magazine Der Spiegel for publishing a biased report about Iran’s martyred Leader while overlooking the Minab school tragedy in its review of 2026.In a message posted late on Thursday, Nili said, “In response to Der Spiegel’s unprofessional article about Iran’s martyred and eternal Leader, I wrote to the editor, criticizing the publication and saying, ‘I wish",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 492470915,
     "type": "airstrike",
     "status": "confirmed",
@@ -195849,6 +195881,38 @@
       "other": 0
     },
     "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493108041,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-05",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Airstrike — Strait of Hormuz: Breaking IRGC targeted violating tanker Strait",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
@@ -197817,6 +197881,70 @@
       "other": 0
     },
     "description": "🖥 Iran's envy in Berlin censures German media's flawed claim📌 London, IRNA – Iran’s ambassador in Berlin, Majid Nili, has criticized German magazine Der Spiegel for targeting the Islamic Republic by publishing a biased report and distorted report on the country’s lawful defense of its sovereignty and territorial integrity.In a message on his social media account on Thursday, Nili, referencing an article published in Der Spiegel last week — dismissed the author’s claims that Iran was seeking to",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493118870,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Tehran: Araghchi Bessents boast about economic pressure",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📄 Araghchi: Bessent’s boast about economic pressure on Iranians shows ‘desperation of a little man’📌 Tehran, IRNA – Iranian Foreign Minister Abbas Araghchi and Foreign Ministry spokesperson Esmaeil Baqaei have strongly criticized US Treasury Secretary Scott Bessent’s remarks about the impact of economic pressure on Iranians, describing sanctions targeting industrial production and people’s livelihoods as another form of cruelty and an attempt to achieve what US President Donald Trump failed to",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493124286,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Minab, Israel: UNICEF anniversary Iran says Minab massacre",
+    "location": "Minab, Israel",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔊 On UNICEF anniversary, Iran says Minab massacre must never be forgotten📌 New York, IRNA – Iran’s Permanent Mission to the United Nations says a US attack on a primary school in Iran’s southern city of Minab is a blatant war crime and violation of international humanitarian law, stressing that the massacre remains a wound on humanity’s conscience, which should never be forgotten.The mission shared a post on X late Friday, December 11, marking the anniversary of the establishment of the UN Chi",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
