@@ -2082,6 +2082,21 @@
     "verified": false
   },
   {
+    "id": 1797076021320,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-02-28",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🖥 Tehran favors diplomacy but keeps defense ready: Iran’s envoy to France📌 Tehran, IRNA — Iran’s Ambassador in Paris emphasized that while Iran maintains its defense readiness, it views diplomacy as the preferred solution.Any negotiations must be built on mutual respect, assured commitments, and t...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1785851238980,
     "type": "airstrike",
     "location": "Strait of Hormuz",
@@ -251872,6 +251887,47 @@
     "source": "Telegram (irna_en)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "🔊 On UNICEF anniversary, Iran says Minab massacre must never be forgotten📌 New York, IRNA – Iran’s Permanent Mission to the United Nations says a US attack on a primary school in Iran’s southern city of Minab is a blatant war crime and violation of international humanitarian law, stressing that th...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797076050531,
+    "type": "naval",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-11",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "⚓️ | Islamic Revolutionary Guard Corps Navy: A large oil tanker involved in an incident has exploded and caught fire south of the Strait of Hormuz.🔻@enemywatch",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/86c5bc17a3.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/FAMcs_pm0lLRiuxK_hTGojrnui5JLN3dCbU-wWqPY6hpUgDF_y55TQIP5bIYf3jQGL5XV5BCy0MupViIRR4XgLHtGf5a_VWhUVCCBn2Yai2EZXWWjnXsGPUSBVfyq-52D0dmCDhgBf-4o-2eUovszy4k8MGumJZufzl_g6fpZK2asH2X2umjf0fidVTMvlQCfxqREKlvlkzFJbj5o9PajCcYVduXvS4SQiZ-ng906Ywiwab_Y3Lo0amAEgr5GE49Cooqk9VI7evX1kHXp8qrm78BzDs6O0AS52oRZ_AnzSzR2ddKl8G3XQUumUKT5Zn381o3l-Ha-U0zA30TOO64dQ"
+      },
+      {
+        "url": "https://t.me/enemywatch/65511",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/FAMcs_pm0lLRiuxK_hTGojrnui5JLN3dCbU-wWqPY6hpUgDF_y55TQIP5bIYf3jQGL5XV5BCy0MupViIRR4XgLHtGf5a_VWhUVCCBn2Yai2EZXWWjnXsGPUSBVfyq-52D0dmCDhgBf-4o-2eUovszy4k8MGumJZufzl_g6fpZK2asH2X2umjf0fidVTMvlQCfxqREKlvlkzFJbj5o9PajCcYVduXvS4SQiZ-ng906Ywiwab_Y3Lo0amAEgr5GE49Cooqk9VI7evX1kHXp8qrm78BzDs6O0AS52oRZ_AnzSzR2ddKl8G3XQUumUKT5Zn381o3l-Ha-U0zA30TOO64dQ"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797076042854,
+    "type": "naval",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-11",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "⚓️ | Explosion and fire on a non-compliant supertanker south of the Strait of Hormuz:Public Relations Department of the IRGC Navy:🔹Last night, a non-compliant supertanker carrying more than two million barrels of crude oil suffered an explosion and caught fire after striking a naval mine while sail...",
     "media": [],
     "verified": false
   },
