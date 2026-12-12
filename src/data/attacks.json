@@ -198478,6 +198478,38 @@
     ]
   },
   {
+    "id": 493216511,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Drone Strike — Strait of Hormuz: IRGC Spokesman Mocks Repeated Military Equipment",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 IRGC Spokesman Mocks Repeated U.S. Military Equipment Losses: “Welcome Back to the Same Old Cycle&#33;”Following the announcement that the 59th American MQ-9 drone had been destroyed, the spokesman for the Islamic Revolutionary Guard Corps published a graphic titled “Marine Debris in the Strait of Hormuz,” depicting the wreckage of drones and vessels scattered across the waters of the Strait.The graphic carried the English message:“WELCOME BACK TO THE SAME OLD CYCLE.”🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493205646,
     "type": "airstrike",
     "status": "confirmed",
