@@ -250896,6 +250896,36 @@
     "verified": false
   },
   {
+    "id": 1797169943664,
+    "type": "airstrike",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-06",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797169887938,
+    "type": "missile",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-06",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796654198813,
     "type": "rocket",
     "location": "Baghdad",
@@ -252632,6 +252662,36 @@
     "source": "Telegram (mmirlb)",
     "sourceUrl": "https://t.me/s/mmirlb",
     "description": "#LebanonGrand Jaafari Mufti Sheikh Ahmad Qabalan:– We are facing a national phase that portends a major catastrophe, and as a people, we have no choice but to confront it in order to protect Lebanon.– The greatest calamity now is that we are facing an American initiative, endorsed by Lebanon, that w...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797169948348,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-12",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaMaariv Hebrew newspaper – Alon Ben David: On the three active fronts in Lebanon, Gaza, and Syria, there is a gap between the new Prime Minister and the War Minister.Eisenkot understands the need to shorten the “Israeli” army’s lines and reduce its presence on these three security fronts,...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797169934819,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-13",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "💬 Army Ground Force revises operational plans, boosts combat readiness: Commander📌 Tehran, IRNA – The Commander of the Iranian Army’s Ground Forces, Brigadier General Ali Jahanshahi, has stressed that operational plans are being revised, combat capabilities enhanced, and training programs updated ...",
     "media": [],
     "verified": false
   },
