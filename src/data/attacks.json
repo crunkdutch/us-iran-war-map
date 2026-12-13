@@ -199027,6 +199027,38 @@
     ]
   },
   {
+    "id": 493303575,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-12",
+    "time": "TBD",
+    "title": "Unknown Airstrike — West Bank, Gaza Strip: Occupied_PalestineHead Hamas Political Bureau Khalil AlHayya",
+    "location": "West Bank, Gaza Strip",
+    "coordinates": [
+      31.8,
+      35.3
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Occupied_PalestineHead of the Hamas Political Bureau Khalil Al-Hayya:– The Hamas Movement was founded for the sake of Palestine, and it will never relinquish its land, its people, its homeland, or its cause. It will continue along the path of the martyrs without compromise, and our appointment will be at Al-Aqsa, liberated.– We remember the founder of the Movement, Ahmad Yassin, Abdul Aziz Al-Rantisi, Ismail Haniyeh, Yahya Al-Sinwar, Saleh Al-Arouri, Mohammad Al-Deif, and all the other martyred",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493298126,
     "type": "naval",
     "status": "confirmed",
