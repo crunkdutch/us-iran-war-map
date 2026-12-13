@@ -195391,6 +195391,43 @@
     "media": []
   },
   {
+    "id": 493238253,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-04",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Red Sea, Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Red Sea, Yemen",
+    "coordinates": [
+      22,
+      38
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Thanks to God, our armed forces managed to carry out a specialized military operation targeting several important and sensitive targets on Farasan Island. Thanks to God, the strikes were precise and direct, causing extensive damage to the targeted sites. This operation is a response to the Saudi enemy’s targeting of Yemeni islands in the Red Sea.🇾🇪@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/fXOfrgUPrOTk0NGtqBYPqK2YTicIpMtBONSCkcUYDkuMiIsIIqywVouobfKCP7cawuN6yeiUZwL9KHYeA0tHv_qnk7QXHNr3Li9t8VWmKb5HmF5qsEs2oygymO4MpKkNVo8R2ArKNLUqQt0KVc4ybDkLeAN7T1zIpvpdA1Mpf2cILVASUepniY0WXHQIGkCSo-YKW1Kyyl9xrk3ZQYN9DGXHWlmgL0up2fuZ6nZivnLIxbuTrSSwEMQ-IIPkEbbvtboifMp5DsNG3GSGsjF6nzcHOb5Tjyp61FXnYmeX8myHR8FuHrMRRdg7c1wiyTafOhnwlP1TaQG6bJIBXEX7IQ.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 492470915,
     "type": "airstrike",
     "status": "confirmed",
