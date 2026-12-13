@@ -250926,6 +250926,41 @@
     "verified": false
   },
   {
+    "id": 1797177096546,
+    "type": "intercept",
+    "location": "Shahroud",
+    "coordinates": [
+      36.4181,
+      54.977
+    ],
+    "date": "2026-12-06",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Ongoing Developments: December 5-6, 2026🇾🇪 YemenYemeni strike on Farasan Island: A Yemeni attack targeted Saudi Arabia’s Farasan Governorate in the southwest. Alerts were activated across the governorate, and reports indicated that a power plant on Farasan Island was targeted. Explosions were a...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797177162391,
+    "type": "airstrike",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-06",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "— With the latest stunts by Molavi Abdolhamid in Sistan and Baluchestan, Iran, and Muqtada al-Sadr in Iraq, we once again raise a serious warning.The presence of certain mafia-linked individuals, who have led movements against the Islamic Republic, the values of the Islamic Revolution, Quranic Islam...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/DOz1Tbno4AG8mE8BZ_O2YbK_KWlyPASmQzQnYYPgCsWjxUJ1-GDJA_-JDli0Qmv8q82nUgA9-ZP3gqRGXDmA3rPTpi_Iwjuw3dg_XH--U7unlU43abkAyF7ET_deiF8aSZhen4YBEVzKEVJg1D9wobOQrEKHM46KyIi4UNlQ3rEHgSPYMro716FUh_R05xZld6_PVRp8TytSIYg815MynUi7MkLXEZD8MyU6iuZlhK-OUs2YxhSzlTVeIt_30qvdrKqXIFtFMIWVb22vLdx_UOHasM3MUbiURWyyWp7hbD8V7Z_LcizWUG510gvROyOFpaRYcGtz_CI_37Q5M7Kn1Q.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1796654198813,
     "type": "rocket",
     "location": "Baghdad",
@@ -252677,6 +252712,41 @@
     "source": "Telegram (mmirlb)",
     "sourceUrl": "https://t.me/s/mmirlb",
     "description": "#Enemy_MediaMaariv Hebrew newspaper – Alon Ben David: On the three active fronts in Lebanon, Gaza, and Syria, there is a gap between the new Prime Minister and the War Minister.Eisenkot understands the need to shorten the “Israeli” army’s lines and reduce its presence on these three security fronts,...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797177164465,
+    "type": "drone",
+    "location": "Bushehr",
+    "coordinates": [
+      28.92,
+      50.83
+    ],
+    "date": "2026-12-12",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 Islamic Revolutionary Guard Corps:Tracking the takeoff paths of U.S. drones in the region. Any violation of the Islamic Republic of Iran’s airspace by U.S. military drones, regardless of their point of origin, is considered a provocative act. The Armed Forces of the Islamic Republic of Iran hav...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/HlycNC6D-s9kqtvRtUDXOBz2J2s08r4dlYgs-oxhRfYjXM0Dl-5zc18RL1CknBcPZ8RGmgnu6uOIacexBWlyhRzJ3XCiPmJPEvwLrp9uqyWXaoIMF0u-qOOPaSXzlVRpd_MvsjWhr0Tqsyuti2orLFMxtjcbhI45hCg3Xae3r_ElpCLmaPf379nfN-hIOV6dHK71fmDsVCV5Jb4NXeSy_qM2wQcrYMwcFW0PpdknjDgc9LwkcSTkDCi0SG6C6xdIXUufXndjiVWUVi4Y5BaG7PrybGbdwxKofp7Lr6fULZvPRJONOR2rjFO-unffp7gNrr20NUO49Ssbcxrr0kwY_w.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797177173209,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-12",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonHezbollah Political Council Member Ghaleb Abu Zeinab:– The American initiative is more akin to a trusteeship council over Lebanese sovereignty.– The danger of this initiative is that it is outside the Security Council framework and disregards previous international resolutions.#Military_Medi...",
     "media": [],
     "verified": false
   },
