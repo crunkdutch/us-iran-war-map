@@ -198785,5 +198785,37 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 493260011,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-12",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Bahrain, Israel: Clerics gather together express support Bahraini",
+    "location": "Bahrain, Israel",
+    "coordinates": [
+      26,
+      50.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 Clerics gather together in Qom to express support for Bahraini scholars📌 Qom, IRNA — A large number of clerics studying in Qom have gathered together to express solidarity with Bahraini scholars and condemn the Bahraini authorities’ actions against them.The gathering was held on Sunday, with the participation of seminary officials, teachers, and students.​Participants condemned the continued detention of prominent religious and political figures in Bahrain and the imposition of life sentence",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]

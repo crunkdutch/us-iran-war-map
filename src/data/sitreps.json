@@ -1219,6 +1219,21 @@
     "verified": false
   },
   {
+    "id": 1797162661312,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2023-10-07",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🌍 Israel seeks probe into Gaza war amid international isolation📌 Tehran, IRNA – Media reports say Israel’s new cabinet has put the formation of a commission to investigate the October 7 incidents on its agenda, as the regime faces growing international criticism and isolation over its genocidal wa...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1793332140811,
     "type": "airstrike",
     "location": "Lebanon",
@@ -252587,6 +252602,36 @@
     "source": "Ansar Allah",
     "sourceUrl": "https://t.me/s/mmirlb",
     "description": "In the Name of Allah, the Most Compassionate, the Most MercifulAllah the Almighty says:“So whoever transgresses against you, then transgress against him in the same manner as he transgressed against you.” Allah Almighty is Truthful In the context of responding to the brutal Saudi aggression against ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797162638520,
+    "type": "intercept",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-12",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📡 Martyred leader was a staunch defender of Iran’s independence: Veteran politician📌 Tehran, IRNA – Gholam-Ali Haddad-Adel, a member of the Supreme Council of Cultural Revolution, says the martyred Leader viewed defending Iran as equivalent to defending Islam, stressing that he had been a staunch ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797162642784,
+    "type": "airstrike",
+    "location": "Tel Aviv",
+    "coordinates": [
+      32.0853,
+      34.7818
+    ],
+    "date": "2026-12-12",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonGrand Jaafari Mufti Sheikh Ahmad Qabalan:– We are facing a national phase that portends a major catastrophe, and as a people, we have no choice but to confront it in order to protect Lebanon.– The greatest calamity now is that we are facing an American initiative, endorsed by Lebanon, that w...",
     "media": [],
     "verified": false
   },
