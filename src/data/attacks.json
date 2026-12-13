@@ -198753,5 +198753,37 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 493254570,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-12",
+    "time": "TBD",
+    "title": "IDF/Israel Naval Operation — Tehran, Aden, Israel: World Muslim scholars urge immediate action",
+    "location": "Tehran, Aden, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⚡️ World Muslim scholars urge immediate action for Gaza, Al-Quds📌 Tehran, IRNA – Participants at the sixth international conference of the Coordination of Ummah Scholars for the Support of Al-Quds and Palestine have called for mobilizing the capacities of Arab and Islamic countries to halt the Israeli aggression against Gaza and safeguard Al-Aqsa Mosque.The two-day conference, concluded on Saturday, brought more than 300 scholars, preachers, and researchers from 45 countries together in the Tur",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
