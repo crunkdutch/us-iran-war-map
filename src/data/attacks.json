@@ -196657,6 +196657,43 @@
     ]
   },
   {
+    "id": 493243691,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-06",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Over the past 24 hours, Saudi warplanes carried out 93 air raids and missile strikes targeting civilian sites in the capital Sana'a, as well as the governorates of Al-Jawf, Taiz, Saada, Marib, Lahij, Al-Bayda, Ibb, Al-Mahweet, Al-Dhale, and Hajjah. The attacks were conducted by \"F-15\" and \"Typhoon\" aircraft that took off from the military bases of Khamis Mushait and Taif, and the missile attacks originated from Najran an",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/YT_m0fAHYvDhREhiMvRTzOZZog4tJuyUfjwuxYdIN5ANjScCfTRhRWjQ7gCc_gpM1q8rTXM-XTLXrwePVyvlAGKaohpvkIoD5z1LIRVjpLms5j4GJuifwC5z6awFxBrrX6HRphBiN3dg9gOFpu319pPA4_6V8kz6T49xpU2KK3RQzOZ97mns3AIROva7xLljdV47dNCHPmtBXdKdBx0-f3JNT5jQwwXjlafFD0pqOxgHG58Mw1jG1QcxeCI1A4DO7bmUtz1Q6NM5OlzHcTNLreXKh8xpelmupp2s_6u3-da-IP2ZrNOQzguihZBRJzdnVGVdL5QW7p8yQzHng-yREA.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 492672828,
     "type": "airstrike",
     "status": "confirmed",
@@ -198681,6 +198718,38 @@
       "other": 0
     },
     "description": "In the Name of Allah, the Most Compassionate, the Most MercifulAllah the Almighty says:“So whoever transgresses against you, then transgress against him in the same manner as he transgressed against you.” Allah Almighty is Truthful In the context of responding to the brutal Saudi aggression against our country, and in retaliation for its barbaric crimes against our people and its targeting of ports, islands, factories, and other civilian infrastructure in the capital, Sana'a, and the free provin",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493249130,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-12",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Interception — Tehran, Bushehr: IRGC downs 59th drone over southern",
+    "location": "Tehran, Bushehr",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 IRGC downs 59th US MQ-9 drone over southern Iran📌 Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) says its air defense forces have shot down another US MQ-9 reconnaissance and combat drone over southern Bushehr Province, bringing the number of such aircraft downed by Iran to 59 in recent months.In a statement released on Saturday night, the IRGC Public Relations Department said the drone was detected, tracked, and destroyed after violating Iran’s airspace.​It said the operation was",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
