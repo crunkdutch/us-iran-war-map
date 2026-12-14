@@ -199590,5 +199590,101 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 493379966,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-14",
+    "time": "TBD",
+    "title": "Ansar Allah Interception — Tehran, Yemen, Saudi Arabia: Yemeni forces shoot down fourth Saudi",
+    "location": "Tehran, Yemen, Saudi Arabia",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 Yemeni forces shoot down fourth Saudi Bayraktar Akinci drone📌 Tehran, IRNA – Yemeni Armed Forces intercepted and shot down a ‘Bayraktar Akinci’ reconnaissance and combat drone belonging to Saudi Arabia.This marks the fourth drone of this type downed by Yemeni forces since the escalation of tensions.​The spokesperson for the Yemeni army, Brigadier General Yahya Saree, stated that Yemeni forces targeted and downed the Turkish-made drone using an appropriate weapon while it was carrying out hos",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493385430,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-14",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Israel: Enemy_MediaYedioth Ahronoth Hebrew newspaperThe Israeli Nati...",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_MediaYedioth Ahronoth Hebrew newspaper:The \"Israeli\" National Insurance Institute reported that the number of people injured in hostile operations inside “Israel” has reached 103,448, according to updated data. Of these, 88,688 people (approximately 86%) were added to the list since the October 7 attack and the war that erupted in its aftermath.It also noted that 27,157 of them suffer from disabilities exceeding 20%.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493390895,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-14",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Lebanon: Enemy_MediaYedioth Ahronoth Hebrew newspaper72 hours fightin...",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_MediaYedioth Ahronoth Hebrew newspaper:72 hours of fighting, rescue operations under enemy fire, and the loss of a soldier: The battle in Lebanon that the fighters of Battalion 77 will never forget.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]

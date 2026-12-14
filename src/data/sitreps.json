@@ -253128,6 +253128,66 @@
     "verified": false
   },
   {
+    "id": 1797269390243,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-14",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🎙 Iran expresses sympathy with Serbia over deadly explosion📌 Tehran, IRNA – Iran’s Parliament Speaker Mohammad-Bagher Ghalibaf has expressed condolences to the Serbian government and people following deadly explosions that resulted in multiple deaths and significant injuries.In a message to the Sp...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797269364637,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-14",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaYedioth Ahronoth Hebrew newspaper:The \"Israeli\" National Insurance Institute reported that the number of people injured in hostile operations inside “Israel” has reached 103,448, according to updated data. Of these, 88,688 people (approximately 86%) were added to the list since the Octob...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797269401807,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-14",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaYedioth Ahronoth Hebrew newspaper:72 hours of fighting, rescue operations under enemy fire, and the loss of a soldier: The battle in Lebanon that the fighters of Battalion 77 will never forget.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797269320024,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-14",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaYedioth Ahronoth Hebrew newspaper:This incident took place during the battle of Deir Siryan in southern Lebanon. Now, following the completion of their operational missions in southern Lebanon, fighters from Battalion 77 of the Armoured Corps are revisiting one of the most difficult and ...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",
