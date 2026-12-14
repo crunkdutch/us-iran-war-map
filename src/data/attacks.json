@@ -199089,5 +199089,37 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 493309025,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-13",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Interception — Tehran, Qeshm Island, Qeshm: IRGC says shoots down 21st drone",
+    "location": "Tehran, Qeshm Island, Qeshm, Strait of Hormuz, Persian Gulf",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⚡️ IRGC says it shoots down 21st US MQ-1 drone south of Qeshm Island📌 Tehran, IRNA - The Islamic Revolution Guards Corps (IRGC) Aerospace Force says it has shot down another US military drone, an MQ-1 ER, over waters south of Qeshm Island using an advanced air defense system.The IRGC Aerospace Division announced on Sunday that young and highly skilled officers of the force targeted and destroyed the drone in the latest in a series of successful air defense operations.​The division said the Pers",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
