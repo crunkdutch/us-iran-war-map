@@ -199496,6 +199496,86 @@
     ]
   },
   {
+    "id": 493396361,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-13",
+    "time": "TBD",
+    "title": "Ansar Allah Drone Strike — Jeddah, Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Jeddah, Yemen",
+    "coordinates": [
+      21.5433,
+      39.1728
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:By the grace of Allah, our armed forces succeeded in shooting down a Turkish-made \"Bayraktar Akinci\" armed reconnaissance drone belonging to the Saudi enemy while it was carrying out hostile acts in the skies of Al-Jawf Governorate, using an appropriate weapon. This is the fourth aircraft of this type that our forces have succeeded in shooting down since the start of the escalation.Our Armed Forces call on all workers, e",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/UzeWdzkNc5cLuT7QIyyMEJJ9Q2LOrXPpiv3XyRH3hErrc29hMZZ0DSuJXTS9dVcrnmE7t46ddPNkq4C03Cbqpi-vA8LrTKULzz_Hp-UTQTRiVqV0QStX4DRZSXbWWb9Mwej-SV8z97Q1OY71zF0CMufFXL9xRwNknjDrAcjk90cDjo1sYg2uSgZ4NkF2eWwiZS9NxBs61BYvti4s33cTL8cxROV_df3w7267f8RWs3LeREkUj1BMv7YGycR8ZD7BHkeHGhxskB_Adxvoq4odGzGIQ-ojOsBhiVIVxHvlJbvl_VmZeZFAjx0RsmGSgn4Qf3jvC1GRPq_6e9awDjYShw.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 493407296,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-13",
+    "time": "TBD",
+    "title": "CENTCOM Interception — Strait of Hormuz, Persian Gulf: Public Relations Department Islamic Revolutionary Guards",
+    "location": "Strait of Hormuz, Persian Gulf",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "CENTCOM",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 Public Relations Department of the Islamic Revolutionary Guards Corps Navy:Earlier today, north of Ganim Island and east of the Strait of Hormuz, two oil tankers attempting to exit the Strait under heavy protection from the US Air Force exploded after hitting naval mines, coming to a halt.Brad Cooper, head of the US fuel smuggling network, personally contacted the owners of the oil tankers, promising them security and safe passage through the Strait; he seemingly ignored the number of downe",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn1.telesco.pe/file/352a99e225.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn1.telesco.pe/file/oJO5gcYvRigWy7bOjPW10soJjHkskVFDv28Tr-Mhh8Db8yDs6hWwzKFMM0roO8qJY92Vx8k-OupDVOm5wHZvMMrj2FtBOwt5_iExTZ51sAfWYUwdXBN9NpTwQNyQLS4NhyZoElztrpq-8XxR0qWTZmDTyVCcCQ39w1SgdFFISBROU_7XSqsc0otXDKOxqvXnDx9-F8c9Gk5KB3VmmrzRqmSQNZ31SMPf0s01GG8McClmrsBhj1AThRxQwbkysifule3h4pQ9ynuVIDm-e9AQBRyWHt56g1Z27wzbLNFQvjlthV6rv2D2i0ipxT0UParobsxj47FsRNU32itFcuQyhA"
+      },
+      {
+        "url": "https://t.me/enemywatch/65544",
+        "type": "video",
+        "thumbnail": "https://cdn1.telesco.pe/file/oJO5gcYvRigWy7bOjPW10soJjHkskVFDv28Tr-Mhh8Db8yDs6hWwzKFMM0roO8qJY92Vx8k-OupDVOm5wHZvMMrj2FtBOwt5_iExTZ51sAfWYUwdXBN9NpTwQNyQLS4NhyZoElztrpq-8XxR0qWTZmDTyVCcCQ39w1SgdFFISBROU_7XSqsc0otXDKOxqvXnDx9-F8c9Gk5KB3VmmrzRqmSQNZ31SMPf0s01GG8McClmrsBhj1AThRxQwbkysifule3h4pQ9ynuVIDm-e9AQBRyWHt56g1Z27wzbLNFQvjlthV6rv2D2i0ipxT0UParobsxj47FsRNU32itFcuQyhA"
+      }
+    ]
+  },
+  {
     "id": 493352661,
     "type": "drone",
     "status": "confirmed",
@@ -199683,6 +199763,38 @@
       "other": 0
     },
     "description": "#Enemy_MediaYedioth Ahronoth Hebrew newspaper:72 hours of fighting, rescue operations under enemy fire, and the loss of a soldier: The battle in Lebanon that the fighters of Battalion 77 will never forget.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493401828,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-14",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Khorramabad, Riyadh, Strait of Hormuz: Ongoing Developments December 2026 Yemen Yemeni",
+    "location": "Khorramabad, Riyadh, Strait of Hormuz, Lebanon, Yemen, Oman, Saudi Arabia, Iraq, Israel",
+    "coordinates": [
+      33.4878,
+      48.3558
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Ongoing Developments: December 14, 2026🇾🇪 Yemen• The Yemeni Armed Forces (AnsarAllah) announced that they had shot down a Turkish-made Bayraktar Akinci UCAV over Al-Jawf Governorate.• A Yemeni missile attack targeted vital facilities in Jizan, Saudi Arabia.• Fighting intensified around Taiz city. AnsarAllah forces reportedly seized Hayran village, with clashes reaching Akamat al-Da’f near the Hayran-Al-Awwat junction. They also advanced beyond Nahman village, with fighting reaching the outs",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
