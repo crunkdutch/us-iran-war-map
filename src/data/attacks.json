@@ -197864,6 +197864,134 @@
     "media": []
   },
   {
+    "id": 493516866,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-08",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Strait of Hormuz: Explosion Fire Violating Tanker Waters North",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Explosion and Fire on a Violating Oil Tanker in the Waters North of Khasab Port:Public Relations Department of the Navy of the Islamic Revolutionary Guard Corps:This morning, a violating oil tanker suffered a powerful explosion and caught fire in the waters north of Khasab Port after striking a naval mine.The oil tanker, disregarding maritime regulations, had chosen an unauthorized coastal route north of Khasab for passage. While transiting, it struck a naval mine and, following the explo",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493522355,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-08",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Minab, Sanaa, Strait of Hormuz: Ongoing Developments December 2026 Iran Iranian",
+    "location": "Minab, Sanaa, Strait of Hormuz, Lebanon, Yemen, UAE, Oman, Saudi Arabia, Iraq, Israel",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Ongoing Developments: December 7-8, 2026🇮🇷 Iran— The Iranian Army Navy announced that a violating oil tanker caught fire after striking a naval mine while operating in the restricted area east of the Strait of Hormuz. The tanker had ignored previous warnings and switched off its communications and positioning systems while transiting the area.— Iranian Foreign Minister Abbas Araghchi and Russian Foreign Minister Sergey Lavrov held a telephone conversation, discussing bilateral relations and",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493527845,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-08",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Minab, Taba: reformists still want blame potential difficulty",
+    "location": "Minab, Taba",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "— The reformists still want to blame any potential difficulty, economic pressure, or international confrontation on Iran’s possible withdrawal from the NPT and the evolving nuclear policies under Imam Mojtaba Khamenei. Their objective is to exert pressure on him, potentially creating conditions that could expose him to an assassination attempt on the scale of what happened to Martyr Mohsen Fakhrizadeh. This is nothing but an attempt to gaslight the public and manipulate the political narrative b",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493533336,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-08",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Strait of Hormuz: Breaking Ballistic missiles were launched towards",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 492843980,
     "type": "rocket",
     "status": "confirmed",
