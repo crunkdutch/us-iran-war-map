@@ -250984,6 +250984,26 @@
     "verified": false
   },
   {
+    "id": 1797341357708,
+    "type": "airstrike",
+    "location": "Taba",
+    "coordinates": [
+      29.4915,
+      34.8954
+    ],
+    "date": "2026-12-06",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Breaking | 800 scholars request recognition of Ayatollah Seyyed Mojtaba Khamenei as a Marjaʿ:Approximately 800 Ayatollahs, Hujjat al-Islams, religious scholars, and senior and advanced-level instructors from the Qom Seminary have submitted a letter to the Society of Seminary Teachers of Qom, ...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/AnIkfuGpFyeVCCI_dxkCWNxex3LgtRPGkUbrQiDLgrqMBazN3QBSqTjkaY8SXZqE63G_S1EHMpy6YekUtzNj-UKRwA0adpsDslDKFl3tpAUU3q2Vjhna1SmEH9O0kMvENNfIsubqiAkMRjkbnD1LSJ5Vk3Fn45e4TDJCgk5gdknnOc3NlBXtwrDm8ms7gP9p3lKdGqQTkWTtxKcv_B5X_LzwvpcxKG8YGdS7i-u1iWSWbV1bb7A35RqG82wixIUU1hhSTuo4NBn3YTau-UzCyGBHLLbv9Ri-Eyt0ITtmko720fi907-UJN_KYgrxGsy1g7r2cq9VXXBgSPSaQ8dxLQ.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1796654198813,
     "type": "rocket",
     "location": "Baghdad",
@@ -253637,6 +253657,51 @@
     "verified": false
   },
   {
+    "id": 1797341337809,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-14",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔊 Ghana FM urges end to war on Iran, calls for diplomatic efforts📌 Accra, IRNA – Ghana’s foreign minister has called for an end to the war against Iran, warning that its consequences extend beyond the region and affect global trade and supply chains.Speaking at a joint press conference with Irania...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797341382756,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-14",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📄 Ghalibaf ridicules US plans for Iranian surrender ceremony📌 Tehran, IRNA – Parliament Speaker Mohammad-Bagher Ghalibaf has ridiculed US plans for an Iranian surrender ceremony.In a post on his X account on Tuesday, Ghalibaf contrasted prewar US plans for an Iranian surrender ceremony with wartim...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797341395872,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-14",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonMember of the Loyalty to the Resistance Bloc, MP Ali Fayad, speaking outside the Palace of Justice:– We are standing here today as part of the escalating popular protest movement. Through this gathering, we wanted to warn against the authorities’ efforts to subjugate the judiciary to politic...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797312490197,
     "type": "drone",
     "location": "Hodeidah",
@@ -253649,6 +253714,26 @@
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "🟡 Ongoing Developments: December 15, 2026🇵🇸 Palestine• Israeli forces demolished residential buildings east of Gaza City.• An Israeli drone reportedly struck a tent sheltering displaced people on School Street in the Al-Amal neighbourhood, west of Khan Younis, injuring two Palestinians. Reports a...",
     "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797341317136,
+    "type": "airstrike",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-12-15",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "There are striking similarities between this footage and the 2017 episode in which Saad Hariri was reportedly forced to resign as Prime Minister from an undisclosed location in Riyadh...The question is: where was this video filmed or broadcast from? What is really happening with MbS, and why has he ...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/pEbik1YJpIotp9GEVJqgMowLY0U9nGzDRz90RjXJr4BfwbyFV9NSOIxcqrygu6ZL-yDXSMdrGm4q_mykF3AhCpUWwtyHdHz_ZmL1ahDR2IywRfJA2m_Rr66TxyKLHF8hQnFXvaGiLTNbp4yUX2vh_I4Dc1oGB0T-veAisMltAVMwtu0tYon_5qsErztmowzSVXD3esiFnqQPlD2IeDk61zq2TF5smrdX6f8F8Bm1Lp4ES7y8wOGLuOMcWukTqcsIdE8aqM3HggT6h06AEqxUYuESf2qq4qmXRdOjYmei9fU03pgXIE8QBxIDPopR76efEMDSFj6BZ0wcG4aqAStnUA.jpg",
+        "type": "photo"
+      }
+    ],
     "verified": false
   },
   {
