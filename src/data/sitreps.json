@@ -251053,6 +251053,10 @@
       {
         "url": "https://cdn4.telesco.pe/file/m6C3VAgF8bWVFHrCvdjqNEJyfPlN5x7kyH4mJ-0hqrWsVuIO1Xt-ikPpHSiLtBqdvu9t1StubV0qMXrA5aMzhHJAizm5pO0lz1opC-xLFvWOli-C45a_LI63xn13D4aAWRioI3I7_-mPANd2jAW58DnPj4iKVyJtoT6GlDj7s4Bonn6pSa9FcOdR6_iAtb1PGwa7WI8eNrn6udDvkpxPfc-H_yVBuvWgoyYp1JKcyC0w9_6NR4jYcJ4kNfAzBhxmT4rYGWCbYjxgr-9Xb2R8qkA_-UIYyqUo3vt0VUhjBcYuBXChNN7Jd4dL-QqzRtFOZx-z4nSKPIGZeAOlQ-cvwg.jpg",
         "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/sqJHM7Eoq8coOboxXdWtlIK4Lt5ELwH5fzI_xKDZ4MVI93Dd7kmFfRn_OFgv-nR80_3ZwOM79o2m5MW7zPG-JtT1wu1m42zGCyxPk7vwWruz-IAkWeTEHktVOJT8b_WCG8jAtuSh-ujcGwQtbRZypBYR3Qm_m2bRUqDsrk6O2nNJro1PBxrjBlLx_OszfBpGPSZsG-YK9T5625mVtbhahoy5Zjz32Vh8_I6T5g5_7C5pKUJeRkWuhnMfNz18LaWfdewDyHo-VoEiH2qN-xK3hesOanxdT3eAjl2mcD5vkYKboX3gV6R_EeHDUe6rf_dXZwGQJaRgClrynPgF-u65LQ.jpg",
+        "type": "photo"
       }
     ],
     "verified": false
@@ -251832,6 +251836,21 @@
     "source": "Iranian Army (Artesh)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "🎙 Army Chief: Any new war will bring attacks on enemy in region and beyond📌 Tehran, IRNA – Commander-in-Chief of the Iranian Army Major General Amir Hatami says if the enemy launches a war again, its regional bases and even targets beyond the region will come under devastating fire, adding that Ir...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797355817365,
+    "type": "airstrike",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-08",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
     "media": [],
     "verified": false
   },
@@ -253809,6 +253828,26 @@
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "🎙 Araghchi calls for inclusive Persian Gulf security architecture free from foreign interference📌 Accra, IRNA – Foreign Minister Abbas Araghchi has called for the establishment of an inclusive security architecture in the Persian Gulf region, stressing that regional security must be ensured throug...",
     "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797355755240,
+    "type": "naval",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-15",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 Capture of the third unmanned vessel of the invading American enemy in the Strait of Hormuz; the second ledger of U.S. losses openedPublic Relations Department of the Islamic Revolutionary Guard Corps Navy:🔹With reliance on the inexhaustible power of God, the brave and steadfast fighters of th...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/IP5muZNRxw58bfV3WyvxKV1WZtg9OPoB4a6MX1MBlu5Ge9fZnQB8y0pHcT3RV2Nz5JUrZwDAxyjdmTmnuH7_r9ql3LRW_SuCwT0oayBzQOJZtmnzrQMFdbxoffVlP9RXD0uIbJdZB8jHGJb5xqJxXregkWxzJRpEuyFZS0GA0oYBCRXJGRPX1V1vzjdtCfOHDKKE3rSVZrF4fAZSnY_orSM6VHcXIRLs5rMIL0LofDs2sV9fWPQ0II_U8lCM6sSOJ4K05SfxSsP0sACHv8mrq4a5fNUr4D0WcYSGl38s-GDMAGFczZ8H3Hc2oo-5QM-rty0I7p2LgPKRv27MV0vbPQ.jpg",
+        "type": "photo"
+      }
+    ],
     "verified": false
   },
   {

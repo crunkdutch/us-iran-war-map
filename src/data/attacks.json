@@ -200327,5 +200327,42 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 493489436,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-15",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Strait of Hormuz, Persian Gulf, Gulf of Oman: Capture third unmanned vessel invading American",
+    "location": "Strait of Hormuz, Persian Gulf, Gulf of Oman, Oman",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 Capture of the third unmanned vessel of the invading American enemy in the Strait of Hormuz; the second ledger of U.S. losses openedPublic Relations Department of the Islamic Revolutionary Guard Corps Navy:🔹With reliance on the inexhaustible power of God, the brave and steadfast fighters of the IRGC Navy succeeded in capturing the third American unmanned vessel in the Strait of Hormuz.🔹At dawn today, the second American Corsair autonomous unmanned vessel, bearing hull number 307, was targ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/IP5muZNRxw58bfV3WyvxKV1WZtg9OPoB4a6MX1MBlu5Ge9fZnQB8y0pHcT3RV2Nz5JUrZwDAxyjdmTmnuH7_r9ql3LRW_SuCwT0oayBzQOJZtmnzrQMFdbxoffVlP9RXD0uIbJdZB8jHGJb5xqJxXregkWxzJRpEuyFZS0GA0oYBCRXJGRPX1V1vzjdtCfOHDKKE3rSVZrF4fAZSnY_orSM6VHcXIRLs5rMIL0LofDs2sV9fWPQ0II_U8lCM6sSOJ4K05SfxSsP0sACHv8mrq4a5fNUr4D0WcYSGl38s-GDMAGFczZ8H3Hc2oo-5QM-rty0I7p2LgPKRv27MV0vbPQ.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
