@@ -251532,6 +251532,26 @@
     "verified": false
   },
   {
+    "id": 1797298009826,
+    "type": "intercept",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-12-07",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:With God's help, air defenses managed to shoot down 5 enemy Saudi drones that attempted to target civilians in the Capital Governorate and the Sanaa and Amran governorates over the past few hours.🇾🇪@enemywatch",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/qIJZ1V0iIBfe57tJs8MGtW53Jt2mLXdJ5fKqPPuzB1v-MCV5fOjafgCnYYiBIxZxttlcS-uYPztzXNOO_y4OQ4_dpyGa3HsLF00PjSHAQtEZRMFYYWT4wbuP6Osgn6wp780gl25z6RszWzdIX2W2wnxQok2YZWxdJ5fqngPjIUVVP7nAn0o_x_uc3ZblsOs0FedHs3o6sSafLA2kf9FHrB_Un0OVM6pkpW17Xr2OJLKpUETQdpJy1hUdxYAg0t6E6I0LLejNhkszXZ0P4_fPkJz2XqZaJhQZ2By5VJw6FB7BPnCrOjtNdHOTYopRp3H9KSxuVAnsI5-rgo2CiRvNyw.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1796741875021,
     "type": "missile",
     "location": "Tehran",
