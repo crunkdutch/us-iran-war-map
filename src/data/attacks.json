@@ -200164,6 +200164,43 @@
     ]
   },
   {
+    "id": 493467510,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-14",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Strait of Hormuz: Either engaging political mischief have committed",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "— Either you are engaging in political mischief or you have committed a security miscalculation⬇️ Recently, remarks by Khatami have been published that contain serious flaws, both in their text and in their broader context:1️⃣ The fundamental problem with the broader contextThe most significant contextual flaw is that the issues raised and the proposals put forward have virtually no connection to Iran in 2026 or the challenges it currently faces. The same text could have been published thirty ye",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/T_UHOw5xJKV7EIyhUNwV7Bf8779m0m8KYfa3CJpU4wi7evkUw9Zw42nFuJ4PMwsShkGy_eyeCrWE7ZqEIvKCzI9lOGWqyTi_BGliM6AH4O1OkmNm8Jq48UxSq_pshyDoCNqADQLnZ018yM8HWaSsKIyr-9Iu0ks0YlxCEl8dSdo8uW2pGdlnH5FWeoSNP6RhoKWwiikEHWluaZOFV-8JNafOqRXxLnVc0FzvUaYzV_3443f1DFmHc8UsyB4_HW2VHU4eM-iVDblIauLvFwZhTmlaSL8VKfBiZ6cVnTfu0YXhcLlomtijg_DLscbtKQtxOZ_Q6wq0EF9JvGSItV2qag.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 493451076,
     "type": "drone",
     "status": "confirmed",
