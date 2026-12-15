@@ -197736,6 +197736,38 @@
     "media": []
   },
   {
+    "id": 493472990,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-08",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Israel: Iran rejects UNSC meeting nonproliferation legally",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📄 Iran rejects UNSC meeting on non-proliferation as legally unfounded📌 New York, IRNA – Iran’s Ambassador and Chargé d’Affaires to the United Nations in New York, Gholamhossein Darzi, has categorically rejected allegations by certain Security Council members regarding Iran’s peaceful nuclear program, calling them an attempt to misrepresent the facts and misuse the Council for narrow political purposes.Speaking to reporters at the United Nations on Monday, Darzi expressed appreciation to China ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 492843980,
     "type": "rocket",
     "status": "confirmed",
@@ -200201,6 +200233,38 @@
     ]
   },
   {
+    "id": 493483953,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-14",
+    "time": "TBD",
+    "title": "Hezbollah Drone Strike — Lebanon, Israel: Statement issued Hezbollah regarding Israeli aggression",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Statement issued by Hezbollah regarding the “Israeli” aggression against Lebanon:Yesterday’s Zionist terrorist aggression against Lebanon confirms that the “Israeli” enemy is continuing with its arrogance, occupation, and aggression against Lebanon and its people, and that neither concessions, direct negotiations, nor agreements of disgrace will deter it from doing so. It also confirms that changes in the faces and individuals within the enemy entity are merely superficial, as savagery and terro",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493451076,
     "type": "drone",
     "status": "confirmed",
@@ -200228,6 +200292,38 @@
       "other": 0
     },
     "description": "🟡 Ongoing Developments: December 15, 2026🇵🇸 Palestine• Israeli forces demolished residential buildings east of Gaza City.• An Israeli drone reportedly struck a tent sheltering displaced people on School Street in the Al-Amal neighbourhood, west of Khan Younis, injuring two Palestinians. Reports also indicated reconnaissance aircraft activity over Al-Mawasi in Khan Younis. The injured were transferred to Nasser Hospital.🇱🇧 Lebanon• Israeli airstrikes targeted Al-Fustuq Hill in Shmistar and A",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493478471,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-15",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Tehran, Strait of Hormuz, Persian Gulf: Araghchi calls inclusive Persian Gulf security",
+    "location": "Tehran, Strait of Hormuz, Persian Gulf, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 Araghchi calls for inclusive Persian Gulf security architecture free from foreign interference📌 Accra, IRNA – Foreign Minister Abbas Araghchi has called for the establishment of an inclusive security architecture in the Persian Gulf region, stressing that regional security must be ensured through the participation of all littoral states without foreign interference.Speaking at a joint press conference with his Ghanaian counterpart Samuel Okudzeto Ablakwa in Accra on Tuesday, Araghchi said Ir",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
