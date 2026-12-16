@@ -252150,6 +252150,10 @@
       {
         "url": "https://cdn4.telesco.pe/file/JRFjCxENAOkyWxv5NiJXfJFy3FnI3_086MoZ9Cn-DH50DyPOk4jViw_zaiH6Vdnfq8L4dawzvOGJVvvYlrpBiyRajq6ncOc_dBs6e3DFmbdzUy77iqs0i1t5_jl0PPfNL1SC8v_jnj7mpb8eA_-PTZPPwToM5IepF8JxuZ2dQpgtJ1FNvg6ogo0aZLn3oLLI0fBgrQayPs-WTVVUjot_D6uStPopGKnoT-URGLHf8iOk6ZjQFPQJC_vLtPYma6ZMDvWNlabINSOHgPiNV9cxHEngeVIg9R5pw3reNrlhvDnsti837xq4JZC1wgDO7qc2YGMVyh6iwSj8SqD_hpWTww.jpg",
         "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/HLu4WJjehtPu1Pi1zkFYX9P7keJvwNc-JGIPRGvXG6Y0M2Mo7sgv1r0Cw01kYWQEi7KbzC7ss9_cOkpCkxOum3vwddShVNugumJ5j5HdSgkUoadGFKKvKbDt7sjdsHavBQlvxFS4e69Ypx1zlVT8nDOmhRfqqcwptn1pADHpQ09p6qD_hN3PCj90QAb7nKs_SfBX7vZYKxxTpAQqmoQHvs0JvHuTiBEQh-shbzlAVUc5xUqmwcrynWXQIVIEFiN_zCmJOa7Q_hcvc2bKBZ8bSSJPo6sS0BT0sMpjH_ngAoNR7tYq05oKywux9lV8Ypwauk7DWCH1bMwXcLqEXUrLqg.jpg",
+        "type": "photo"
       }
     ],
     "verified": false
@@ -252694,6 +252698,41 @@
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "🔻 ❌ 💥🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
     "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797442464424,
+    "type": "missile",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-09",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797442397383,
+    "type": "missile",
+    "location": "Hodeidah",
+    "coordinates": [
+      14.7979,
+      42.9545
+    ],
+    "date": "2026-12-09",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:During the past 24 hours, Saudi warplanes launched 68 airstrikes and missiles, targeting civilian objects in the capital, Sana'a, and the provinces of Lahj, Al-Jawf, Marib, Sa'ada, Hajjah, Amran, Taiz, and Al-Hodeidah, using...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/cw3lPWu76JQBtAAloA7OKog-R_lcLy_dFNc6kI9bFKlFtlvl5cKpLtRM7DYubghRFOfZhqK8g7QRCJVrIaPHVL8hNWWaaAXlDQ6SXi7SS_eMGk7cCQqBg7Gc0EaQ4MFWjsLV1zuKq1AYkb97y6Zbbf9eaZi7-3lqgNx-QFceF78yK81qtqqH4spWZvHP1nGBqg8K0hVrt_m2aBHwhwFzIlmFGSLcpWXQKHGaLYVDTDgq_wO4dAz9_NCq_KURIn8iL_8uYY6DAVASUunrSBfO0vhM4ayQpBLB-vZgBtQgdzBxI4HoLQr-Bi06WGE_UaJF5VsNVJJ8X40L5PnY_LrZeQ.jpg",
+        "type": "photo"
+      }
+    ],
     "verified": false
   },
   {
@@ -254504,6 +254543,21 @@
     "verified": false
   },
   {
+    "id": 1797442403391,
+    "type": "airstrike",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "date": "2026-12-15",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media“Israeli” Enemy Army Radio: The number of United Nations soldiers killed in an incident in Syria has risen to three. The death of one of the United Nations soldiers was announced during the medical evacuation operation.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797420748841,
     "type": "airstrike",
     "location": "Shiraz",
@@ -254576,6 +254630,82 @@
     "source": "Telegram (irna_en)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "🔻 Pezeshkian says Iran ready for talks with US, but will not bow to pressure📌 Shiraz, IRNA – President Masoud Pezeshkian says Iran is ready for dialogue with the United States but will negotiate only from a position of dignity and strength, stressing that engagement does not mean surrender.Speakin...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797442414549,
+    "type": "airstrike",
+    "location": "Taba",
+    "coordinates": [
+      29.4915,
+      34.8954
+    ],
+    "date": "2026-12-16",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | This Marja‘iyyah Can Liberate Palestine:Explanations by Ayatollah Abbas Kaabi, member of the Presidium of the Assembly of Experts, concerning the marja‘iyyah of Ayatollah Imam Sayyid Mojtaba Hosseini Khamenei:A field-oriented jurist must become a source of emulation, not merely a jurist confi...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/e8ee757d97.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/KsIc176LiWN_TYyYRBs8aabYdykIkHuoNb95NbNGcOTZkgl8hSDhesX_7HqiBvbCALQJIbA2UjVoqZ-MBQQ1e0QI8GQyyfDybcWTs6IxTgczjxRF2G4o8cJHISwBlR8L634-h_LQrO2FRh69u1ZLQJDcduVGkPkYK9BzeAU-DhG-pEafgfsV4YidiBxWFqsEAJ3W69Y6PdYrNqL2TwEMydprtHw2UqIbHlzHVxOasAuzE53pBvyR6PkEpw3eJ7tXs7-jBA99CY2LvUEz8KbG0DxBtGsrNY3bMqgtNUuKzqnajd_L4xZKuCPh8gT0gg3mRzvIsUzikIXvgVA2P6DBMA"
+      },
+      {
+        "url": "https://t.me/enemywatch/65604",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/KsIc176LiWN_TYyYRBs8aabYdykIkHuoNb95NbNGcOTZkgl8hSDhesX_7HqiBvbCALQJIbA2UjVoqZ-MBQQ1e0QI8GQyyfDybcWTs6IxTgczjxRF2G4o8cJHISwBlR8L634-h_LQrO2FRh69u1ZLQJDcduVGkPkYK9BzeAU-DhG-pEafgfsV4YidiBxWFqsEAJ3W69Y6PdYrNqL2TwEMydprtHw2UqIbHlzHVxOasAuzE53pBvyR6PkEpw3eJ7tXs7-jBA99CY2LvUEz8KbG0DxBtGsrNY3bMqgtNUuKzqnajd_L4xZKuCPh8gT0gg3mRzvIsUzikIXvgVA2P6DBMA"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797442474502,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-16",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇶 | #IraqiResistance | Islamic Resistance, Harakat al-Nujaba:In the Name of Allah, the Most Compassionate, the Most Merciful.“On that Day, all faces will be humbled before the Ever-Living, the Sustainer of all. And whoever carries the burden of wrongdoing will have failed. But whoever does righte...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797442490922,
+    "type": "missile",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-12-16",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:The Saudi warplanes carried out 97 airstrikes and missile attacks over the past 24 hours, targeting civilian sites in the governorates of Saada, Taiz, Lahj, Al-Jawf, Marib, Al-Dhale and Ibb.The attacks were carried out using...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/QoOSDbqwAoohpLYLJCZFccd7iSjjmzFzHCP6TswaPK2ovcxbudnM170QY1dAE5OUNsXXxSa1ztYrzQjeOj4_B4k8PloVXJwLX79ccL0A6i1sgvxtONx1QEBfDtbJnVATJzEiTonzB-PXXOb7YdPWQd8AGSiE4efzloGZtRt_Z41cic8ktuMmCbOMUKAG5elN7wEs4V0wd77nrHVjLIbT4xoSsVLEEamd9GmuMjT0EMKgZnI9IkccMnBe_ayq5ty-p_tRtyBWbvqYlr_o05sLFYHmh4HPl2DPIKwL2W7d3bqQRZyFqAiCv76ANH4u3Po1uVpCVM2tzfffpDN3Ych7sQ.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797442490420,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-16",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "💬 Aref stresses need to advance emerging, strategic technologies📌 Tehran, IRNA – First Vice President Mohammad-Reza Aref has emphasized the need to advance emerging and strategic technologies, saying that the experience of the two recent imposed wars has shown there is no alternative to technologi...",
     "media": [],
     "verified": false
   },
