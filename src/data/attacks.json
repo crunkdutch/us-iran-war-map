@@ -200782,6 +200782,38 @@
     "media": []
   },
   {
+    "id": 493577300,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-15",
+    "time": "TBD",
+    "title": "Unknown Drone Strike — UAE: Breaking tankers were targeted drones coast",
+    "location": "UAE",
+    "coordinates": [
+      23.8,
+      54.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — Two oil tankers were targeted by six drones off the coast of Fujairah, UAE🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493566303,
     "type": "naval",
     "status": "confirmed",
