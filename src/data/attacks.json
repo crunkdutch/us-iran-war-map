@@ -200585,6 +200585,38 @@
     "media": []
   },
   {
+    "id": 493610315,
+    "type": "rocket",
+    "status": "confirmed",
+    "date": "2026-12-14",
+    "time": "TBD",
+    "title": "IDF/Israel Rocket Attack — Israel: Enemy_MediaHebrew Channel Israeli army mistakenly carried",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_MediaHebrew Channel 12: The “Israeli” army mistakenly carried out an artillery strike toward a United Nations force in the Mount Hermon area. A number of people were wounded.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493451076,
     "type": "drone",
     "status": "confirmed",
@@ -200814,6 +200846,81 @@
     "media": []
   },
   {
+    "id": 493588301,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-15",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Lebanon, Bahrain, Iraq: Footage targeting tankers Iraqi territorial watersWhy",
+    "location": "Lebanon, Bahrain, Iraq",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷🇮🇷⚔🇺🇸🏴‍☠🇮🇶 Footage of the targeting of two oil tankers in Iraqi territorial waters.Why exactly is the current Al Zaidi government of Iraq criminalising the Iraqi resistance and colluding with the enemy to provide oil exactly and all of sudden? Even the whole play of cutting oil exports to Lebanon for defending the Iraqi detained by Salam government to be sent to Bahrain stinks suddenly of Mossad/CIA playbook@stayfreeworld",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/5a19782283.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/deEIUg6wj0JupEvwagFdcE-n_MzWu_MkvKDnVn586qZuGw7-ecLUNfViOcpGfZgpPcWWzz0k2OcWLJ5YZLus-jnLslKEHsmMWUF0w2OPyzPRZH5qSPQahZzKx7MtyGpdOiMbjE4AfeFSC7GIfMSry6mxa8Tav90vEGQWlC-yh5ryOHq7hXUh48JvC_stify9abrZcpQ5w9299DABnN4zmwe3AiEW46_i2Q9kOmdOcz24uG5JFB3-S_CCIdUe6RwU5HXLX93hIl35jIydLm8YZ1hxag47trrM2Kb_7jbUiGbDM3ySGNQOl1O7QSVQ6LqcocKl-1j3UsHsOMc5JbPZoQ"
+      },
+      {
+        "url": "https://t.me/enemywatch/65600",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/deEIUg6wj0JupEvwagFdcE-n_MzWu_MkvKDnVn586qZuGw7-ecLUNfViOcpGfZgpPcWWzz0k2OcWLJ5YZLus-jnLslKEHsmMWUF0w2OPyzPRZH5qSPQahZzKx7MtyGpdOiMbjE4AfeFSC7GIfMSry6mxa8Tav90vEGQWlC-yh5ryOHq7hXUh48JvC_stify9abrZcpQ5w9299DABnN4zmwe3AiEW46_i2Q9kOmdOcz24uG5JFB3-S_CCIdUe6RwU5HXLX93hIl35jIydLm8YZ1hxag47trrM2Kb_7jbUiGbDM3ySGNQOl1O7QSVQ6LqcocKl-1j3UsHsOMc5JbPZoQ"
+      }
+    ]
+  },
+  {
+    "id": 493593803,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-15",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Minab: consensus arrangement going fall apart least",
+    "location": "Minab",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "— If the consensus arrangement is not going to fall apart, at least raise your voices&#33; (1/2)Khatami and his associates have firmly set their sights on moving beyond the Wilayat al-Faqih system. They are counting on the naivety of those who claim to uphold revolutionary rationality but have become entangled in the filthy cloak of political consensus, and are advancing their treacherous plan. These short-sighted individuals, who serve as shock absorbers for the Western-oriented faction, have t",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493566303,
     "type": "naval",
     "status": "confirmed",
@@ -200873,6 +200980,102 @@
       "other": 0
     },
     "description": "📡 Iran: Sanctioning flights carrying medicine constitutes war crime, crime against humanity📌 Tehran, IRNA – Deputy Foreign Minister for Legal and International Affairs Kazem Gharibabadi has said that US sanctions on flights carrying medicine constitute war crimes and crimes against humanity.He made the remarks while speaking to reporters on Wednesday on the sidelines of a regional seminar titled “Health Diplomacy: A Bridge to Peace and Development,” held in Tehran.​Gharibabadi said the United ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493582800,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-16",
+    "time": "TBD",
+    "title": "Hezbollah Drone Strike — Sanaa, Riyadh, Lebanon: Ongoing Developments December 2026 Iran President",
+    "location": "Sanaa, Riyadh, Lebanon, Syria, Jordan, Yemen, Bahrain, Saudi Arabia, Iraq, Israel",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⏰ Ongoing Developments: December 16, 2026🇮🇷 Iran• President Masoud Pezeshkian announced the formation of an Economic War Council to remove obstacles facing economic actors. He said the council would examine existing problems and make the necessary decisions to facilitate production and trade, with the Leader delegating specific powers to it. Pezeshkian said Iran would not allow its economic activity to be paralysed by the enemy. Regarding Washington, he stated that Iran had never abandoned neg",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493599306,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-16",
+    "time": "TBD",
+    "title": "IDF/Israel Naval Operation — Strait of Hormuz, Israel: Iran rejects allegations over Strait Hormuz",
+    "location": "Strait of Hormuz, Israel",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "CENTCOM",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⚡️ Iran rejects US allegations over Strait of Hormuz, says denial cannot legitimize aggression📌 London, IRNA – Iran has firmly rejected US allegations over developments in the Strait of Hormuz, stressing that denying documented facts or justifying unlawful actions cannot legitimize aggression or absolve Washington of its international responsibilities.At the 112th session of the Maritime Safety Committee at the International Maritime Organization’s (IMO) headquarters in London, from December 14",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493604810,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-16",
+    "time": "TBD",
+    "title": "IDF/Israel Missile Strike — Bandar Abbas, Minab, Israel: Legal pursuit Minab school massacre will",
+    "location": "Bandar Abbas, Minab, Israel",
+    "coordinates": [
+      27.1832,
+      56.2666
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 168,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "💬 Legal pursuit of Minab school massacre will not stop: Judiciary official📌 Bandar Abbas, IRNA – Iran’s deputy Judiciary chief for international affairs has announced that the legal pursuit of the US criminal attack on the Minab school, killing at least 168 children and teachers, will not stop until the perpetrators are identified and held accountable.Nasser Seraj made the remarks on Wednesday during a visit to the Shajareh Tayyebeh school in Minab, southern Iran.​The case was also raised in i",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
