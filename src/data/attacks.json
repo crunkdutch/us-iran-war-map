@@ -197528,6 +197528,70 @@
     ]
   },
   {
+    "id": 493555310,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-07",
+    "time": "TBD",
+    "title": "Hezbollah Naval Operation — Israel, Gaza Strip: Hezbollah Statement Offering Condolences Martyrdom Chief",
+    "location": "Israel, Gaza Strip",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Hezbollah Statement Offering Condolences on the Martyrdom of the Chief of Staff of the Martyr Ezzeddine Al-Qassam Brigades:Hezbollah extends its heartfelt condolences and sympathy to our brothers in the Islamic Resistance Movement Hamas and the Martyr Ezzeddine Al-Qassam Brigades, and to the great Palestinian people, on the martyrdom of one of their senior commanders and one of the architects of the blessed Al-Aqsa Flood, the Chief of Staff of the Martyr Ezzeddine Al-Qassam Brigades, Nafiz Mahmo",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493560806,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-07",
+    "time": "TBD",
+    "title": "Saudi Arabia Airstrike — Lebanon, Iraq: Name Allah Most Gracious Most MercifulThose",
+    "location": "Lebanon, Iraq",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "In the Name of Allah, the Most Gracious, the Most Merciful{Those to whom the people said, “The people have gathered against you; therefore fear them,” only increased them in faith, and they said, “Allah is sufficient for us, and He is the best Trustee.”} (Surah Aal-Imran, 3:173)We are following with profound interest the developments in Lebanon. We believe that the escalation directed against the Islamic Resistance in Lebanon comes within the framework of American and Zionist schemes aimed at co",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 492790385,
     "type": "missile",
     "status": "confirmed",
@@ -198511,6 +198575,38 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 493549815,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-09",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Airstrike — Strait of Hormuz: Breaking IRGC targeted violating tanker Strait",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   },
   {
     "id": 493005365,
