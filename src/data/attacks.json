@@ -200620,5 +200620,37 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 493538828,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-15",
+    "time": "TBD",
+    "title": "Hezbollah Drone Strike — Tehran, Sanaa, Lebanon: Ongoing Developments December 1516 2026 Iran",
+    "location": "Tehran, Sanaa, Lebanon, Yemen, Kuwait, Saudi Arabia, Iraq, Israel, Qusayr",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Ongoing Developments: December 15-16, 2026🇮🇷 Iran• Iran’s Secretary of the Supreme National Security Council, Major General Mohsen Rezaei, said that when Trump withdrew from the Islamabad Agreement, Iranian officials concluded that a transformation in war management was necessary. He described the first major change as a restructuring of war management.• Rezaei highlighted the institutional learning system developed during the eight-year Iran-Iraq War, saying it had transformed young people",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
