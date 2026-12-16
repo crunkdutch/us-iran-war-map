@@ -252056,6 +252056,10 @@
       {
         "url": "https://cdn4.telesco.pe/file/QCG-nZvHbsgwntssbA5NjGpDnOPLs2__7VIkvFOmUBssa8BV_rIj6T3BrYlriYE_5MDnkzOewYi_QU0SFyOr2g-KjySW1BgST8f4EtmHyn65MSz0XimrigqCoM91ohfkh_tp1P1O-T3ZgxtjbS1JtY4RYsIlrH32Xov-V7X40TJdkkLVmbHaTEBwzhO8NjWmCevpBkbLwdOg1cGl9lieU1cEVL2RwTpTo7iJY6Riy4KOSLI36SqoLDrE6ryqEjMJvE4bmlkh8eH3Q3GF9HgErIOFD-0WoioBXaR5Ym4h9HyUF-VGAQmKWEPFfadgu86Z3LyVG7Pf2ELBbQBGK9QEHw.jpg",
         "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/JRFjCxENAOkyWxv5NiJXfJFy3FnI3_086MoZ9Cn-DH50DyPOk4jViw_zaiH6Vdnfq8L4dawzvOGJVvvYlrpBiyRajq6ncOc_dBs6e3DFmbdzUy77iqs0i1t5_jl0PPfNL1SC8v_jnj7mpb8eA_-PTZPPwToM5IepF8JxuZ2dQpgtJ1FNvg6ogo0aZLn3oLLI0fBgrQayPs-WTVVUjot_D6uStPopGKnoT-URGLHf8iOk6ZjQFPQJC_vLtPYma6ZMDvWNlabINSOHgPiNV9cxHEngeVIg9R5pw3reNrlhvDnsti837xq4JZC1wgDO7qc2YGMVyh6iwSj8SqD_hpWTww.jpg",
+        "type": "photo"
       }
     ],
     "verified": false
@@ -254023,6 +254027,66 @@
     "verified": false
   },
   {
+    "id": 1797406295129,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-14",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaYedioth Ahronoth Hebrew newspaper: The attack in the Lebanese Bekaa region primarily indicates that Hezbollah has not yet been defeated, remains standing, continues to receive funding, and is preparing itself for the next confrontation with the “Israeli” army.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797406360527,
+    "type": "airstrike",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "date": "2026-12-14",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Islamic_RepublicIranian Foreign Minister Dr. Abbas Araghchi:– The US ambassador in Beirut is threatening an entire Lebanese sect and openly interfering in Lebanon’s internal affairs.– The silence of those who speak about “national sovereignty” whenever Iran stands alongside Lebanon in confronting t...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797406300992,
+    "type": "airstrike",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "date": "2026-12-14",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "Hamas Movement leader Osama Hamdan to Al-Manar Channel:– The Islamic Resistance, Hezbollah, emerged following the \"Israeli\" invasion of Lebanon and its advance to Beirut.– The Resistance in Palestine and Lebanon did not emerge out of nowhere.– The Resistance’s goal is final victory and exerting as m...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797406316974,
+    "type": "airstrike",
+    "location": "Saudi Arabia",
+    "coordinates": [
+      24,
+      45
+    ],
+    "date": "2026-12-14",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaMaariv Hebrew newspaper: Although the \"Israeli\" F-35 aircraft do not match the capabilities of the F-35 aircraft that Türkiye or Saudi Arabia will be supplied with, this step undoubtedly poses a problem. “Israel” will request a reconsideration of the decision, or Eisenkot will alternativ...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797312490197,
     "type": "drone",
     "location": "Hodeidah",
@@ -254140,6 +254204,36 @@
     "source": "IRGC/Khatam al-Anbiya",
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "🟡 Ongoing Developments: December 15-16, 2026🇮🇷 Iran• Iran’s Secretary of the Supreme National Security Council, Major General Mohsen Rezaei, said that when Trump withdrew from the Islamabad Agreement, Iranian officials concluded that a transformation in war management was necessary. He described ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797406295246,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-15",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📄 Iran determined to deepen friendly ties, bilateral cooperation with Ghana: Iran FM📌 Tehran, IRNA — Foreign Minister Abbas Araghchi has reaffirmed Iran’s determination to deepen friendly relations and expand bilateral cooperation with Ghana across political, economic, commercial, scientific, and ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797406344452,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-15",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🖥 FM Araghchi meets Ghana’s Chief Imam📌 Tehran, IRNA – Foreign Minister Abbas Arafgcgi met with the Chief Imam of Ghana Osman Nuhu Sharubutu as part of his trip to the country.During his official visit to Ghana, Araghchi, who has traveled to Accra, met with the leader of Ghana's Muslims, Sheikh Os...",
     "media": [],
     "verified": false
   },

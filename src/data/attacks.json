@@ -200652,5 +200652,37 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 493544321,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-15",
+    "time": "TBD",
+    "title": "Unknown Naval Operation — Tehran: Armed Forces ordered take steps break",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 Armed Forces ordered to take steps to break blockade: Iran security chief📌 Tehran, IRNA – The secretary of Iran’s Supreme National Security Council (SNSC) has announced that steps to break a blockade are already underway, alongside measures to neutralize its effects.In a post on X on Tuesday night, Major General Mohsen Rezaei wrote,&nbsp;“Alongside measures to Neutralize the blockade, steps to BREAK it are already underway. The armed forces have received their orders, and the next steps will",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
