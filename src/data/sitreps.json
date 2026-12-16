@@ -254388,6 +254388,82 @@
     "verified": false
   },
   {
+    "id": 1797420756625,
+    "type": "airstrike",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-15",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇶 | Iraqi Parliamentary Rights Bloc: We reaffirm our support and backing for our brothers in the Islamic Resistance Movement – Kataib Hezbollah, as they are an integral part of Iraq’s defense system. We believe that current developments are part of a broader agenda aimed at weakening the Resistan...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797420811824,
+    "type": "airstrike",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-15",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇶 | Calls from platforms close to Islamic resistance factions in Iraq are urging for an open sit-in at Jarf al-Nasr at 4 p.m. today, Wednesday.👊@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797420748841,
+    "type": "airstrike",
+    "location": "Shiraz",
+    "coordinates": [
+      29.5918,
+      52.5837
+    ],
+    "date": "2026-12-16",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "President Pezeshkian visited the holy shrine of Shah Cheragh (PBUH) in Shiraz, Fars Province.📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/mZjSItSLdK7VsmQzeIaoINA25UEsUPYg88m-_ev_1rtQxYLREd4kAAIoB1Kuxj20UONu4S-A5SASZh1jfbdeyNVbEtGiCIWMsKxBp45X-5sQ2ZcLI670pjYh5U6_g9ZJoftDoKUNK3WjLf8-J9hAjgbdqFt-v13Ici4Wxirj-rC7W5uL1FPd2ldQY3LNWabC7LBtoKCfKMQRxXFVATLeak-EtGx_lf2V2dbo3AKnBQ5vRZMmY5qJIX0eO6c-b6NDDvKtrOl1E9F_fbYztbTwN-HHVzupT-XChk2vdOa8rkW9HKUARXTqbV2I_RxiJreHFpskjj92yaDb-BOx1FlN7Q.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/Gh-QEExbJrmUgpB8byiEnZgW_dzQEIlKZy3zNj25ZE_Ul6JII1Rh3r3X2ij9lv5nF32eGlOzAwa3QQP6ZODYylq-kW8PgMNQfkY5C7dgN7WUeaMSmLsyupCC27SI2YLwSgwFh_omb7aJAkSfIFqZgeAdob-hFmJ25i3CGfIwdDB-0jHq-8mV5lleR4Jxbf9IKzjQOCa4p92ct7uSsQoHuG5t7Fx0ZicTIHCEkbVL0dVlS7e8BIZrsYi6vewwhySw8OzX1HDdEg7q7u9Iwu9a2mEdKNdcaXyTl3BMM7lRpqD6EDUn8CHNr2YeHDP7QqRKXQBxWfPL2wRTw7V42_GAQQ.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/NvLjaDQIKOkOEAbnE3M__3auEUtRUJw5QSK2TLq43Fe5TMkb_RFN-VfiiFwVNEXOdOCXSuyERO_jcIISJ2pXMiEIL5_4sj5SIhxntWfA42tFIs_zmGOrcs2BFYLGAR1ZBICMB1hd47XyXG5qd1gGy48hd0u94vuf6_tACNMiAJHakLZu1Ck2AbA2ihGZTORaVR3dM5n692ZhF8M3akocixmaBr2DNKs6AuZDw91eITjaFqFjj_XjLaPs7jTpv9rbiVaZX0fTeMQbmjaCXV1Y0V_Y6-kK-pQ5LIojI3lgw9qzX8bH9MntPFqEE29_mLjUhqT8ihvtXAUIcK3uRlNmQQ.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/mDG0l8w1YdBkjcP7FIh8xSEeCqm2Ch_4r4RMBNQtFeIadItzS0Qcl0p8wviZHINvfoSb5VCzWHTSzOuR_Rjs2VOjUgtYapOnNALfMDIO_lGMDWSLd0K9ltcVdc9RHgg-J4YakjoZ34rBGqsBSYPsFcYL7npnLUorUP8M22f2BIgvrXCRfYnHgy_4kbyzwaGzXTN0lX_ir0n8jyI5-8sRrEcZNObKgIcZzifIhNwECQ27oklHPzeo9uRqsQUy2cBH0PenxP5j4A629fl6EIfFmeQWJ8dq3Nso6zctxlRVQWxERnCFElAngi3_2S6Ovyr8HRwiOfUqjztc_jb2p7DHmw.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/bk8JK48ExL23yJa0Ma8X-p_24ppNwSHR1qZjq2vE_sBF3f01BCKl48prKduAGxd6Zx3lpu9LIfTbl1oPywOXIEQNjv_B9xO-7hud9hGhhiiQHjFj_kJcY7VMHD_8vhYfn8jsugaw8odkv5NG63kSvz5sk9JcgFVojYuJ9iFjnFK0DCI9wWAk7sPIyLPntMY9RqESTLNly5QE58y1159g82uPtuDKqTLY6sElmSce6aDnFJEAsoN05RO4XQ1G8sJJtaeTvvFSwWvAidY6kFMad6cg36-VPvEJT1j74W1RsiUNChtSI1USFQQCNUWJEEiRg7Na3sl__faExGde3S40GA.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/b5173181e6.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/q9iJDLWt2qbZvPnNQXkDLM8m6VFBv8IsrHx8jhA_61XJF0l-fekypdhar8v2P1SSxsE2oTZbutrRaRNITjU_XOUE-Tox9Ld6LpZq44aH3HKJUgf6r9f6C71ulzEDPOn90eeXdnz5RNylXO8ZQqVw2HZ796rQ-DJJu0pzuqo_46kRX95M0zx0j7RF4kTz6jxDIrofAs9dZJv1U29KQiSl55NHVA_FFqMK3bwWkp8v4ZeFYgiilLYmwejlJS-01QhlT2yD2mboToMeab0ha5BgjXvyIFUQvXvNlDyVFvdI5GflDwAAvJoTTlwn6DZkauwgyehlWW65pazk4jINGatnRw"
+      },
+      {
+        "url": "https://t.me/Irna_en/43300?single",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/q9iJDLWt2qbZvPnNQXkDLM8m6VFBv8IsrHx8jhA_61XJF0l-fekypdhar8v2P1SSxsE2oTZbutrRaRNITjU_XOUE-Tox9Ld6LpZq44aH3HKJUgf6r9f6C71ulzEDPOn90eeXdnz5RNylXO8ZQqVw2HZ796rQ-DJJu0pzuqo_46kRX95M0zx0j7RF4kTz6jxDIrofAs9dZJv1U29KQiSl55NHVA_FFqMK3bwWkp8v4ZeFYgiilLYmwejlJS-01QhlT2yD2mboToMeab0ha5BgjXvyIFUQvXvNlDyVFvdI5GflDwAAvJoTTlwn6DZkauwgyehlWW65pazk4jINGatnRw"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",
