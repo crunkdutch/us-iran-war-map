@@ -201367,5 +201367,69 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 493665420,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-16",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Iraq, Israel: Barrack governments decisions Iraq represent campaign",
+    "location": "Iraq, Israel",
+    "coordinates": [
+      33,
+      43
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🐖 | The Tom Barrack government’s decisions in Iraq represent a campaign of political and security pressure against the Resistance factions, particularly Kataib Hezbollah, including attempts to target its members and seize its weapons. The continued policy of arm-twisting and reneging on understandings risks pushing Iraq into an unpredictable and dangerous situation, with consequences that may extend far beyond what anyone currently anticipates.The inability of the religious authorities and fell",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493659905,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-17",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Sanaa, Hodeidah, Strait of Hormuz: Ongoing Developments December 2026 Yemen Saudiled",
+    "location": "Sanaa, Hodeidah, Strait of Hormuz, Yemen, Saudi Arabia, Israel",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⏰ Ongoing Developments: December 17, 2026🇾🇪 Yemen• Saudi-led coalition airstrikes targeted Sanaa’s Capital Market in the Daris area of Bani al-Harith District. Several commercial and residential buildings were damaged and caught fire. Civil defence teams were deployed to extinguish the blaze.• Saudi aircraft targeted Ras Isa Port in Al-Salif District, northwest of Hodeidah.• Saudi aggression targeted Sanaa. Yemeni air defences shot down several drones over the capital.• Yemeni Armed Forces lau",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
