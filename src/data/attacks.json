@@ -201147,7 +201147,12 @@
     "description": "— If the consensus arrangement is not going to fall apart, at least raise your voices&#33; (1/2)Khatami and his associates have firmly set their sights on moving beyond the Wilayat al-Faqih system. They are counting on the naivety of those who claim to uphold revolutionary rationality but have become entangled in the filthy cloak of political consensus, and are advancing their treacherous plan. These short-sighted individuals, who serve as shock absorbers for the Western-oriented faction, have t",
     "satelliteImage": null,
     "videoUrl": null,
-    "media": []
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/aRz1WpiKu-9WtCfgEsRgH-1mFAItMKC4gcOa1jpd228nVFHP6tWqpY6m1t7l43uViqxjVXmabbzsy3ASDKNWhfuc00s9smjqVzfRGB42nER498XxtJLXthUZuxT-Mo9A2Me0M8J0C0CWD8Al2ccRuLmCedZ0L3Fc6gYLYO-HNxMHwYSp2WpTqDiXfUj-epLJ-tLvIx-ZoY276vPZM0QpK5KT-SSxcxHbxk8vo9X3xfQNy-L7EP5tHDPcjN_e0G9dVqX4KkZfVhYZFuDpAKqTXNWQ_HCmYf7jlwmcLK-MwbcxdPuK8hBQ2-K8YSEzuel1jQhNv-_BzwiOH8fQXkcHDA.jpg",
+        "type": "photo"
+      }
+    ]
   },
   {
     "id": 493687490,
@@ -201533,6 +201538,38 @@
         "thumbnail": "https://cdn4.telesco.pe/file/NjIRnWq5ZDz1S9mc3nnpe_eGGUt9WHzLZ3_RlcjI0OoRbEldGJQKXPJRsUW_6nC1V55BlqgMXhA2JEiI3QQZtSWE9VRCBEaXppehZQIpJJcpmUSnuBg8fWeSWjiENwuhxXYbUefNYxsCb5Yny_XshOPHn3OjwEdO_A99lY7ZxcSTUb979CawE_KcnlXnGQbfWwXaghVK4Ev1-D32Ho9udMDON8cHsXqXXR_gIbwUCVitPJz4OKlprluXA-vchApeKe2LauhpUjdZltuRXOoFS-mwNiCcHzzD1TOipeXQiZ6HVc_Dbr-KcuKy61UBFFQP-apZe7PbWcG4GdFKMUivnA"
       }
     ]
+  },
+  {
+    "id": 493693010,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-16",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Interception — Tehran, Qeshm Island, Qeshm: Irans Army shoots down enemys MQM170",
+    "location": "Tehran, Qeshm Island, Qeshm, Persian Gulf",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "💬 Iran’s Army shoots down enemy’s MQM-170 drone📌 Tehran, IRNA — The Iranian Army has downed an advanced US MQM-170 drone south of Qeshm Island using the electronic warfare systems of the Army’s Air Defense Force.According to the Army statement, the drone was downed following detection and identification by domestically produced electronic warfare systems of the Army’s Air Defense Force within the framework of the country’s integrated air defense network, crashing deep into the waters of the Pe",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   },
   {
     "id": 493659905,
