@@ -201401,6 +201401,44 @@
     "media": []
   },
   {
+    "id": 493670936,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-16",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Airstrike — Gilan, Strait of Hormuz: NonCompliant Tankers Explode East Strait Hormuz",
+    "location": "Gilan, Strait of Hormuz",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 Two Non-Compliant Oil Tankers Explode East of the Strait of Hormuz; Another Failure of American Fighter Jet EscortsPublic Relations Department of the Islamic Revolutionary Guard Corps Navy:🔹As part of the new phase of management, intelligent monitoring and control of maritime traffic through the Strait of Hormuz, two non-compliant oil tankers involved in crude oil transfers through the ship-to-ship (STS) method suffered explosions and caught fire in the eastern sector of this waterway over",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://t.me/enemywatch/65622",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/NjIRnWq5ZDz1S9mc3nnpe_eGGUt9WHzLZ3_RlcjI0OoRbEldGJQKXPJRsUW_6nC1V55BlqgMXhA2JEiI3QQZtSWE9VRCBEaXppehZQIpJJcpmUSnuBg8fWeSWjiENwuhxXYbUefNYxsCb5Yny_XshOPHn3OjwEdO_A99lY7ZxcSTUb979CawE_KcnlXnGQbfWwXaghVK4Ev1-D32Ho9udMDON8cHsXqXXR_gIbwUCVitPJz4OKlprluXA-vchApeKe2LauhpUjdZltuRXOoFS-mwNiCcHzzD1TOipeXQiZ6HVc_Dbr-KcuKy61UBFFQP-apZe7PbWcG4GdFKMUivnA"
+      }
+    ]
+  },
+  {
     "id": 493659905,
     "type": "drone",
     "status": "confirmed",
