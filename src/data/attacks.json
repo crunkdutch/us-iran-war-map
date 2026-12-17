@@ -198710,6 +198710,70 @@
     ]
   },
   {
+    "id": 493648878,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-09",
+    "time": "TBD",
+    "title": "Unknown Interception — Tehran, Gilan, Taba: Leader hails Sunni communitys sacrifices calls",
+    "location": "Tehran, Gilan, Taba",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🌍 Leader hails Sunni community’s sacrifices, calls for national unity📌 Tehran, IRNA – Leader of the Islamic Revolution, Ayatollah Sayyid Mojtaba Hosseini Khamenei, has praised the sacrifices of Iran’s Sunni community in defending Islam and the country, while calling on the nation and religious scholars to remain vigilant against enemy plots and divisive schemes.In a message to the Conference of Sunni Friday Prayer and Congregational Prayer Leaders and Families of Sunni Martyrs on Wednesday, th",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493654391,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-09",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Baghdad, Aden, Iraq: Iraqi president stresses stronger ties cooperation",
+    "location": "Baghdad, Aden, Iraq",
+    "coordinates": [
+      33.3152,
+      44.3661
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔊 Iraqi president stresses stronger ties, cooperation with Iran📌 Baghdad, IRNA – Iraqi President Nizar Amidi has stressed the need to strengthen bilateral relations and expand cooperation with Iran during a meeting with Iranian Foreign Minister Abbas Araghchi.According to a statement from the Iraqi Presidency’s Media Office carried by the Iraqi News Agency (INA), the meeting discussed bilateral relations and ways to broaden cooperation across various fields.​Amidi underscored the importance of",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493005365,
     "type": "airstrike",
     "status": "confirmed",
