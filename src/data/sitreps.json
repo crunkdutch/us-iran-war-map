@@ -252154,6 +252154,10 @@
       {
         "url": "https://cdn4.telesco.pe/file/HLu4WJjehtPu1Pi1zkFYX9P7keJvwNc-JGIPRGvXG6Y0M2Mo7sgv1r0Cw01kYWQEi7KbzC7ss9_cOkpCkxOum3vwddShVNugumJ5j5HdSgkUoadGFKKvKbDt7sjdsHavBQlvxFS4e69Ypx1zlVT8nDOmhRfqqcwptn1pADHpQ09p6qD_hN3PCj90QAb7nKs_SfBX7vZYKxxTpAQqmoQHvs0JvHuTiBEQh-shbzlAVUc5xUqmwcrynWXQIVIEFiN_zCmJOa7Q_hcvc2bKBZ8bSSJPo6sS0BT0sMpjH_ngAoNR7tYq05oKywux9lV8Ypwauk7DWCH1bMwXcLqEXUrLqg.jpg",
         "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/ZT4AkZ_TrNenGzcNfakAlRgBIWav5V7T8tEHfqhH6I8Yr1Z8_q2VT-ZJKs8RJW3NySbg5TikB6pF3f6g0gZ7pNVcP59bT0gWGBC7BtoWhllv9YfaCoK-hxUqntKdH7iGxwqiQKBCUpkL_6k5yowKOZMUOylL5uBmVyI1iHWv0wXTr8Ns8huQE6x60PBIN1X1EEdiNpfzj7myym72Ptty847dO2ox_Fw54Jx5OftjsFSKoDfKydEw2YkETjX05UsvpTj61c6uVOC6Yaz8IBMaO5Fh_pOUP4zxbnHCRB2I--jtxXKvZAjTmq_al5O6dyBnKwWp-oeV6pByVEI6fvICqg.jpg",
+        "type": "photo"
       }
     ],
     "verified": false
@@ -252909,6 +252913,66 @@
     "verified": false
   },
   {
+    "id": 1797523934481,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-09",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media\"Israeli\" Enemy Army Radio: The coalition agreements of Eisenkot’s government have been revealed: The government commits to “working to destroy Hamas’s military and governmental capabilities and eliminate the threat to ‘Israel’.” However, the timeframe pledged by Eisenkot during his camp...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797523958773,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-09",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media Knesset Member and Prime Minister-designate Gadi Eisenkot: I express deep regret over the remarks of outgoing Prime Minister Benjamin Netanyahu, who has chosen this evening as well to deepen division and hatred in \"Israeli\" society, while continuously using dangerous lies.Netanyahu has ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797523915600,
+    "type": "airstrike",
+    "location": "Taba",
+    "coordinates": [
+      29.4915,
+      34.8954
+    ],
+    "date": "2026-12-09",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "Prominent Sunni LeadersIndeed, the mujahideen of the Palestinian factions and their prominent leaders—such as the two martyrs Ismail Haniyeh and Yahya Sinwar—are a testament of pride to the jihad of Sunnis and their steadfastness in the face of oppressors and criminals.Ayatollah Sayyed Mojtaba Husse...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797523927693,
+    "type": "drone",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-09",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "An “Israeli” army tank commander, speaking to Hebrew Channel 14, recounts the details of a Hezbollah operation in Kfar Tebnit, southern Lebanon:– During that period, we were facing repeated attacks by Hezbollah drones, which targeted our forces almost daily.– After a nighttime attack had ended, we w...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796981965701,
     "type": "airstrike",
     "location": "Tehran",
@@ -253451,6 +253515,26 @@
         "url": "https://t.me/mmirlb/41647",
         "type": "video",
         "thumbnail": "https://cdn4.telesco.pe/file/OilKpYoqNhiSsSncpTouru8UR2m-clMLgvh0NMF-Jsl9HQDhh0susrcvg5IG6yBEEluAuhZIdYllo6LHmhD-FftVOf3aeNe-U6tx0-uK6W8KVKfMH-kShV8vi2n97pB9RN6V3S7fkbWSRZKx-PUVRhQBaCmofIyaDYlMI1rxVgwhN3wEKXWGntIfhbNxNCkLk1fC00yrEergswhhjP8F5dwLms7XpswAWu_CvYGRjusCHUiH4oqyFYoAulSMDDyORfhVJXPPLoT87UOscQ1y8TwLbtoCaSp_HPbYdoujmjcbxWX2xIt4i_5xN6KWtvEGPgboKcGnE5PDRYIJLFin3Q"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797523970263,
+    "type": "missile",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-12-11",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Over the past 24 hours, Saudi warplanes carried out 143 airstrikes targeting civilian sites in the capital, Sanaa, and the governorates of Taiz, Lahij, Saada, Hajjah, Al Bayda, Dhamar, Amran, Al Hodeidah, and Al Jawf, using ...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/alUYuhCjYYS4fJo0Kx7dQ3p246C1BL9iOdNauMsbpJf0MyPjasBWxBU1TDrJRI8fJpvpKFJRx2c6LuEh9UrvVeez0aTqcgJUlQOBlJ7aP93OWfJnrppta_mUCG-fx36zz5af6GQQVI1EbXse7QW2mfjM4nFCLPO5QIym1s8IIdVQzsz0LkcLaDIY0kfsIh9X3UdALbHUCcDl97oONitmvWFKiEIJVg21ZHgBJtaOTYJQgvkffwtN-RlI_VldXSrMAHZ7BYGO6JjXMj4W9OP6WphT8saky4aUpteLlju4ElK7nqOvF0tAQfr5nvHrHg_Aq3Lj2FzAbOXo20zag8ZFxA.jpg",
+        "type": "photo"
       }
     ],
     "verified": false
