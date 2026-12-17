@@ -201641,6 +201641,81 @@
     "media": []
   },
   {
+    "id": 493709576,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-16",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Kharg Island, Strait of Hormuz: Islamic Revolutionary Guards Corps Over past",
+    "location": "Kharg Island, Strait of Hormuz",
+    "coordinates": [
+      29.2352,
+      50.309
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 Islamic Revolutionary Guards Corps: Over the past few hours, two oil tankers violating regulations exploded and caught fire in the area east of the Strait of Hormuz and north of Kharg Island, after hitting naval mines. Thus, since the start of today, the total number of oil tankers that have exploded while attempting to traverse illegal and unauthorized routes through the Strait of Hormuz has reached four. These two tankers were trying to sneak through the Strait of Hormuz, relying on promi",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/8ee3cb0bc1.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/N-ADIg8Nmyn57ACwwm4rqp00ezNg6YYa6QdBprtCeMNplswTSAAhZOU3Q9o6qx2aHTGo9VjP_aJFPFPv3FR9IE748d2ZTn8V_mgBPd1lIabLy5PjLzVReg6MtUaQmJ_1rddWlQzoT6-9c01oruICOOn3AJ2fjlWZQFAp3KT-I5RcpgxeEKND4Dyr4ihEDuH60Dpn8zYeqWxjtaUxFDHiVTmePqwJplbQtTIyZ1qq_TP9Whij1FBuqNjXLLNBtDrKm9tS3TXAGHsIiGkVqYB0DTXlJkHH6tPcsqJzXm1pyguAVezUL80QgX-IfOEnR2MUAAaXiGgemOPZq88nNU0nqQ"
+      },
+      {
+        "url": "https://t.me/enemywatch/65628",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/N-ADIg8Nmyn57ACwwm4rqp00ezNg6YYa6QdBprtCeMNplswTSAAhZOU3Q9o6qx2aHTGo9VjP_aJFPFPv3FR9IE748d2ZTn8V_mgBPd1lIabLy5PjLzVReg6MtUaQmJ_1rddWlQzoT6-9c01oruICOOn3AJ2fjlWZQFAp3KT-I5RcpgxeEKND4Dyr4ihEDuH60Dpn8zYeqWxjtaUxFDHiVTmePqwJplbQtTIyZ1qq_TP9Whij1FBuqNjXLLNBtDrKm9tS3TXAGHsIiGkVqYB0DTXlJkHH6tPcsqJzXm1pyguAVezUL80QgX-IfOEnR2MUAAaXiGgemOPZq88nNU0nqQ"
+      }
+    ]
+  },
+  {
+    "id": 493715100,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-16",
+    "time": "TBD",
+    "title": "Hezbollah Missile Strike — Lebanon, Iraq: Islamic_RepublicIranian Foreign Minister Abbas Araghchi Unit...",
+    "location": "Lebanon, Iraq",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Islamic_RepublicIranian Foreign Minister Dr. Abbas Araghchi:– The United States and the Zionist entity were disappointed after failing to defeat us militarily, so they have once again turned to relying on sanctions and blockade. However, our people will not bow to these measures.– We consider Iraq’s security to be part of our own security, because the United States and the Zionist entity may exploit insecurity.– The US President has said several times: “We sent weapons to Iran’s opponents, but ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493659905,
     "type": "drone",
     "status": "confirmed",

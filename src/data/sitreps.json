@@ -255149,6 +255149,32 @@
     "verified": false
   },
   {
+    "id": 1797539329604,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-16",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media“Israeli” media:– Demonstrations by right-wing supporters are taking place at dozens of locations across “Israel”.– Police forces are throwing stun grenades directly at demonstrators at Hameitarim Bridge.#Military_Media",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/54d5845693.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/sQlZHlpSeER_95nzts_4kpnkb3eY4AicV3NNvMx_CSQFZvW3q33a10YhGbf29dEqEdT2yfWIu_TwkcO8UGEnD0tTHmmcoKonvEGkWmKH62AWa-VlIJVo1oRa3martMNd7_EL7bQyef8BBRw7CxDryS0KR_ZpfxhRcIGG8b1BkSFNes7SQdFEx5xrJp_YRg5T2R8z-peBlDmJql_moebidfzjkdU3QI8M6KpSUIZEzzFJEy-9uHA__POrrKIyo-gM9Pj5MX1UunnHS7WOOYg9GOP90woVQwzgHFgxTOqib8wfObowRV_rebQ0NGQaNUcpIDTLVNIXSl0sYn76V6irhg"
+      },
+      {
+        "url": "https://t.me/mmirlb/41712",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/sQlZHlpSeER_95nzts_4kpnkb3eY4AicV3NNvMx_CSQFZvW3q33a10YhGbf29dEqEdT2yfWIu_TwkcO8UGEnD0tTHmmcoKonvEGkWmKH62AWa-VlIJVo1oRa3martMNd7_EL7bQyef8BBRw7CxDryS0KR_ZpfxhRcIGG8b1BkSFNes7SQdFEx5xrJp_YRg5T2R8z-peBlDmJql_moebidfzjkdU3QI8M6KpSUIZEzzFJEy-9uHA__POrrKIyo-gM9Pj5MX1UunnHS7WOOYg9GOP90woVQwzgHFgxTOqib8wfObowRV_rebQ0NGQaNUcpIDTLVNIXSl0sYn76V6irhg"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1787213518701,
     "type": "airstrike",
     "location": "Iraq",
