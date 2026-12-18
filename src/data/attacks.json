@@ -196918,6 +196918,38 @@
     "media": []
   },
   {
+    "id": 493781466,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-06",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Gilan, Taba: Islamic_RepublicLeader Islamic Revolution Supreme Leader Aya...",
+    "location": "Gilan, Taba",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Islamic_RepublicLeader of the Islamic Revolution, Supreme Leader Ayatollah Sayyed Mojtaba Khamenei (may his shadow endure), in a message to the Conference of Sunni Friday and Congregational Prayer Leaders and the Families of Their Martyrs:– The need for vigilance in confronting the cognitive war and avoiding anything that diverts national attention from the main enemy toward internal disputes.– The Sunni community is an integral part of the united and steadfast Iranian people. Its members have ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 492672828,
     "type": "airstrike",
     "status": "confirmed",
@@ -202129,5 +202161,37 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 493775930,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-18",
+    "time": "TBD",
+    "title": "Ansar Allah Interception — Riyadh, Yemen, Saudi Arabia: Yemeni Armed Forces statement regarding execution",
+    "location": "Riyadh, Yemen, Saudi Arabia",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces statement regarding the execution of 5 specialized operations deep inside Saudi territory, targeting Riyadh refinery, distillation towers, the 9th power station, the power station in Jizan, Al-Huwaiyah gas plant, and Saudi troop concentrations in Taiz and eastern Al-Jawf – December 18, 2026Statement issued by the Yemeni Armed ForcesIn the name of Allah, the Most Gracious, the Most Merciful.Allah the Exalted says: {Whoever aggresses against you, then aggresse again",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]

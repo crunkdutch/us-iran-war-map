@@ -251139,6 +251139,21 @@
     "verified": false
   },
   {
+    "id": 1797611554203,
+    "type": "airstrike",
+    "location": "Gilan",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "date": "2026-12-06",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Islamic_RepublicLeader of the Islamic Revolution, Supreme Leader Ayatollah Sayyed Mojtaba Khamenei (may his shadow endure), in a message to the Conference of Sunni Friday and Congregational Prayer Leaders and the Families of Their Martyrs:– The need for vigilance in confronting the cognitive war an...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796654198813,
     "type": "rocket",
     "location": "Baghdad",
@@ -252289,6 +252304,21 @@
     "verified": false
   },
   {
+    "id": 1797611579761,
+    "type": "airstrike",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-12-08",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 ❌ 🇸🇦 | Damage to Riyadh’s Kingdom Tower caused by a Yemeni attack, resulting in damage to 17 floors.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796818663680,
     "type": "airstrike",
     "location": "Riyadh",
@@ -252368,6 +252398,14 @@
       },
       {
         "url": "https://cdn1.telesco.pe/file/ozYdYbEyoSg8SaWRjHuf12a6ioCth_IiqNPX-L_9lHjORKYsPH34SuHAa1EuwZx3X92aofm38r_f_tWn9EVLToxICqIdzPMVbWWnrJ2PNL5kSAPqzF3lJRg3v0H4iBmL-Y525HFF7ewnSotKH40dTaxD8wij2F5b05Ta-TEJGZ4LG-wZ0Ew3oIgo7mysuwa4JicP5Ox4jblitIJKgPlVncCcICOkA4UEg1s1pz57_xBXHNQxo0ZXjupjC6gD_-BzdB3Tsyu2stqm-pdd5A3RZ4sb16VKlDUWgIgYJ4Qsvr17fmmdTjVYUOeFtg8dAbL8HV5oBed7sXqUnZ7fDGDhNA.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn1.telesco.pe/file/o58WLzWeDzlcDl_mNnze2JI0dXwkY5z8_IgLB5PvtSl5ulErWWiffoTnJGZyDlbWj-hmNB7eV1SGRpeXxGSKIpASaaHV4436hcNYThjD6SjQwB1aP_atPzzSbMqNYmE6C0WTLr_9Vx3STKK74DS17NNxK0mxchFUriUXXIkJ1BxdOnUUXkvOizoPBJrZGy-ZXX1Rtkm2c5I0nQgibKZyuklNsAy3fs4VGFdKVziZTiSZcofcBTphxd_CDk1bvsXSUeAfcIp47nnaji5auhhF32A4wpwHufU5Y30Iee3QFsUH5NWdq8ax_bPa9xA8jimZEn6CLmyCehzYslheqyPc2g.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn1.telesco.pe/file/WhX_q3wz_NumRCCiE4OF0OMNEC8Dkdc_oFaZe4QibV-KjDVuLCPAAm_6o9ol9qvejMXr3uyDNWShegLkrvmr69i-z6nXsSwjmFoAV4LUErhB_H-0YcraFtB_SGb0mVQAyft_IXMmOPpSrniMPIlz1NeY3NGAHweEH1O09qm_NmygMGQHIspIQY1NIPOu4Gdru196xQm1RRg3-p2WtP0SMT44EKjCCpAaTiluxm8uDaOnwMK8o-mSzx0Qivt6H47cN9GVnSA4sCfkWELkecxrHJCN8_nBUeuFBgGAS1xRQkeFtQWtHEqnWFdKA7sLE4nd-HF90HXqWgT7LratM1BO5A.jpg",
         "type": "photo"
       }
     ],
@@ -255675,6 +255713,21 @@
     "verified": false
   },
   {
+    "id": 1797611528982,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-17",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🌍 Araghchi: Nothing positive can emerge from provocative E4-R4 meeting📌 Tehran, IRNA – Foreign Minister Abbas Araghchi has undermined the possible outcome of the so-called E4-R4 meeting in Berlin, describing it as provocative and escalatory.“Ahead of today’s E4-R4 meeting, @AussenMinDE calls Iran ...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797589849304,
     "type": "airstrike",
     "location": "Tehran",
@@ -255689,6 +255742,56 @@
     "media": [
       {
         "url": "https://cdn4.telesco.pe/file/OMWo4BaTorvr-oX4yHkWR2FhHKfK5BA8owdJA2z7d1GfTiphTwQIZCssfWYOQsU_OyhAGEqu9Xrsj1IhhKaJf7jkFDxOR8PPv06hF1dSFLxNB_ViA42chAofP-4GBFTnMafXEiJ60qIw4JAVjsW7pL2TBVLM2oX8H_-VYzYzC6aPhJl0k1LkmMUV3_z79N48O6ed3n08jUjCYY7DQGl2bzcM70mu2zxsj-dmsMpjpOVXOXbe-iNNsPZOmh-OzTvEoiHFGywtn4OYF4x48WSXe1opU94tKlhvSkNmywQ2oskRdb9lDtfjSLpmVZlovZA7AMioca2csNCIZ2r7nGLJ8Q.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797611535912,
+    "type": "intercept",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-12-18",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces statement regarding the execution of 5 specialized operations deep inside Saudi territory, targeting Riyadh refinery, distillation towers, the 9th power station, the power station in Jizan, Al-Huwaiyah gas plant, and Saudi troop concentrations in Taiz and eastern Al-J...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797611570332,
+    "type": "intercept",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-12-18",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "Statement Issued by the Yemeni Armed ForcesIn the Name of Allah, the Most Gracious, the Most MercifulThe Almighty says: “So whoever transgresses against you, then transgress against him in the same manner as he transgressed against you.” Allah Almighty is Truthful As part of the response to the Saud...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797611591441,
+    "type": "airstrike",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-31",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "— 🇮🇷 Iran’s Persian Gulf Strait Authority is in the holiday spirit:‘On the eve of the Gregorian New Year, vessels that illegally passed the Strait of Hormuz over the past five months may be eligible for special consideration in the review and remission process, provided they take remedial action b...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/ignX7abvyRG40xcvPN-upbiebnsIlqlqr87sMgkm5BO8vE6zVJ-bCLlPUmCOaWbkTyFB28CopsrKnGUs7g2_0ldC94nUJb5NsX1_5fyxpiyR2xO95aakOqs7vVbQvqf2M4aExb96B1dBRXDoKbqhfik1cd2wDdsPv3ES6s6esOGVSMpYovvB9a1qdYn78TfajRjWrUFaiuKJ8-tScg9H6jfI07M_9bHUBtudM5UsYMVOI365zvnuWyT7UyxCqbj_P53fO_s8VoSEUzJ154t7AA0NJQWkJVJp01NR6ttF79htUI8XMJ7Rl2W-dbmWkl14BmCcglqocD42cIDFQBoIgw.jpg",
         "type": "photo"
       }
     ],
