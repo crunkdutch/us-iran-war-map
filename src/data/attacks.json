@@ -201996,5 +201996,106 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 493759328,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-17",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Tehran, Minab: Iran will never forgive forget attack",
+    "location": "Tehran, Minab",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 Iran will never forgive or forget US attack on Minab school: Araghchi📌 Tehran, IRNA — Foreign Minister Abbas Araghchi says Iran will never forgive nor forget the US attack on the Shajareh Tayyebeh school in Minab.In a post on his X account on Friday, Araghchi shared a video featuring remarks by Josephine Guilbeau, a retired US Army captain and former counterterrorism intelligence officer, writing, “We will never forgive nor forget... Minab.”​The video features Guilbeau stating that the attac",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493764861,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-17",
+    "time": "TBD",
+    "title": "Egypt Naval Operation — Minab, Strait of Hormuz, Saudi Arabia: Ending requires condemning aggression Iran tells",
+    "location": "Minab, Strait of Hormuz, Saudi Arabia, Egypt, Turkey",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "sources": [
+      {
+        "name": "Egypt",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⚡️ Ending war requires condemning aggression, Iran tells Berlin meeting📌 London, IRNA – Iran’s Ambassador to Germany, responding to the Berlin meeting on Iran, expressed skepticism about its effectiveness and stressed that a sustainable end to the war requires condemning military aggression, refusing to cooperate with the aggressor, and respecting international law.Although meetings and consultations are customary in diplomatic practice, what matters more is their purpose and outcome, Majid Nil",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493753796,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-18",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Tehran, Lebanon, Iraq: Imam Tehrans Friday Prayers Ayatollah Ahmad",
+    "location": "Tehran, Lebanon, Iraq, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Imam of Tehran’s Friday Prayers, Ayatollah Ahmad Khatami, addressed the issue in his Friday sermon. (1/2)Referring to the position of Wilayat al-Faqih in the Islamic Revolution, Ayatollah Khatami stated that Wilayat al-Faqih has been and remains a fundamental pillar of the Revolution, from before its victory to the present day. It is both the originating cause (‘illat-e muhaddithah) and the sustaining cause (‘illat-e mubqiyah) of the Revolution, and the continued existence of the Islamic ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/FABURtw7Dxo2l8VIbBJIUFwF_l8fwIc24IpiRSpx8koahoe_NI_yoXcQrqFsPEBP6UTcASPADFr6B1xq43PtHG59pPVzM80Vi1_r7IZCr14dpkQAI9eQKq_nUX2PPe23HqDdpCZrJIRWXFCPyikI5KinkjATwKNpggNc9tEKoUjdOUQh0pnXaYQ8HnTE9OY_4N8LQukxkX5SukZdsNBOnhdC5fAZQ3PxRRYJA7mnIE4TUAciwh-Wt3HjyaliFApjPcTqFRqnqNhHs_skgIx_5IiaSDl5xz2wR6Df3gdGSoaayHxZIcXPy-HR25DpxLzcwGt79_sADKLDSsk9QXIowg.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
