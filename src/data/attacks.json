@@ -202193,5 +202193,42 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 493787003,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-18",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Iraq: Statement Ayatollah Sheikh Mohsen Araki from",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 🇮🇶 | Statement by Ayatollah Sheikh Mohsen Araki from Iran: (1/2)In the Name of Allah, the Most Compassionate, the Most MercifulWe have learned that the Iraqi government, acting on the orders of the American occupier and the tyrant who dominates the American people through deception and lies, has decided to launch an attack on the headquarters of the Iraqi Islamic Resistance in order to disarm it, in compliance with the commands of the oppressive American tyrant. In response, we declare th",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/kpjhFZdJOpJy9XiFD_tooCh7u8eEw4qRXam8V7fhiGLPjCa0IaR0LY57VhsAJcDC-ERrArz6YIIVV00eSfiaE1nDDapeDXVqiyW0-zwKXRfb5bIPrYnSKU3j9n9HPEh7_UrzCW7-1_JqY9KSPW8v4IByNB4776KepRxfFKXdzirmuS8hS12Ll0A-wY4WpjhZpnMOYFVJHZgH3JWGIIrfYH_ptD3i7PCoJjfT_2h6QI2fWnn9u_Q8jxjyBI3-ZK_8t0AnTMQpVXRWPr2muUm6YD_OkA4FjMUGj8xm2UJPyaR-o1yVGJ3hbBE393oxHzM4P241UngpCywkCefr1HXyQw.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
