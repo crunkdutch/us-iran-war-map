@@ -253948,6 +253948,152 @@
     "verified": false
   },
   {
+    "id": 1797633264082,
+    "type": "intercept",
+    "location": "Gilan",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "date": "2026-12-11",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | U.S. MQM-170 drone intercepted over the Strait of Hormuz:The brave air-defence personnel of the Islamic Republic of Iran Army’s Southeast Air Defence intercepted a U.S. MQM-170 drone over the Strait of Hormuz using an advanced electronic warfare system, as part of their continuous monitoring ...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/58cddf82a2.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/EmRm_aqCNr3uXk3ZWeNAwF-oi3irCgqb0vNncTvJpWMBadQmhSI1XpHRPSfIESJQbfo2W7GaPGpk3kQork4c-L51wvYhCZ9h_2HhDYsNmYzDZw1g3-kHr8TLq7LJDi__XThfGO852Qwanv5ifZIkm5oqv3HM9wTLR0XN9cb-JPrdK5fNF2cLBOSsa9sJtRikCLaAT1qDjkcTkkUSa9I-b883eItMPwEM0EVTkkvZhM03Zf1iZM1wQsk03g-LPyxie0CWMgGbA7BrnEmxwG9hRHmUK8cl6_3A99kujKU-YLbckaaTezu7lN5hrTQvWwb3WBupOqk8RpmJU4eoI0suyw"
+      },
+      {
+        "url": "https://t.me/enemywatch/65490",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/EmRm_aqCNr3uXk3ZWeNAwF-oi3irCgqb0vNncTvJpWMBadQmhSI1XpHRPSfIESJQbfo2W7GaPGpk3kQork4c-L51wvYhCZ9h_2HhDYsNmYzDZw1g3-kHr8TLq7LJDi__XThfGO852Qwanv5ifZIkm5oqv3HM9wTLR0XN9cb-JPrdK5fNF2cLBOSsa9sJtRikCLaAT1qDjkcTkkUSa9I-b883eItMPwEM0EVTkkvZhM03Zf1iZM1wQsk03g-LPyxie0CWMgGbA7BrnEmxwG9hRHmUK8cl6_3A99kujKU-YLbckaaTezu7lN5hrTQvWwb3WBupOqk8RpmJU4eoI0suyw"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797633206589,
+    "type": "intercept",
+    "location": "Gilan",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "date": "2026-12-11",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Capture of the third U.S. unmanned underwater vehicle by the IRGC Navy; a second “REMUS 600” was also seized.Public Relations Department of the Islamic Revolutionary Guard Corps Navy:🔹 By the grace and assistance of Almighty Allah, the third U.S. military unmanned underwater vessel was succe...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/iYVVfn_MXb7oSyg-yYxXGKR4sLCYwoLDPhSYKQZJzsL-UDdS8LvnPUfDW9Yi-XuX07AemqXO7BCBKItBsXxqY8dIz7FhROEkuK-TW241HK063CV1SgdvC0HqTPzLBCGv_yOueWVXQ64j64HBVL5mXbFHln83AFltMiN5mrXkCZ4GGKqRxPwHBx524mOXb1h2PmNC5fp1znqaCfo99WwT2k-Uv3ifdb5adVtYts49POIctYNC5ILi8XNacX9WwOcKwK2PHZhTLiF6JIV8KTYN2fho6zStO36XhV_cqLFYfiNJDDCHN1S5L82cWDo6CkYA9yedu9Lv1Z-u63QIKyoyQg.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797633197220,
+    "type": "drone",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-12-11",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🟡 Ongoing Developments: December 9-11, 2026🇾🇪 YemenSaudi attacks across Yemen• Yemen’s Ministry of Health announced the martyrdom of an innocent child in continued Saudi aggression against Marib Governorate.• Saudi warplanes carried out 68 airstrikes and missile attacks over the past 24 hours, ta...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797633228112,
+    "type": "drone",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "date": "2026-12-11",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🕰️ Other developments• The road near the Kuwaiti Embassy in Beirut was blocked.🇵🇸 PalestineFlooding in Gaza• Hundreds of displaced Palestinians’ tents were flooded in Al-Mawasi, Khan Younis. A water main burst at the intersection of Al-Muharrarat and Za’rab streets, adding to the floodwater cause...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797633244745,
+    "type": "airstrike",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-11",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797633254028,
+    "type": "missile",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-11",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797633188610,
+    "type": "airstrike",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-12-11",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:The armed forces warn all individuals present, working, or in the vicinity of all towers at King Abdullah Financial District in Riyadh, the capital of the Saudi enemy. They are urged to evacuate, as this area will be the sit...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/dWIoRIMRKRiWugpzuzHBHsLTt3c7T20PtnQZhDCDQ7tx6n2wd29uc3_lif1K6Hn_t8OA17HIxV5ZHsz-VQDHU6v8y4qnawR64TAWNDrckIt_z57a9nq4mEO5lBbJXG_nVKv1ATA3NpIimeqAmU7EhoLfe_DC_FGlwhWFKzLvXxHN-oUxnVzWc8p7qW2dMGmsG9uo0wvTaQcoCffZCvhIF5GeZ8ImV--674Vu1FYGcbyf_udlo_c-Y5W1x2BTu2ai2N6bzUMb5470Pgz_9ItNINeSg--Ijx9JKcCltpwnim1GQZv2E5jHDxvn5dmW0WHAH4dNTjLdUVfzaUJX836_wA.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797633262525,
+    "type": "missile",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-12-11",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Saudi airstrikes target civilian sites across YemenThe Saudi warplanes carried out 108 airstrikes over the past 24 hours, targeting civilian sites in the capital, Sanaa, and the governorates of Al-Jawf, Taiz, Amran, Lahj, Sa...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/omPcaCqwb7Tpv-ieiP0LLP911CjAus-VMdU1_Z6YVfN4VJREdBsersqwbsxjij50H6odCDfIDT5_a-mk1DBRARj4jfGgAUDjGrkVcDknypVpBmNhgUgB2KUw7QhFRPiXxmY2QpmmdrlQGNmuNRCeZPJl5Rs5fJnYvouEr5JUZdn6T3MkRMPI1wrSDpht9qmm7HwDP5XyAP0r4lDZNYuI2UU97hLUHMAWxuYplh6uPQDum6lPdDJsdI6TpAgVnDJCt8dK9J6OBXaQc2p9ST_mKbRoJ6Ii5duLnkAW41P1oFbiLDP7wa9m1B4hbTfHDRpuI5mWRp04pGPlTt9bhQJjIA.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1797083287937,
     "type": "airstrike",
     "location": "Yemen",

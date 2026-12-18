@@ -199729,6 +199729,214 @@
     ]
   },
   {
+    "id": 493798080,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Interception — Gilan, Strait of Hormuz, Persian Gulf: MQM170 drone intercepted over Strait HormuzThe",
+    "location": "Gilan, Strait of Hormuz, Persian Gulf",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | U.S. MQM-170 drone intercepted over the Strait of Hormuz:The brave air-defence personnel of the Islamic Republic of Iran Army’s Southeast Air Defence intercepted a U.S. MQM-170 drone over the Strait of Hormuz using an advanced electronic warfare system, as part of their continuous monitoring and surveillance of the skies over the Persian Gulf and the Strait.The operation demonstrates the vigilance and operational readiness of Iran’s Army air-defence forces in safeguarding the country’s ai",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/58cddf82a2.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/EmRm_aqCNr3uXk3ZWeNAwF-oi3irCgqb0vNncTvJpWMBadQmhSI1XpHRPSfIESJQbfo2W7GaPGpk3kQork4c-L51wvYhCZ9h_2HhDYsNmYzDZw1g3-kHr8TLq7LJDi__XThfGO852Qwanv5ifZIkm5oqv3HM9wTLR0XN9cb-JPrdK5fNF2cLBOSsa9sJtRikCLaAT1qDjkcTkkUSa9I-b883eItMPwEM0EVTkkvZhM03Zf1iZM1wQsk03g-LPyxie0CWMgGbA7BrnEmxwG9hRHmUK8cl6_3A99kujKU-YLbckaaTezu7lN5hrTQvWwb3WBupOqk8RpmJU4eoI0suyw"
+      },
+      {
+        "url": "https://t.me/enemywatch/65490",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/EmRm_aqCNr3uXk3ZWeNAwF-oi3irCgqb0vNncTvJpWMBadQmhSI1XpHRPSfIESJQbfo2W7GaPGpk3kQork4c-L51wvYhCZ9h_2HhDYsNmYzDZw1g3-kHr8TLq7LJDi__XThfGO852Qwanv5ifZIkm5oqv3HM9wTLR0XN9cb-JPrdK5fNF2cLBOSsa9sJtRikCLaAT1qDjkcTkkUSa9I-b883eItMPwEM0EVTkkvZhM03Zf1iZM1wQsk03g-LPyxie0CWMgGbA7BrnEmxwG9hRHmUK8cl6_3A99kujKU-YLbckaaTezu7lN5hrTQvWwb3WBupOqk8RpmJU4eoI0suyw"
+      }
+    ]
+  },
+  {
+    "id": 493803620,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Beirut, Gaza City, Bahrain: Other developments road near Kuwaiti Embassy",
+    "location": "Beirut, Gaza City, Bahrain, Kuwait, Iraq, Israel, Turkey",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🕰️ Other developments• The road near the Kuwaiti Embassy in Beirut was blocked.🇵🇸 PalestineFlooding in Gaza• Hundreds of displaced Palestinians’ tents were flooded in Al-Mawasi, Khan Younis. A water main burst at the intersection of Al-Muharrarat and Za’rab streets, adding to the floodwater caused by heavy rainfall.• The affected camps included Al-Yasmina Za’rab, Al-Amoudi Land, Al-Izz Za’rab, Al-Ittihad Za’rab, Al-Zahra Zuqmat and Al-Sultan Camp in Al-Qadisiyah. Floodwater surrounded familie",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493809161,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Airstrike — Strait of Hormuz: Breaking IRGC targeted violating tanker Strait",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493814703,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Strait of Hormuz: Breaking Ballistic missiles were launched towards",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493820246,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Beirut, Lebanon, Israel: situation Lebanon remains extremely serious There",
+    "location": "Beirut, Lebanon, Israel",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "— The situation in Lebanon remains extremely serious. There are growing concerns that israel and America may seek to disperse the movement opposing the regime’s immoral conduct by launching air raids and inciting further violence in Beirut. There is considerable anticipation that prominent leaders of the movement could become targets of assassination attempts. Reports also suggest that Iran and other Resistance forces have conveyed a clear message: should such aggression take place, the entire A",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493825790,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Riyadh, Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Riyadh, Yemen",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:The armed forces warn all individuals present, working, or in the vicinity of all towers at King Abdullah Financial District in Riyadh, the capital of the Saudi enemy. They are urged to evacuate, as this area will be the site of our military operations at a time we deem appropriate. This comes in response to the Saudi enemy’s targeting of civilians across all provinces; the latest example being the attack on Saada Prison",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/dWIoRIMRKRiWugpzuzHBHsLTt3c7T20PtnQZhDCDQ7tx6n2wd29uc3_lif1K6Hn_t8OA17HIxV5ZHsz-VQDHU6v8y4qnawR64TAWNDrckIt_z57a9nq4mEO5lBbJXG_nVKv1ATA3NpIimeqAmU7EhoLfe_DC_FGlwhWFKzLvXxHN-oUxnVzWc8p7qW2dMGmsG9uo0wvTaQcoCffZCvhIF5GeZ8ImV--674Vu1FYGcbyf_udlo_c-Y5W1x2BTu2ai2N6bzUMb5470Pgz_9ItNINeSg--Ijx9JKcCltpwnim1GQZv2E5jHDxvn5dmW0WHAH4dNTjLdUVfzaUJX836_wA.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 493205646,
     "type": "airstrike",
     "status": "confirmed",
