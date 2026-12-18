@@ -202230,5 +202230,37 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 493792541,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-18",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Naval Operation — Strait of Hormuz: Iranian Armed Forces NavyOil Tanker Fire",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 Iranian Armed Forces Navy:Oil Tanker Fire in the Eastern Strait of HormuzA tanker that violated regulations by concealing its location, disabling identification equipment, and ignoring warnings, entered a restricted area in the eastern Strait of Hormuz. As a result of striking a naval mine, the tanker caught fire and was unable to continue its journey.Transit in this strategic waterway must be carried out in accordance with the regulations issued by the Islamic Republic of Iran and in coord",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
