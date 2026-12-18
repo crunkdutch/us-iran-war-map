@@ -253217,6 +253217,105 @@
     "verified": false
   },
   {
+    "id": 1797575456277,
+    "type": "intercept",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-10",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "Foreign Minister Araghchi, and Bafel Jalal Talabani, the head of the Patriotic Union of Kurdistan of Iraq, met and held talks.📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/BBmHVntb42kerh-MqfcytdQ2ZqqLqn-NzTwjphmLgDtWHvhbNMH4aSMtnlSMG9_Q72tWb8YgeBSgNNb-vsVpq_sYPxtO9EEbxS_GuNiXXnGO8lZ1laKKCtkch2xNaxyRexbeSBY2Do0M57WKi1pNAZPeDGM_DpBMIT-QetQE-OSMxOnWVp7aBB0DQ9JOAcZUhoNicRASwYH0pgkxlBW3JwKuvO9vycM9-Of1YTGnO17nVtLwTLnrcfC5XpkAFKDCAkapKHuO-VKmzYrh52sgBEq8KmZpGP4cGWXr1ateA71a_uM5wixB_TyQADEz62ozDDqnDGWbVnt2uGJwsAZ5yw.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/Sk0-Fsb9BSz8TI-n86ftjxRQMcUNnQut-VUYmQaAQGQChf7uzNKuEA5gkQA__GQaHohwQFCiSrn6eYS_Xo1zSdC-h2yVTIBNvUSU3I0SeO0ph6QjFcd44J8d-dHBkr5-Zj0axYuJ8rEuXnUsqeqAqdBUCyyOhc5YTSTRm4CFdfAIQUk1TJAIwA7w3Vm6IRFAPDXlG7dAw4yjsA-rhWtvWcV46daqACieBrCdQM1q4xVUIzQR_LX_Dlt7_GTDH11s-3DTA88tOFLEeQptOgoucKFkkiNmKxd8QD_rRdUXn6nNw6pRCQfN8d7at7oTtWSVCbqafi3SY4K4gHmxABoj0g.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797575472610,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-10",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📡 Aref says Iran’s priority is national unity against threats to its territorial integrity📌 Tehran, IRNA – First Vice President Mohammad Reza Aref has highlighted national unity against threats to Iran’s territorial integrity, warning that any form of domestic polarization would distract from buil...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797575491968,
+    "type": "intercept",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-10",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📡 Araghchi meets Patriotic Union of Kurdistan leader in Iraq’s Sulaymaniyah📌 Tehran, IRNA – Foreign Minister Abbas Araghchi met with Patriotic Union of Kurdistan (PUK) leader Bafel Talabani in the Iraqi city of Sulaymaniyah on Thursday.Araghchi arrived in Sulaymaniyah on the third day of his visit...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797575443325,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-10",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔊 US-Israeli attacks on Iran’s cultural heritage an assault on shared history of humanity: Minister📌 London, IRNA – Minister of Cultural Heritage, Tourism and Handicrafts, Reza Salehi-Amiri, referring to the recent US-Israeli strikes on Iran’s historical and cultural sites, says the assaults not o...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797575500281,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-10",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔻 Iran, Tajikistan FMs discuss West Asia developments via phone📌 Tehran, IRNA — The foreign ministers of Tajikistan and Iran have held a telephone conversation to consult and exchange views on the latest developments in West Asia.Abbas Araghchi and his Tajikistani counterpart,&nbsp;Sirojiddin Muhr...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797575442380,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-10",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "💬 Martydom of Leader part of enemies’ agenda to deprive Iran of most efficient individuals: President📌 Tehran, IRNA — President Masoud Pezeshkian, referring to the US-Israeli assassination drive, including martyring the Leader of the Islamic Revolution, says targeting the nation’s human capital wa...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797025489942,
     "type": "airstrike",
     "location": "Iraq",
@@ -255281,6 +255380,58 @@
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "⏰ Ongoing Developments: December 17-18, 2026🇾🇪 Yemen• Saudi warplanes carried out three airstrikes targeting facilities belonging to the Yemeni Oil Company at Hodeidah Port.• A Yemeni drone attack targeted Riyadh, the Saudi capital.• Clashes continued around Jabal al-Arous, particularly in its nor...",
     "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797575446463,
+    "type": "drone",
+    "location": "Baghdad",
+    "coordinates": [
+      33.3152,
+      44.3661
+    ],
+    "date": "2026-12-17",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "— 🇮🇶/🇮🇶 NEW: Like in Lebanon, the U.S.-backed Iraqi government has also started cracking down on resistance factions backed by Iran, confiscating large amounts of weaponry, including drones, launchers, MANPADs, and IEDsThree warehouses full of equipment in the Baghdad area, likely belonging to K...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/YWKg1PyZrjMKavwimXKDPyI6gRHQv6qkiVwYXgAtjWkadnMj5BkaO4l9tKEIinI7kykYdKNNd36SycnhsBrypauxMp0BeyBgtrgsLupbr3GZOWWGwhssno8ZnA6aytBGENjB7EXi1NglFuIqPidAqpks9jL2Nu8CnyhmnEV8MJpMH5WAFkIjBvUgwRdy2Z1XXM4fNC-Eav-d_daJGlybYOhp_8ks8Kx4ZDBoWJt3BUo2i8TTlFdiHAPAEnV_rwV8Fog6SP0pWt0Hn_h7mjIwQNuhTGLEeFRMummXcIc1YnS7HZKAMy44dSDD4IwcPApwlBlP57eWvdjm635xecxTJA.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/gUuGlwC3RLtVuNJIxW3h3LSsOajIWL7SmxD2tlOlTaTx8CLnd0Tv298gg25CoflwWB-3d8aB3Y5QzgZXtUCSSCLuAsWLzp7zsn12WU-5II9MjlZwASOvlw3d4-dFpz6xOlQlSLmUFeyiU-AIVWLKQ393NwjOEkoWokjhLg8VU_wWYeNIvQXG5QojcGe2PLQARVbpJ-vXpVNHKJSOpA6zD6yFm3UIt6p5MBpPNRQkVfTNIU35qG1R-uWVFf58oAuVK9AhCJMbC9xK1iM8VoYD3A1k3yRCFKkegkMi1r5Yuj3f5O_sb__akfQoJIy1ByfPTg6EFIMvuorXv7LOKd43SQ.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/DNo0Wz-bUhGYQmtUNOIn2_nqab9iMWbLwLmcV3oZVmJ2JAro58J3L7eA1MIUwccAacZPilTgPP7pBuJ98aD_sxxSNAG4IVW7CMtRRgAXLKKjMw7LXkwxs0QZOcW49aaxmxHg1aTeF3MepouAWjwCBCmrYTlP1SeXCP4L-Y0e-b9qNiuQvaQA88wp5muKW7gIzSKCtVfIdAh_DNmMC6Maa_knVlPjJzzIhrLMlvqqERH134a7LzgQONMaC9yE2nImq2Oepum9pieSmAyxZJ9rDGF7kAaLCKBBUTTb8z1Tqs6_Wfb3ugfYOblAEtZJJoqctpK615O5CLsSE8mHhRywJg.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/nYDKt860mxqSbxQ4xK2GwL89bWi08AQP1LDabLvqGGtyahh3s8gTuF7ZRC8kKd8vnYm2c5SVBm00x3kLquTu_DSSxfagRbDOM346czlFWaeAxv5FUFC3UdbhV06nhZlQbTYh6QqzMqMrqqY86j1hUZVS6B9f0wHUniuKahjKeMnMef7DPc5-nmwNjl8Ku9wWjV3iKV3_TLlRg_k4sZsBYd1tlGcCvHcjpNSAFgWHITmqL_A8ZeXUnNbgYzsgyMDdF4kiLMPvS0gMcdUInjYuJaFHkAjuBeSnd0OS-d-ZgIQ8Xxb3kVubOB7YmuwgzhATSZxqd3PFZ1imjgkBtFz3Ww.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/ROg27HmKism_oP-VptdbbXgBVJAKPEtgKoYiED01UfhdTnKQ7rQGVxVB4yRJPbiifF5-_Rz1x1tsjSVboB7rg-AKLbeu8Utu5rWSuAMtBqCTLew3n4tShNmiVrSGMdHuWdrrQHInJMpAyVqtkBAv86mL2qBphlDtOhvWlyn9WisGlZAyqjBdjFrrxasUc2XCbEHEpOvgXIo2YOkiKt9JbYug29XlWaoEX3ZgF4ykqugoOuucjh46xLFW45sRQGlibwIsZqJT_91UJvvg480Is0powr5sfSjAq-CMepM5ILZwixAIX-_5y_3Th52Xzc7OFMdgK8QZZ2RCC4U9Y0S9ow.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/rNhzOxexquGcbwnz15mzvsLP8k7XW0IeZQwC_XeGpmLUeTJaQV2WOX-elgFPb4170ZVOBWI51NPrIc-uG19xjv7nI9sNpKzkTTTfQe0Hds7sx8YdiQItKvpTciY8-eA4AKYkC3vfXykmLiY_dduqH5XJELqKm8f-A-NBPOnzBD_MVWuxiDphloRkJxHEx1IBkHhUYDE8bE1QY4BsqR6M2D_3J5HVi2qrAxlUdoy7mvh11GsJuVsjukTGiEDgnlVkzPcsiS9NGSx-SNvFA0bM5aMQcctdMo2V5_fNbBzHqKj9jnVcY6fYz7-Gr6YCs2ncJVfk-G0LVAD3s6B9Em5Hig.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/VihxPADmHXxKzTs1nzr6QXwsG1ZMtDgMgsdWs6833jhdXbAKqn1rIKW7gxr4Pbg3Kj_PJsPwTfNOn4PT2zpBk5zedlOCy9CjXND3RvQhGkn12q4c6XmNjH7QCN4jxTWmlfRa3dNDwhcgYERFDUoUY1ShRDRHZEvmaroGzBVyEf4g7ju9GXtxjBuzXoazRJ3iNhzqMqmWqCdwWiM8xydwlccgkqRBlAGqNZH5QNGLKO35UbqOthgJAndx49xqR9UmHsohvMrZfdRemEueiyOeiRHJFV4STyrGI5leh1PF7TT3GJbOulydr6w9e_LeA3ibIK_PUkzTeO9qDXdh9kz30Q.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/Umro-v8Y6OBfuX-qBlgus2tF8u6Ew0QC4114GE8lDwzBrMhjqK3nD2E9mf7WXCuB-8kzTBI8UZYUqdCeoxmwamBrAGB8nzcL3l1YLw0LR_GJkTtit7tQBYJ_30YFyiNgce_h2NcYPhHVeITB16cs4MAquf8CeBs1NRerr1nVW9JF2PV90dkTuybmBq3m1hXpWCIHIL8PziUft5_z1j8nONoHbcQsaczOBu7W1nZnRXdXPKQ_f10TQ2STrCv3_NTMomsHkQ5-G-5FbVEGFgAxJKoXQvML4Fg72EiTOKDFIXEHwBqOFyP-noZozH8i79YyPqGrLTP9lMMJ929k9jBQ6g.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/DSSzqlPcufZPHVtxtydBVLboc6c1IUVY8TVnxnYX2aNq4BVzWfZ4mGajx5mhakuhP3mCC9BChdpE-RCRRdOMvvyiisYw0rniFAvdi_LYEFm_KrRnIh4xD6ljIAe--Xznr5-Bipgbm19nyWrXTfPXrlwoX_pc1vwnzi-qGOHL6J28pY53ZAaR6y64X7GwceqBvueXlYW44rMNYBJbxZ8xb6s1PNtm7m84y33InqcYFamhEIRTUAZJMh4yM-DM-TJCDY9AyTmVsgKQjGmyYOEJnU5xbzD8NyPJEHfnU0tRRSmSCZ06AqEZ5RGSp7h6OD7H-TUjczOBPfbW_iIWYM6JPQ.jpg",
+        "type": "photo"
+      }
+    ],
     "verified": false
   },
   {
