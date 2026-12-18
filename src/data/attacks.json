@@ -201746,5 +201746,85 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 493720625,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-17",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Airstrike — Strait of Hormuz: Explosion Fourth Noncompliant Tanker Strait Hormuz",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 Explosion of the Fourth Noncompliant Oil Tanker in the Strait of Hormuz; Serious Warning to Noncompliant Vessels:Public Relations Department of the Navy of the Islamic Revolutionary Guard Corps:🔹Over the past several hours, two noncompliant oil tankers in the area east of the Strait of Hormuz and north of Khasab Port suffered powerful explosions and caught fire after striking naval mines. Thus, since the beginning of today, the number of oil tankers that have been caught in explosions whil",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/957654cdd6.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/XeKzP7X5_c5u6t_l7RNTaSFMxmnRBnexVmUyteh_x5QYz4m5PP6lbSV5ZKGkr8ho3psMlOG-PjdY-3ujPtkVWMYASEVYjorvA4dbVeVxgXxBdwymjcAXLZmVtYSDJy1uK9P1Kmfws5D7qSOj4zeGwZ8pk9XAhymskk1Zg-my7ebfjjh4C23gX112pcn57Zn52Y0Z5nnMbkFG86raNpuKhQ3rHAohGCZI4cTd-UxJNKbyFK0Km_bhrSjciDj7L23mS_BQTmJFV05Px-OyNn9gMcpkTbVpeQdSURXThyT6odZR46ISPwh7aS9O89eLfipiCg0xfatC8aaGicRSuvAj4Q"
+      },
+      {
+        "url": "https://t.me/enemywatch/65629",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/XeKzP7X5_c5u6t_l7RNTaSFMxmnRBnexVmUyteh_x5QYz4m5PP6lbSV5ZKGkr8ho3psMlOG-PjdY-3ujPtkVWMYASEVYjorvA4dbVeVxgXxBdwymjcAXLZmVtYSDJy1uK9P1Kmfws5D7qSOj4zeGwZ8pk9XAhymskk1Zg-my7ebfjjh4C23gX112pcn57Zn52Y0Z5nnMbkFG86raNpuKhQ3rHAohGCZI4cTd-UxJNKbyFK0Km_bhrSjciDj7L23mS_BQTmJFV05Px-OyNn9gMcpkTbVpeQdSURXThyT6odZR46ISPwh7aS9O89eLfipiCg0xfatC8aaGicRSuvAj4Q"
+      }
+    ]
+  },
+  {
+    "id": 493726151,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-17",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Yemen: Saudi officer Rayan Mohammed AlYahya killed",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇸🇦 | Saudi officer Rayan bin Mohammed Al-Yahya was killed in an attack by AnsarAllah targeting a position along the Saudi-Yemeni border.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/DOifjRcx513I8RS4MfVpuPo4ZYyF1lwEs0g2bvDdNjEeLmxrkOdPQMCiW8fcKzpAkjmOYTBPufI_bv7_wsvNzNCM061eWPOmuw7RoW-GhcBqdRxz-rBDOkWpne-jDEawYFQLwBGMdWR-JHAnJneU84unVHw4e8KpAb6L_y6COpgX27hipHRTLWZIFi5pe40wZAjPip-Qrm2AbQ19eWAZO5QiucDATu5lRP0ew8GgakQMhqqrx2QCfwlQFLXq7yVFr83Inig5kJT2ANC98eI5CTEAsw9Wf0uk_Kf8sRedN1i349s9ltlYcZo2os1O7VJud7Y17_41uJEnbgvpCXK1KA.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
