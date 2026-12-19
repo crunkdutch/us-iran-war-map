@@ -247691,6 +247691,21 @@
     "verified": false
   },
   {
+    "id": 1797676558730,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-01",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonIssued by the Amal Movement as a comment on UN Resolution No. 2844, the following statement:“Lebanese people, particularly the people of the South, had awaited a UN resolution obliging the ‘Israeli’ occupation forces to withdraw from the territories they occupy, not a resolution that fulfill...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1796176464030,
     "type": "drone",
     "location": "Riyadh",
@@ -256041,6 +256056,21 @@
     "verified": false
   },
   {
+    "id": 1797676581940,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-17",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonMember of the Loyalty to the Resistance Bloc, MP Hussein Al-Hajj Hassan:– We will all take to the public sit-in square tomorrow, in defense of Lebanon, the Resistance, its popular support base, and the families of the martyrs, prisoners, and wounded, and in defense of freedom and independenc...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797589849304,
     "type": "airstrike",
     "location": "Tehran",
@@ -256183,6 +256213,41 @@
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "🔊 Education Minister offers condolences over death of four people in shooting📌 Tehran, IRNA — The Minister of Education has offered his condolences following the deaths of four members of the Zirkuh County educational community in an attack during Friday prayers in eastern Iran.In a message releas...",
     "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797676548722,
+    "type": "naval",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-18",
+    "source": "CENTCOM",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔻 Tehran protests US restrictions on Iranian shipping at IMO meeting📌 London, IRNA – Iran has protested “illegal” US measures targeting its shipping industry during a meeting of the International Maritime Organization (IMO), demanding an end to the naval blockade of Iranian ports and the misuse of...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797676518024,
+    "type": "airstrike",
+    "location": "Minab",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "date": "2026-12-18",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📄 Araghchi: We will never forgive nor forget US crime in Minab📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/ZEeA0GIFhzS3h1siM6o5ZYuI-IcwJlJSYDfMIRzQ2EP_FV9f0fqjTUij8tVuQgJXW8Hn27nlgRUNpQQNkqyuFIUUGvyXyKo0Tlx35RdZcvioGoFEAISypGpG1HKPYDBLq_O_5bNNkTq1l_AX71HkEve7xDOe1X0RNV7SBgpdcHVjoixBOVGO_OGyY01evovl6AP5hwEzk7CYjw7Gy-H7spRQGd-raqRrPbgm-G7JF_i9-SCt8VpvzVbXA8B1YhFjSL8O23-CimkV94_TlFwdVgQ555mlr2cnoDRT64zvNuI8fRA7k-8ZkfelKNBcAmZtDeVWnbHHB_vQ-gtt2bg5_A.jpg",
+        "type": "photo"
+      }
+    ],
     "verified": false
   },
   {

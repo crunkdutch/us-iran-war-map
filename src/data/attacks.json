@@ -202566,5 +202566,75 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 493847976,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-18",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Missile Strike — Jask, Hormozgan, Strait of Hormuz: IRGC Navy says noncompliant tankers exploded",
+    "location": "Jask, Hormozgan, Strait of Hormuz",
+    "coordinates": [
+      25.645,
+      57.7744
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 IRGC Navy says two non-compliant oil tankers exploded after striking mines in the Strait of Hormuz.One tanker was hit north of Ghanam Island and the other in the eastern area of the Strait of Hormuz. Both remain ablaze, according to the IRGC Navy. The IRGC Navy says the tankers were transiting unauthorised routes and warns that shipowners and captains who ignore its maritime notices face grave risks.Reports have also emerged of missile launches towards the sea from Lark Island and Jask in H",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://t.me/enemywatch/65683",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/aXI_WBk4dKgzJG890E3My97CiW5YltEwnO9aaTeYAPosiW4IrQVhSmztaXZnOCoB0SBTS2I-bgSrLZmSXPznsjR_yJfsWrTiu5tyIax0mw39ZmF-1heKkN1zAojJ38CVrub7e0JfeGDR5aPke9esVwxSNoiafJlJNrW0iHgLtrbrrz41lsi-1UdPWGJcnNLMXBfLPwSkCOEysbxTwPJbr27i1qnqJxnw4skAazqqLKW0x3L3-h-u-XHO7EDRTjb_Vke6zBIBTFPkXRV5pEnKqKdPvlcVbUwDnXvXNiS_Jic1ak8Zy64bXiRcuvD2mSCFa34elY8BrgAx6vr7aIbl0w"
+      }
+    ]
+  },
+  {
+    "id": 493853525,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-18",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Tehran, Strait of Hormuz: IRGC Navy sternly warns violating vessels",
+    "location": "Tehran, Strait of Hormuz",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 IRGC Navy sternly warns violating vessels in Strait of Hormuz📌 Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy stresses that shipowners and captains must understand that ignoring its warnings and choosing unauthorized routes will expose their vessels to serious and irreversible risks.In a statement on Saturday, the IRGC Navy said that two offending tankers had exploded and caught fire after hitting sea mines while navigating unauthorized routes through the Strait of Hormuz sin",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
