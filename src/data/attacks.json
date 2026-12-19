@@ -202946,5 +202946,106 @@
         "thumbnail": "https://cdn4.telesco.pe/file/FOcTHOQ3gJMOyMRr9oZ-KGcDHM4_DJ61OL99JgOXcm_G2W8HXVnaV4EwI6kqwI3LaywL_ExtBFr2p6d6rfnsU4lngmXBRdeAQFzq1IGhFplkIVwjLPmbfTXqigEbMEaHCAaUUbGmRkc1DeCaG2ogtrMBBdE3jSJzBZH6aDNe1XbaJjS4UZ7WOs1BAM1OFr0_DVaf75YNWUVXUqSmDnDF9DpNUeCYYeE7VJ0_DVJVe_JIwR_-6_8_flJ12Ofdl58mrHTepOzquQW_h1a861GiUPz0HJ-FGD4YV8r-E_JY36CeenXRHh8EH2sc9hZpn56a6_7WagscJgTQkd2-ZQCzPw"
       }
     ]
+  },
+  {
+    "id": 493909070,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-19",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Lebanon: Hezbollah Bloc Fayyad authorities have shifted",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇱🇧 Hezbollah Bloc MP Ali Fayyad:• The authorities have shifted from an approach aimed at addressing the issue of weapons to one focused on targeting and eradication.• Lebanon is passing through a difficult and decisive phase, the most dangerous since the end of the civil war.• The authorities have expanded their approach of targeting. The problem is no longer limited to the issue of weapons, for which the 27 November 2024 understanding established a framework for resolution. Instead, the autho",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493914630,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-19",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Saudi warplanes carried out 130 airstrikes over the past 24 hours, targeting civilian sites in the capital Sana’a and the governorates of Al-Jawf, Taiz, Saada, Lahij, Hajjah, and Al-Hudaydah.The strikes were conducted using F-15 and Typhoon aircraft that took off from the Khamis Mushait and Taif air bases. They left dozens of people martyred and wounded, most of them women and children.According to the statement, the tot",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/lYMysVkIZ9o5HAY5RwWUex0Gx38Xk9xwqRzwd2MW4hthbYExVMWLe80sDHHa09YDvlpbqVtI9Y3LGRSytPBO__16lmf_icEkL8swGaz6-J6igUOZpHOcvStEQJLDeXoBaprb2tLpAPeFoTAy7mhRFLKm7wWezUGn3VTvnhrmlmwMwJkIunRNwhVACi_1m-kn0aYTY-DnO6cFPjFVAjkMNcqM6eolmcXm-HEmBGYn0zQ3YulrZVoj5uMdQuKlXsLjcoZKGyl4EijheZGVcBsOVeENgiyFvIESo8nkULHcnm1MAM-qmLZX_WcQi9GqOiLY-YOhizrlbTLBQDEewkQ2cQ.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 493920191,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-19",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Tehran, Strait of Hormuz: IRGC says more violating vessels naval",
+    "location": "Tehran, Strait of Hormuz",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📡 IRGC says two more violating vessels hit naval mines in Strait of Hormuz📌 Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy says two more oil tankers have exploded while attempting to navigate unsafe and unauthorized routes through the Strait of Hormuz, bringing the total number of vessels involved in such incidents to four so far today.In a statement issued on Saturday evening, the IRGC Public Relations Office announced that two more vessels involved in what it described as ill",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
