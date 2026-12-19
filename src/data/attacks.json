@@ -202366,6 +202366,38 @@
     "media": []
   },
   {
+    "id": 493875731,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-17",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Lebanon, Israel: LebanonMember Loyalty Resistance Bloc Hassan Ezzeddine",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#LebanonMember of the Loyalty to the Resistance Bloc, MP Hassan Ezzeddine:– We are facing an authority that has raised the banner of surrender to foreign tutelage under various pretexts, plunging itself and the country into a political crisis and an internal arena on a powder keg.– All this authority wants is to target the Resistance approach, while some of its partners in the homeland align themselves with it, to the point that some of them may prefer the enemy over their fellow countrymen.– Th",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493753796,
     "type": "airstrike",
     "status": "confirmed",
@@ -202700,5 +202732,43 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 493870178,
+    "type": "rocket",
+    "status": "confirmed",
+    "date": "2026-12-19",
+    "time": "TBD",
+    "title": "Ansar Allah Rocket Attack — Yemen: Yemeni Ministry Interior Announces Apprehension Cell",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪| Yemeni Ministry of Interior Announces the Apprehension of a Spy Cell Working for Saudi Enemy Intelligence, Operated by Turki bin Qamsha:In the name of God, the Most Gracious, the Most Merciful.Allah Almighty says: {O you who believe&#33; If you help Allah, He will help you and plant your feet firm. But those who disbelieve, woe to them&#33; Allah has rejected their deeds.} (Surah Muhammad, 7-8)The Ministry of Interior, thanks to God's grace and guidance, reveals today a criminal spy cell, ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://t.me/enemywatch/65696",
+        "type": "video",
+        "thumbnail": "https://cdn5.telesco.pe/file/JXLZ91UpM6zxItuMMDNTg5Zxao4neR3HfYdEwEPTnC0z8Q744eq0scUUtuRpnkvG0_I6TeVqwL2-ejdAVbXtr9nb8iPuFwU5-y_KekSeBzEA5JBVe5zzJCQAO5KqNV-nc00weldPdt5TDRnLPLq6BZrci0w-zU56pwmA_uwGJicadAMHkZcb0zr7qyJg9D-7esK2GkcNntA3P7qShy7Zs9Zktx0L5oWUOeIdOD6g9K1pyGn9xIB_oVW6p_lPwRQWcjMH-8kGmhZ_SAQNvZNaftTRE814Y8uKlQ6pPBaid0bA5s3_tFmT9huB9AViPqp8jt5RdEzFUFtJ4FvkgdeGbg"
+      }
+    ]
   }
 ]
