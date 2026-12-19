@@ -256097,6 +256097,41 @@
     "verified": false
   },
   {
+    "id": 1797654913373,
+    "type": "missile",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-18",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — A second barrage of missiles has been launched toward violating ships in the Strait of Hormuz, following an earlier barrage just moments ago.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797654859356,
+    "type": "drone",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-18",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇶🇮🇷⚡️ — More images of weapons intended for Iranian-backed groups in Iraq, seized by Iraq's Counter-Terrorism Service (CTS). The seized weapons includes:• 19 Shahed-101 drones• 16 Shahed-107 drones• 70 Meraj-532 drones• 15 Hadid-110 drones• 4 Shahed-136 drones• 41 Saeqeh ATGMs• 2 surface-to-sur...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/NWeuN9mVon_UeDhtHDmo0Oa5FA6edh4UwaUsYZxwQLbKQSlkOii5RSlfDZeAN56hOvsnAljmv5HjcKSzZaBlxd29t8RpPuHKo35-Avjo3JMZUbtGEj_k-wyGx09u6br1jZq-kjI-VzTUoJvL6d4dJ--mBvZHJp6ZLnMytE7R68VqaHNbDd-9X_eO85k3o6jncY5B1HktC0sblStlvZCgPrQLsYJk8FbSmQqAtqrwaXO5_sWHsW_6WiRU6n7NtHNAS0E4oc2cOkPi_cJL8AKRShVIQ2a3-mDlF-89-R6Duxh6zViSTja5xgYJN3msZ6tbDmtXvhk1gaowsgPSolW2qg.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1797611591441,
     "type": "airstrike",
     "location": "Strait of Hormuz",

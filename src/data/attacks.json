@@ -202470,5 +202470,69 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 493831335,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-18",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Strait of Hormuz: Breaking second barrage missiles been launched",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — A second barrage of missiles has been launched toward violating ships in the Strait of Hormuz, following an earlier barrage just moments ago.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493836881,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-18",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Lebanon, Israel: HezbollahRegarding Security Council resolution situation sou...",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇱🇧 | Hezbollah:Regarding the UN Security Council resolution on the situation in southern Lebanon:The UN Security Council resolution issued today on the situation in southern Lebanon constitutes an extremely dangerous juncture in the course of international dealing with the \"israeli\" aggression against Lebanon, because it includes approaches that ignore the essence of the crisis: the continuation of the \"israeli\" occupation of parts of Lebanese territory and the continuation of \"israeli\" attack",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
