@@ -252767,6 +252767,10 @@
       {
         "url": "https://cdn4.telesco.pe/file/iYVVfn_MXb7oSyg-yYxXGKR4sLCYwoLDPhSYKQZJzsL-UDdS8LvnPUfDW9Yi-XuX07AemqXO7BCBKItBsXxqY8dIz7FhROEkuK-TW241HK063CV1SgdvC0HqTPzLBCGv_yOueWVXQ64j64HBVL5mXbFHln83AFltMiN5mrXkCZ4GGKqRxPwHBx524mOXb1h2PmNC5fp1znqaCfo99WwT2k-Uv3ifdb5adVtYts49POIctYNC5ILi8XNacX9WwOcKwK2PHZhTLiF6JIV8KTYN2fho6zStO36XhV_cqLFYfiNJDDCHN1S5L82cWDo6CkYA9yedu9Lv1Z-u63QIKyoyQg.jpg",
         "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/jIv4x6pJhqsLfdfrjPumlic1-SDLIx2oB6Ri5fdEvs83RK59ZraF1AfLb6tssW9isCSlLtCYbCneH09AhmtYmV813wzDpZY6IoIsrnRz6XWRXqJ1bXV0bvnnc1K4KxVmNJZI7Id8shs6oIiPg1hOcIvyb7mFGiRmszOMtekv1O3eT8uzsHhc0fh1n1NExOldYBUUgoF_nv4yH85mrkJL0WD2vxF7aNoP0KnNjRmYvmzhIbqKFpgQwcY1odxU-wc9rRGm1RSjmF824vM5w0ROvp9f3jLP_IuHLO26sCMfolWiSsm0OffS7PqXs38swiqwpDPiV6DkYXIybo0ds3W57Q.jpg",
+        "type": "photo"
       }
     ],
     "verified": false
@@ -256248,6 +256252,101 @@
         "type": "photo"
       }
     ],
+    "verified": false
+  },
+  {
+    "id": 1797683729292,
+    "type": "airstrike",
+    "location": "Baghdad",
+    "coordinates": [
+      33.3152,
+      44.3661
+    ],
+    "date": "2026-12-18",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 🇮🇶 | Breaking — Iran has ceased the export of all gas to Iraq, which is needed for Baghdad to generate a large chunk of its electricity.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797683767946,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-18",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇶 | The Victorious Islamic Resistance Movement Harakat al-Nujaba:We believe that the decision to dissolve and integrate the brigades of Kata’ib Hezbollah was made within the framework of external pressure and diktats, particularly those imposed by America and israel.The activities of American env...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797683803672,
+    "type": "airstrike",
+    "location": "Kuwait",
+    "coordinates": [
+      29.3,
+      47.7
+    ],
+    "date": "2026-12-18",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇰🇼 🇮🇷 | Kuwait's Ayatullah Hussein Al-Ma'touq from Iran's Qom al-Muqaddasah: In the name of Allah, the Most Gracious, the Most MercifulIn these circumstances in which the Ummah (nation) is experiencing an existential struggle between authentic Muhammadan Islam and the forces of global arrogance—...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/Kh_nfEoZxupnaarac3Qyyx38DXSALw22VgEUHe-bHjCd5aeTJ6GULQJGF7hO-jYsHjx09JrD7yf4KiwWIHzBm4PNeqBRD2AUHUvJpeQ9jrA8pezC_ilbfCEDwWeF6fy7yVNLKucr9kLWFKltC3dIlOVWzI4c-Cfu6FjKNhBdMtGiY_McwotPGHLkZZohvzA8PK7MzfagXV3bGo57ZINCJVwc7AI3h9R7cA31vX3Pg_MYtDKaJAqjo_ci1tEMZFtmcISVO110nrH3dfbwC0VAoT7axB5O2xSrGH069KzMpSA3w6rQG9ngaxLm3jaaLztZTCxVjA049frtthqFqYTh3Q.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797683732562,
+    "type": "missile",
+    "location": "Jask",
+    "coordinates": [
+      25.645,
+      57.7744
+    ],
+    "date": "2026-12-18",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "⏰ Ongoing Developments: December 18-19, 2026🇾🇪 Yemen• A Saudi airstrike targeted a home in Al-Matali village, Al-Aqroud subdistrict, Al-Misrakh District, Taiz Governorate, killing a boy and a girl and injuring a woman and another girl.• A woman was injured by mortar shrapnel after Saudi-backed for...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797683770800,
+    "type": "drone",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "date": "2026-12-18",
+    "source": "IDF",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "+🇸🇦 Saudi Arabia• The Saudi-led coalition announced that an electrical load-distribution station in Al-Madaya, Jizan Region, had been attacked by Yemen.• Explosions were also heard in Najran.🇵🇸 Palestine• An Israeli airstrike targeted a house in Al-Maghazi refugee camp in central Gaza.• The mart...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797683748392,
+    "type": "missile",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-18",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📄 Baqaei says US must answer for soldier’s suicide after war against Iran📌 Tehran, IRNA — Foreign Ministry spokesperson Esmaeil Baqaei has called on the US government to answer for the suicide of American soldiers who suffered psychological trauma and guilt over their participation in the US-Israe...",
+    "media": [],
     "verified": false
   },
   {
