@@ -200087,6 +200087,38 @@
     "media": []
   },
   {
+    "id": 494037203,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": "TBD",
+    "title": "Unknown Interception — Lebanon: LebanonHead Loyalty Resistance Bloc Mohammad Raad",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#LebanonHead of the Loyalty to the Resistance Bloc, MP Mohammad Raad, in a message to those defending their very existence:– You have entered the second ten-day period of your peaceful protest movement against an authority that sheds the blood of your children, squanders your homeland’s sovereignty, hands over your human and national rights to the enemy, threatens your security and stability, and shows contempt for your dignity.– The authorities have turned a deaf ear to your voices and declared",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493205646,
     "type": "airstrike",
     "status": "confirmed",
@@ -201194,6 +201226,43 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494026040,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-13",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Hodeidah, Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Hodeidah, Yemen",
+    "coordinates": [
+      14.7979,
+      42.9545
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:During the past 24 hours, Saudi warplanes launched 174 airstrikes and missiles targeting civilian objects in the capital, Sana'a, and the provinces of Al-Jawf, Al-Bayda, Al-Hodeidah, Taiz, Hajjah, Raymah, Sa'ada, Marib, and Amran, using F-15 and Typhoon aircraft that took off from the Khamis Mushait and Taif bases, as well as missile aggression from Najran, leaving dozens of martyrs and wounded, including women and child",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/uMAmQl394lX08xpdU-9AIZDCTheKQfHp6zSmexEzifVwA1jumHMgjdhiuP0m_Ly5WpguKY6sgAq3vkbqpmDUo-cKvuumOM2Akm3ZVcDRoNuoGqjtMHR6yecX5QjSvjzsL_WDawdQ61D7-E-wgri5hy_KWGC6Fpg29D5XrUT1-5KcoDw4fQ8rNcz_horWYP8HYGiPsuf-DadIpGbc804vxeLOfTjnpeX9as_4oAqg5nAs3ElBMGrWqYydA7l3Ns8gX9QDJZa1Jq1CqOo25J5ItC2GpVq3eXm8Dt9Hb1PIV5T0qQeSukgJAQSw1O-L5qwPOEKUXvPg97H36lILT4ofBA.jpg",
+        "type": "photo"
+      }
+    ]
   },
   {
     "id": 493352661,
@@ -203545,6 +203614,55 @@
     "media": []
   },
   {
+    "id": 494031621,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-19",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Jeddah, Red Sea, Yemen: Yemeni Armed Forces Declare Jeddah Port",
+    "location": "Jeddah, Red Sea, Yemen",
+    "coordinates": [
+      21.5433,
+      39.1728
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 | Yemeni Armed Forces Declare Jeddah Port and All Saudi Ports on the Red Sea Coast as Targets:The Armed Forces announce that Jeddah Port and all Saudi enemy ports along the Red Sea coast will be targets of our forces in response to the Saudi enemy’s targeting of Ras Isa Port.We warn all employees, workers, and those present near these ports to evacuate immediately and move away from them. We also call on all shipping companies to immediately withdraw their vessels from these ports.🔻@enemyw",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/Z6o6CHCO5JWrpPf9nRe0bsq4pZTPw9O9Rg69hJvtdU-_UG7-6GRLBwXoj9vIly9RNYYdV8iqhz-jv--CuT0nD_AVeEq5tIA9Cd01X5gmM2U_8hOVfNsuIjiX7FMx0VnbXJJFMvv0xo76_c5-HJ6wfUJsJMEAnYXtyY8rY3FlvpCi3tHYBg1xfQ4O7Eh2GxcV3ZEYOWePCXsmvNJ2jVTku4L6lb9k0DR7AtbnVUGwZ3kGMeI1b39OdQlKs2bh9HS19718biK_eJLriY8eeOVaxFJgIQuFENXVLHgA1V-XJq-EjeExCHj-C27fZ2WwOf1tn-uiqFgqH5WOxxHQc2TcCg.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/gIcrMH2O-C0mYr2oZI3NnUFgsUDdvbbgszWXlwIOCraly41Vyth9Zhq5pb4UGu29xqvWbYxPuw6P165izGDyCOMtedKJlYY-7qP2HCenSgxihhhw8XL48DED7GCMh7zEMkVY0N5NwkeEaeuA9AfSEtOM0zjFp3I6PiHCK-n0azp-vFaIYqaXuzuhApeVnUeAW9_ddSNlqnWc4zsvtA-PrF8lAUboN8u9LUtJuy5pMvXsuXrTLpGrPM1Qgt-SBQCCrEFfwOt1vikY3wmIVlPW28RWRCJf4DIvVOIZxsl023hlZoleiCs6lPUGhskAFf2WFcUUc4AetArY54XROlOKGA.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/dsZOXYHNMwQ8d-3lWOYpMnk7I2FeCSMWqEejoBvIDSLLCQ8Z6NNWDwZ8KJeOONv8zYz4gs-d89BDo_DtZw0PCBHaKeLMH65L0ZZufi9Yd5WQq1I1qDMjlyDSvmxngAqNSWq5RfeUCyyT0O60ciA4HeAe9Hvp8zszzl3oyFJDqyo6M_PKmmevyBRptO5AVqA57tVG09yeXoqoVNQwczL4jcH2amHg_nUuMGv5E2J7oKUVXOLWgg92pmqQq7FlSsqenAXTzAvQmycDyBeJDb3FfkE7Ig7TWBdh3vG6dEAlDW5VyGA2lxX70fX1Alm8iMeYjJJyg7OMs4wdysgIoIkzOA.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/ae8Ek8g1DfaFY7giLHD-7oCbGqsJv5OGPQLn0ARGUCabMyh4ESP_WIX1pZBXkTURkgErIcvq9KZe-PYgmqViIRJOsmMkzor-_8-XAp-Klao92tEZnjD4SfjtXM4juh8TUIvUUhcXtg8gSkFNTs7Fd8XYpbRZNVMOWg-e0BemcVEjkJ6NaFAdp2H-lgImADRo5GygR3Xhj_Z2QNrQ8IO63ya4wzAy-yMWt_pQ7zUVFmSZuI8NaK59nW_ymZIs1SIYxlM4oJ5XuFiseH1xca0qy_PPU5AeUBpyoO2s_trkA0D8UrF2k2I79SvrTLFFqTzOnVv4pv-NN8x6qMlsePzMvA.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 493998150,
     "type": "intercept",
     "status": "confirmed",
@@ -203638,7 +203756,12 @@
     "description": "– Blood was shed for the liberation of the South, which is a trust entrusted to us by Sayyed Musa Al-Sadr, who carried its cause to all international forums. It was for this purpose that he established the Amal Movement.– It is also a trust entrusted to us by the martyr Sayyed Hassan Nasrallah, through everything he gave, built, and established in the way of honorable Resistance work.– The Resistance liberated Lebanon in 2000, defeated “Israel” in 2006, and deterred it for 17 years. We should no",
     "satelliteImage": null,
     "videoUrl": null,
-    "media": []
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/JHpGCufuSn2bQZLuczoujSi77-LSTS8l9NVP44UKHUfzj6itOVMzEBXVepR1PZ_NnZgHfdEnWwQH-0Xd9L9i5jwD-zbi5iEEPPzTI8T3mgQd4RKH9nd6scIMxCAxl7uVBefpzY3y9sTgmVyAlBt40skJK800juNjviqd90Rnum4IQWbEUYOuLhe-_yhlI-v2FSyeu4ytthDhfREppZWEQ87P-EcEywEVNTO_b_90YjIxE0jefVD4abo5zbSvuugQaB5I3vKYsm9P5DyTmTr9EupeRSgRylAb0LO1JL6xsuaUZitUo7Dw_VjMSgZa9HxIZne9kVctR_tX-gFEPkLivQ.jpg",
+        "type": "photo"
+      }
+    ]
   },
   {
     "id": 494020460,
@@ -203670,6 +203793,11 @@
     "description": "#LebanonMember of the Loyalty to the Resistance Bloc, MP Ihab Hamadeh:– The enemy is not targeting one segment of the Lebanese people; it is targeting everyone. Today, the people have made their position clear: the equation of the Army, the People, and the Resistance.– The people, in all their diversity, have made their position clear in Beirut, the capital of the Resistance, addressing U.S. Ambassador Michel Issa with one message: “Leave&#33;”#In_Defense_of_Our_Existence#Military_Media",
     "satelliteImage": null,
     "videoUrl": null,
-    "media": []
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/oitgy-HlgRv8nluw2knubs7XRKxxSXpX9ziC_4gCSfIr1jd73roAjPJ3ya8tkNMIwm3YgpttqosQXHfyufJYk3X38-VkvQ35vVZF0ZnKqpA4huFCQ0SKGmgm39EDTJAnFkPjxvUkjF7jo_PBDWxzHDMPG8CYaeOqFhgkEaWL6ujpYCquOfgvxZr75C_qsDmF9y74-_M6sn6hvuz-x7DtBvLOMWgh30L904Vb9CshiTLGYKFOsePpAN_NKKnA5pSejjZc6Q-BbWamR7N86c62cD8W5Z5Jny9NO8tSlDWEwJsma7rsz-GPUkgP02dEhYgg-HmTMjvrjnqrlVpLcnU63g.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
