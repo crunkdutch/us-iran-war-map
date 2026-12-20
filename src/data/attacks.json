@@ -203255,5 +203255,42 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 493959146,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-19",
+    "time": "TBD",
+    "title": "Ansar Allah Drone Strike — Jeddah, Yemen, Saudi Arabia: According Arabiya news sources reported that",
+    "location": "Jeddah, Yemen, Saudi Arabia",
+    "coordinates": [
+      21.5433,
+      39.1728
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "According to Al Arabiya, news sources reported that Yemen's armed forces struck a gas storage company in Jeddah, Saudi Arabia, with a drone.📲 @Irna_en",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/v9iU4DGsES-aehYZSjtrkhlChyqTJa_f8hyWCoFVTYKHoMUynJ0fDyUy2oS0MRilmkecz5a3QZVyEornv5r8BmwjVsF-pvsJLmBHXv15TdogR_xSZsTA2SvalHQ-ee6j9yzjx-OSxDAKtNtgs-BXYjWN2-pPA7uH4VlX6jWS_ibTOBbuEJ0iQ7e4h4MYJtvKKYIab8GuyLA0OkAexrUd85hzpXtQNb5GgNlvHQHQaU8rOXW6t7snC9fUHzgbPT4uMx8RWUNKJzSBCTmuYLd9Cisi9LnKMoTE5XqCudzU3RDN7aYZYbizSfZsWR9qDFZG0CDahb2QdYYf70k2CXCBSQ.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
