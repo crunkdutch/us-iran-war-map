@@ -13080,6 +13080,49 @@
     "media": []
   },
   {
+    "id": 494003726,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-03-19",
+    "time": "TBD",
+    "title": "IDF/Israel Missile Strike — Asaluyeh, Israel: Minister Hamid Bovard premiered video showing",
+    "location": "Asaluyeh, Israel",
+    "coordinates": [
+      27.4761,
+      52.6075
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "New Oil Minister Hamid Bovard premiered video showing the US-Israeli assault on Asaluyeh's gas and refining facilities on March 19, 2026.In that assault, 28 missiles struck four phases of the Asaluyeh gas and refining complex in just three minutes, wiping out 230 million cubic meters of Iran's gas production capacity.Nine months on, thanks to the efforts of oil industry workers, 156 million cubic meters of the lost gas capacity has been restored to the production and distribution network.📲 @Irn",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/c037ebc97b.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/YZff4If4LJYaAKexXWqj3ftRz-Mb8hx40Q7fYlP28CQqEOY11rZJ6ZuNUFGAoYUCaTvNaPgimow0rmi8dDMsf1ReU74XYLTRG-U71WIkuahzIYMCWiUa77QnORT_4tbtCmHp_yyqB4guZUNCMfcA-gidsOI8vz_U6VcH4SD0JgyaxoJc5rl3errFPDSCuI5uhjS3LPDp3oO-FE6eJHbs6bmW4hh8IAcWMSZOGAVNRKlLNMC3n_bvChdvqt9qNlhXyMx25rxw01G5ikOTLUtZp_oVKdA8LcgS4U1hAlxz2w5nz8KS95a2b3TKAtsFyKgwQT2KNWqT2rJxIeZwvURwbA"
+      },
+      {
+        "url": "https://t.me/Irna_en/43410",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/YZff4If4LJYaAKexXWqj3ftRz-Mb8hx40Q7fYlP28CQqEOY11rZJ6ZuNUFGAoYUCaTvNaPgimow0rmi8dDMsf1ReU74XYLTRG-U71WIkuahzIYMCWiUa77QnORT_4tbtCmHp_yyqB4guZUNCMfcA-gidsOI8vz_U6VcH4SD0JgyaxoJc5rl3errFPDSCuI5uhjS3LPDp3oO-FE6eJHbs6bmW4hh8IAcWMSZOGAVNRKlLNMC3n_bvChdvqt9qNlhXyMx25rxw01G5ikOTLUtZp_oVKdA8LcgS4U1hAlxz2w5nz8KS95a2b3TKAtsFyKgwQT2KNWqT2rJxIeZwvURwbA"
+      }
+    ]
+  },
+  {
     "id": 135983,
     "type": "airstrike",
     "status": "confirmed",
@@ -201121,6 +201164,38 @@
     ]
   },
   {
+    "id": 493992575,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-13",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Bahrain, Israel: Clerics gather together express support Bahraini",
+    "location": "Bahrain, Israel",
+    "coordinates": [
+      26,
+      50.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 Clerics gather together in Qom to express support for Bahraini scholars📌 Qom, IRNA — A large number of clerics studying in Qom have gathered together to express solidarity with Bahraini scholars and condemn the Bahraini authorities’ actions against them.The gathering was held on Sunday, with the participation of seminary officials, teachers, and students.​Participants condemned the continued detention of prominent religious and political figures in Bahrain and the imposition of life sentence",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493352661,
     "type": "drone",
     "status": "confirmed",
@@ -203396,6 +203471,203 @@
       "other": 0
     },
     "description": "🇮🇷| Fars says the Nissan vehicle in the Amirabad area of Safadasht, exploded due to CNG tank, and the “fire spread to a white Samand car,” which killed a manager & his driver of a knowledge-based company.Fars does not mention anything related to them being scientists or the incident being an attack, but says the investigation continues. @FotrosResistanee",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493981428,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-19",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Beirut: Estimated Crowd Size Downtown Beirut Today",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 7
+    },
+    "description": "Estimated Crowd Size in Downtown Beirut Today in support of the Resistance.-Prepared by Hussein RizkA crowd-density assessment covering Beirut's Martyrs' Square, Riad Al-Solh Square, surrounding streets, the Ring Bridge, Beshara El-Khoury, the Fire Brigade area, Beirut Waterfront, and Biel.Using an estimated occupied area of 300,000 m² and the Jacobs crowd-estimation methodology:●Low estimate: 600,000 people (2 people/m²).● Mid-range estimate: 750,000 people (2.5 people/m²).● High estimate: 900,",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/oitgy-HlgRv8nluw2knubs7XRKxxSXpX9ziC_4gCSfIr1jd73roAjPJ3ya8tkNMIwm3YgpttqosQXHfyufJYk3X38-VkvQ35vVZF0ZnKqpA4huFCQ0SKGmgm39EDTJAnFkPjxvUkjF7jo_PBDWxzHDMPG8CYaeOqFhgkEaWL6ujpYCquOfgvxZr75C_qsDmF9y74-_M6sn6hvuz-x7DtBvLOMWgh30L904Vb9CshiTLGYKFOsePpAN_NKKnA5pSejjZc6Q-BbWamR7N86c62cD8W5Z5Jny9NO8tSlDWEwJsma7rsz-GPUkgP02dEhYgg-HmTMjvrjnqrlVpLcnU63g.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 493987001,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-19",
+    "time": "TBD",
+    "title": "Unknown Drone Strike — Iraq: Breaking tankers have been attacked drones",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — Two oil tankers have been attacked by drones near Iraq's Basra port, with one vessel catching fire and the other sustaining damage. 🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493998150,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-20",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Interception — Tehran, Fars, Persian Gulf: Irans response threats will strong decisive",
+    "location": "Tehran, Fars, Persian Gulf, Oman, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔊 Iran’s response to threats will be strong, decisive and victorious: IRGC commander📌 Tehran, IRNA – Major General Mostafa Izadi, deputy chief of the Islamic Revolution Guards Corps (IRGC), has said that Iran’s response to any threats by its enemies will be “strong, decisive and victorious.”Izadi made the remarks on Sunday on the sidelines of the first Salman Farsi Basij Festival, while speaking to reporters about the possibility of a new US attack on Iran.​He said the enemy is facing challeng",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494009303,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-20",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Tehran, Taba: killed vehicle explosion west Tehran Tehran",
+    "location": "Tehran, Taba",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 Two killed in vehicle explosion west of Tehran📌 Tehran, IRNA – The head of the Justice Department in Tehran Province, Nasser Atabati, says two people were killed in a vehicle explosion in Safadasht, Malard, adding that a judicial investigation has been ordered into the incident.Atabati said on Sunday that two people were killed in a vehicle explosion in Safadasht, Malard, west of Tehran, adding that a judicial order has been issued to investigate the incident.​He added that specialized techn",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494014881,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-20",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Lebanon, Israel: Blood shed liberation South which trust",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "– Blood was shed for the liberation of the South, which is a trust entrusted to us by Sayyed Musa Al-Sadr, who carried its cause to all international forums. It was for this purpose that he established the Amal Movement.– It is also a trust entrusted to us by the martyr Sayyed Hassan Nasrallah, through everything he gave, built, and established in the way of honorable Resistance work.– The Resistance liberated Lebanon in 2000, defeated “Israel” in 2006, and deterred it for 17 years. We should no",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494020460,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-20",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Beirut, Lebanon: LebanonMember Loyalty Resistance Bloc Ihab Hamadeh",
+    "location": "Beirut, Lebanon",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#LebanonMember of the Loyalty to the Resistance Bloc, MP Ihab Hamadeh:– The enemy is not targeting one segment of the Lebanese people; it is targeting everyone. Today, the people have made their position clear: the equation of the Army, the People, and the Resistance.– The people, in all their diversity, have made their position clear in Beirut, the capital of the Resistance, addressing U.S. Ambassador Michel Issa with one message: “Leave&#33;”#In_Defense_of_Our_Existence#Military_Media",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []

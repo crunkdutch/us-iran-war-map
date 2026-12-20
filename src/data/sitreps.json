@@ -13655,6 +13655,32 @@
     "verified": false
   },
   {
+    "id": 1797777608659,
+    "type": "missile",
+    "location": "Asaluyeh",
+    "coordinates": [
+      27.4761,
+      52.6075
+    ],
+    "date": "2026-03-19",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "New Oil Minister Hamid Bovard premiered video showing the US-Israeli assault on Asaluyeh's gas and refining facilities on March 19, 2026.In that assault, 28 missiles struck four phases of the Asaluyeh gas and refining complex in just three minutes, wiping out 230 million cubic meters of Iran's gas p...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/c037ebc97b.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/YZff4If4LJYaAKexXWqj3ftRz-Mb8hx40Q7fYlP28CQqEOY11rZJ6ZuNUFGAoYUCaTvNaPgimow0rmi8dDMsf1ReU74XYLTRG-U71WIkuahzIYMCWiUa77QnORT_4tbtCmHp_yyqB4guZUNCMfcA-gidsOI8vz_U6VcH4SD0JgyaxoJc5rl3errFPDSCuI5uhjS3LPDp3oO-FE6eJHbs6bmW4hh8IAcWMSZOGAVNRKlLNMC3n_bvChdvqt9qNlhXyMx25rxw01G5ikOTLUtZp_oVKdA8LcgS4U1hAlxz2w5nz8KS95a2b3TKAtsFyKgwQT2KNWqT2rJxIeZwvURwbA"
+      },
+      {
+        "url": "https://t.me/Irna_en/43410",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/YZff4If4LJYaAKexXWqj3ftRz-Mb8hx40Q7fYlP28CQqEOY11rZJ6ZuNUFGAoYUCaTvNaPgimow0rmi8dDMsf1ReU74XYLTRG-U71WIkuahzIYMCWiUa77QnORT_4tbtCmHp_yyqB4guZUNCMfcA-gidsOI8vz_U6VcH4SD0JgyaxoJc5rl3errFPDSCuI5uhjS3LPDp3oO-FE6eJHbs6bmW4hh8IAcWMSZOGAVNRKlLNMC3n_bvChdvqt9qNlhXyMx25rxw01G5ikOTLUtZp_oVKdA8LcgS4U1hAlxz2w5nz8KS95a2b3TKAtsFyKgwQT2KNWqT2rJxIeZwvURwbA"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1784999963843,
     "type": "missile",
     "location": "Tel Aviv",
@@ -255081,6 +255107,21 @@
     "verified": false
   },
   {
+    "id": 1797777590651,
+    "type": "intercept",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-13",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📡 Martyred leader was a staunch defender of Iran’s independence: Veteran politician📌 Tehran, IRNA – Gholam-Ali Haddad-Adel, a member of the Supreme Council of Cultural Revolution, says the martyred Leader viewed defending Iran as equivalent to defending Islam, stressing that he had been a staunch ...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797262497960,
     "type": "drone",
     "location": "Yemen",
@@ -257512,6 +257553,41 @@
     "verified": false
   },
   {
+    "id": 1797777617664,
+    "type": "airstrike",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "date": "2026-12-19",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "Estimated Crowd Size in Downtown Beirut Today in support of the Resistance.-Prepared by Hussein RizkA crowd-density assessment covering Beirut's Martyrs' Square, Riad Al-Solh Square, surrounding streets, the Ring Bridge, Beshara El-Khoury, the Fire Brigade area, Beirut Waterfront, and Biel.Using an ...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/oitgy-HlgRv8nluw2knubs7XRKxxSXpX9ziC_4gCSfIr1jd73roAjPJ3ya8tkNMIwm3YgpttqosQXHfyufJYk3X38-VkvQ35vVZF0ZnKqpA4huFCQ0SKGmgm39EDTJAnFkPjxvUkjF7jo_PBDWxzHDMPG8CYaeOqFhgkEaWL6ujpYCquOfgvxZr75C_qsDmF9y74-_M6sn6hvuz-x7DtBvLOMWgh30L904Vb9CshiTLGYKFOsePpAN_NKKnA5pSejjZc6Q-BbWamR7N86c62cD8W5Z5Jny9NO8tSlDWEwJsma7rsz-GPUkgP02dEhYgg-HmTMjvrjnqrlVpLcnU63g.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797777625606,
+    "type": "drone",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-19",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — Two oil tankers have been attacked by drones near Iraq's Basra port, with one vessel catching fire and the other sustaining damage. 🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797770398772,
     "type": "airstrike",
     "location": "Golestan",
@@ -257565,6 +257641,126 @@
         "type": "photo"
       }
     ],
+    "verified": false
+  },
+  {
+    "id": 1797777576458,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-20",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "💬 Ghalibaf encourages youth to seek knowledge, use science to make Iran stronger📌 Tehran, IRNA – Parliament Speaker Mohammad-Bagher Ghalibaf, highlighting Iran's progress across various sectors, has underscored the importance of science and knowledge as essential foundations for building a stronge...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797777587923,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-20",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🎙 Two killed in vehicle explosion west of Tehran📌 Tehran, IRNA – The head of the Justice Department in Tehran Province, Nasser Atabati, says two people were killed in a vehicle explosion in Safadasht, Malard, adding that a judicial investigation has been ordered into the incident.Atabati said on S...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797777669005,
+    "type": "intercept",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "date": "2026-12-20",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonHighlights of the Address by His Eminence Sheikh Naim Qassem (may Allah preserve him), Secretary-General of Hezbollah, at the Major Public Gathering and Sit-In in Defense of Our Existence– On the twentieth day of the popular movement in defense of our existence, I salute this massive gatheri...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797777667474,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-20",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "– Blood was shed for the liberation of the South, which is a trust entrusted to us by Sayyed Musa Al-Sadr, who carried its cause to all international forums. It was for this purpose that he established the Amal Movement.– It is also a trust entrusted to us by the martyr Sayyed Hassan Nasrallah, thro...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797777644464,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-20",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "– More than half of the Lebanese people want this Resistance. The authorities have committed three grave errors: they staged a coup against the National Pact and coexistence; they relinquished sovereignty when the “negotiating delegation” directly signed the agreement with America and “Israel,” ther...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797777646484,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-20",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonMember of the Loyalty to the Resistance Bloc, Hassan Ezzeddine:– The enemy has failed to achieve its objectives on the battlefield, and the authorities cannot achieve politically what the enemy failed to accomplish.– The popular crowds gathered near the Grand Serail are sending a message to ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797777628715,
+    "type": "airstrike",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "date": "2026-12-20",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonMember of the Loyalty to the Resistance Bloc, MP Ihab Hamadeh:– The enemy is not targeting one segment of the Lebanese people; it is targeting everyone. Today, the people have made their position clear: the equation of the Army, the People, and the Resistance.– The people, in all their diver...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797777660461,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-20",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonMember of the Loyalty to the Resistance Bloc, MP Ihab Hamadeh:– I firmly believe that Sheikh Naim based his address today on the Constitution, the system, and the National Pact, and demonstrated how the authorities have violated the Constitution, while the President of the Republic had preem...",
+    "media": [],
     "verified": false
   },
   {
