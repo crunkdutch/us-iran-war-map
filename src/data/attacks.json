@@ -200784,6 +200784,81 @@
     ]
   },
   {
+    "id": 493970285,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-12",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Lebanon, Israel: LebanonFormer Minister Mustafa Bayram during Loyalty",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#LebanonFormer Minister Mustafa Bayram, during the “Loyalty to Those Who Sacrificed Their Blood” march:– The Resistance forged dignity and honor and liberated Lebanon in 2000.– You killed Sayyed Hassan Nasrallah, and now we have all become Sayyed Nasrallah.– We exercised patience for 15 months, while the authorities did not file a single complaint against “Israel”.– There can be no state without dignity and strength. They have relinquished our rights and failed to honor the martyrs.– The will of",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 493975856,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-12",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Tel Aviv, Israel: Enemy_MediaIsraeli media Netanyahu supporters attack vehicle",
+    "location": "Tel Aviv, Israel",
+    "coordinates": [
+      32.0853,
+      34.7818
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_Media\"Israeli\" media: Netanyahu supporters attack a vehicle on the Ayalon Highway in Tel Aviv.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/dbe1214634.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/OilKpYoqNhiSsSncpTouru8UR2m-clMLgvh0NMF-Jsl9HQDhh0susrcvg5IG6yBEEluAuhZIdYllo6LHmhD-FftVOf3aeNe-U6tx0-uK6W8KVKfMH-kShV8vi2n97pB9RN6V3S7fkbWSRZKx-PUVRhQBaCmofIyaDYlMI1rxVgwhN3wEKXWGntIfhbNxNCkLk1fC00yrEergswhhjP8F5dwLms7XpswAWu_CvYGRjusCHUiH4oqyFYoAulSMDDyORfhVJXPPLoT87UOscQ1y8TwLbtoCaSp_HPbYdoujmjcbxWX2xIt4i_5xN6KWtvEGPgboKcGnE5PDRYIJLFin3Q"
+      },
+      {
+        "url": "https://t.me/mmirlb/41647",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/OilKpYoqNhiSsSncpTouru8UR2m-clMLgvh0NMF-Jsl9HQDhh0susrcvg5IG6yBEEluAuhZIdYllo6LHmhD-FftVOf3aeNe-U6tx0-uK6W8KVKfMH-kShV8vi2n97pB9RN6V3S7fkbWSRZKx-PUVRhQBaCmofIyaDYlMI1rxVgwhN3wEKXWGntIfhbNxNCkLk1fC00yrEergswhhjP8F5dwLms7XpswAWu_CvYGRjusCHUiH4oqyFYoAulSMDDyORfhVJXPPLoT87UOscQ1y8TwLbtoCaSp_HPbYdoujmjcbxWX2xIt4i_5xN6KWtvEGPgboKcGnE5PDRYIJLFin3Q"
+      }
+    ]
+  },
+  {
     "id": 493298126,
     "type": "naval",
     "status": "confirmed",
@@ -203292,5 +203367,37 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 493964715,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-19",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Fars: Fars says Nissan vehicle Amirabad area",
+    "location": "Fars",
+    "coordinates": [
+      29.6,
+      53
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷| Fars says the Nissan vehicle in the Amirabad area of Safadasht, exploded due to CNG tank, and the “fire spread to a white Samand car,” which killed a manager & his driver of a knowledge-based company.Fars does not mention anything related to them being scientists or the incident being an attack, but says the investigation continues. @FotrosResistanee",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
