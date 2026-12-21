@@ -204002,5 +204002,37 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494076305,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-21",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Riyadh, Jeddah, Gaza City: Ongoing Developments December 2026 Yemen AnsarAllah",
+    "location": "Riyadh, Jeddah, Gaza City, Strait of Hormuz, Lebanon, Yemen, Saudi Arabia, Israel",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⏰ Ongoing Developments: December 21, 2026🇾🇪 Yemen• AnsarAllah announced three military operations against Saudi Arabia in response to Saudi strikes on Ras Isa Marine Terminal. The announced targets included GASCO LPG infrastructure, reportedly in Bahrah, Jeddah Islamic Port, Jazan Port and Pumping Station No. 5 of the East-West Crude Oil Pipeline near Dhurma, west of Riyadh. AnsarAllah reported fires at the GASCO facility and Jeddah Islamic Port, and damage to Jazan Port.• The villages of Al-S",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]

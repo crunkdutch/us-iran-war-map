@@ -254453,6 +254453,10 @@
       {
         "url": "https://cdn5.telesco.pe/file/HlycNC6D-s9kqtvRtUDXOBz2J2s08r4dlYgs-oxhRfYjXM0Dl-5zc18RL1CknBcPZ8RGmgnu6uOIacexBWlyhRzJ3XCiPmJPEvwLrp9uqyWXaoIMF0u-qOOPaSXzlVRpd_MvsjWhr0Tqsyuti2orLFMxtjcbhI45hCg3Xae3r_ElpCLmaPf379nfN-hIOV6dHK71fmDsVCV5Jb4NXeSy_qM2wQcrYMwcFW0PpdknjDgc9LwkcSTkDCi0SG6C6xdIXUufXndjiVWUVi4Y5BaG7PrybGbdwxKofp7Lr6fULZvPRJONOR2rjFO-unffp7gNrr20NUO49Ssbcxrr0kwY_w.jpg",
         "type": "photo"
+      },
+      {
+        "url": "https://cdn5.telesco.pe/file/AlA0fC8Z2E0ebAwnXh8wvz6g_TczC0PYMgHaMOBHF7wdyDsEiz5SUsi2Nbmg7CBQ6x7X6eTeGqXWiPqZg8PttZ3NvRmk9zy4Vi7udJoP6hnHWUYsBFnoMN3I-TDJnXrcxn-UXZkr0gT8ZJpRA5FzDK9eXsUjM8XDGF5kpNsxhLdCmVlAUqXq28VwQCXN2u5Bsars0O5T35wueKzFdoPHK66nyH5UWOrflIsVtZP8NfG1WytwgwO7VV9xKxgUMXN9v8XSSEwpi48qfxL5qwkMgWtk6glScWZAdooBJJ_MCr3uWAYhkS6xUxVmczZiVoNFxLQcAGuidHmCHu-LGpRTxw.jpg",
+        "type": "photo"
       }
     ],
     "verified": false
@@ -255042,6 +255046,26 @@
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "— 🇺🇸/🇮🇷 NEW: The U.S. offered Iran ‘humanitarian aid’ like medicine and gasoline in exchange for suspending attacks in the Strait of Hormuz for 72 hours; Iran promptly refused, saying it did not need American aid – Axios@Middle_East_Spectator",
     "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797828148331,
+    "type": "missile",
+    "location": "Hodeidah",
+    "coordinates": [
+      14.7979,
+      42.9545
+    ],
+    "date": "2026-12-12",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Over the past 24 hours, Saudi warplanes carried out 133 airstrikes and missile attacks targeting civilian sites in the capital Sanaa and the governorates of Al-Jawf, Taiz, Saada, Ma’rib, Lahij, Al-Bayda, Dhamar, and Al-Hodei...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/nUKuNeph8J7ZWC_W8HbeKTAV849_HM3oHlv7hTK07hE0VWmWh68LeumjRWBPaU8MAMe1p32AJhHsFryByjZ7v_3aBRpe5BLZODdMJxfgZTwiL8QL-o9IEbtnFwqGmsgrPP-s6b9NQknvCznrMuYtuY5C6_H2pDWedLzaQGovBPeoGxmcdYAQz0k_p6oWDeVVQkzt1sqoFEE2SaFQJbshJThyaFDN7Kn10qh8V0SZaqXpc33C_dopi3Lhfwm1oBT_uxjvVUkkY10dgTmxnwJxRW6G85C6By7rK5RESgF_UrYgwTp_lmN49dovt4XfZGgXuqmVYax4-r0wMheNj7T4oQ.jpg",
+        "type": "photo"
+      }
+    ],
     "verified": false
   },
   {
@@ -258123,6 +258147,82 @@
     "source": "Telegram (mmirlb)",
     "sourceUrl": "https://t.me/s/mmirlb",
     "description": "Today, the people of the Resistance made their voices heard in a civilized and peaceful manner, affirming that Lebanon will be neither “Israeli” nor American, but will remain a sovereign, free, independent, and resistant homeland.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797828188681,
+    "type": "airstrike",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-20",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇶 | #IraqiResistance | Kataib Hezbollah: In the name of Allah, the Most Gracious, the Most Merciful.“Indeed, we belong to Allah, and indeed, to Him we shall return.” With hearts filled with sorrow and grief, and souls tormented by the pain of loss, we extend our deepest condolences and sincere sy...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797828183990,
+    "type": "airstrike",
+    "location": "Qeshm",
+    "coordinates": [
+      26.95,
+      56
+    ],
+    "date": "2026-12-20",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 ❌ 🇦🇪 | Iran’s Armed Forces have released footage purportedly showing the downing of an Emirati F-16 fighter jet over Qeshm during the recent war.According to the accompanying account, the footage was deliberately withheld and the incident was not publicly announced for security reasons and to...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/3a5ceca374.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/YvtZCNcFl2IvTOU9Qa1kuU8ntOhrHgZeaUcXSwzJjBv0CZnKmQ-VstrO4xLHT0MkX-ExuTjdKKFX1LcF-AyVCTI6G66ikZ0IyTENcGZveezD95cJMNB8JE93cvv5fdry4CRHjz2PvwqSgE6OGiE0tPRtYHWdqK7eudopfga0VwoJvWkFE4qMSY3BXQW8nmyFIZMZzSNl6BINVI1JDaZ2ZpenakhoCW7hXquR8gKwPMYGzvmbcGsKSrUNc5jHf44bgaiv9H2E9GPZCX2MFu0z_gNEtk1T2-gUh6qNlmBGqLCwGMx5tDl9IAg2r8Yo5rUXsXtdaA18PsezpoEDKECJ4Q"
+      },
+      {
+        "url": "https://t.me/enemywatch/65801",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/YvtZCNcFl2IvTOU9Qa1kuU8ntOhrHgZeaUcXSwzJjBv0CZnKmQ-VstrO4xLHT0MkX-ExuTjdKKFX1LcF-AyVCTI6G66ikZ0IyTENcGZveezD95cJMNB8JE93cvv5fdry4CRHjz2PvwqSgE6OGiE0tPRtYHWdqK7eudopfga0VwoJvWkFE4qMSY3BXQW8nmyFIZMZzSNl6BINVI1JDaZ2ZpenakhoCW7hXquR8gKwPMYGzvmbcGsKSrUNc5jHf44bgaiv9H2E9GPZCX2MFu0z_gNEtk1T2-gUh6qNlmBGqLCwGMx5tDl9IAg2r8Yo5rUXsXtdaA18PsezpoEDKECJ4Q"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797828128450,
+    "type": "airstrike",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-20",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 🏴 🇮🇶 | Iraqi marja’ whose son was martyred during the Sacred Defence:One of the lesser-known aspects of the life of Grand Ayatollah Sayyid Kazim al-Haeri (r) is that he was the father of a martyr whose life was sacrificed on the battlefield. He was not merely a religious authority who remain...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/PeSq9fo6h8KKoV0P_GzDBEdoCx0gl-l0YXGwnNF1elvN9wifkNctgY-l56J7lVvkWi8fXiNKlIdw8IMwVjNHkJqXBPMDTcqmwqPzgzvmuVF71adNI8EsCqXn449K0BjZieHQeJ2-iYmuzWQ6-hai1bqMoC5tOyWrlMLDo9ecOHi60Nkwo9ZrhsiOhTx9mwjJR0cbt3orIFunrBvgmGrQFuXvp5bsu3WghJEA1nkPyLeSe5OfSIY9HySqbV9QgqkpWNXmMkjCJrqai1iwIFCQJFl4FjHyXtXUUM6gI6RSPLXN0_n1_3_ZP6jtvpez0gzgq7M6HdJ0-FUhesV1idxxuQ.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797828125851,
+    "type": "drone",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-12-21",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "⏰ Ongoing Developments: December 21, 2026🇾🇪 Yemen• AnsarAllah announced three military operations against Saudi Arabia in response to Saudi strikes on Ras Isa Marine Terminal. The announced targets included GASCO LPG infrastructure, reportedly in Bahrah, Jeddah Islamic Port, Jazan Port and Pumping...",
     "media": [],
     "verified": false
   },
