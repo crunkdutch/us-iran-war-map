@@ -258212,6 +258212,26 @@
     "verified": false
   },
   {
+    "id": 1797835347547,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-20",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🌍 In photos: First Salman Farsi National Festival concludes in Tehran📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/W81g3CyYKXISAp9l6_bir632cj18GU2F4unonGj22TOy22hFSag7SS-57b-CGJXpVN2uQniYq2RO9geHhXbUYhv49g7WC5E_6UCDh9CVJGvmjx2Oli4xL3lP1BWkAOfND7WR8XB1mXeAIbfumOPSeIiWyiAdkRIlPs3lMj2VvTr2LMnsSTUEvCyKjnByqqleToP55FiQSWW4x2zBGtJ2lH2i9ERT1Z6aGBY5f9A8XP7rpLIi3cAM9dmm1b5b07iRmrq5rZYKuoefJAXos681wZZxWUkFNcywQifpftlBAUkurdkffDRSkrLQ4dmWnEh5EIQALRk1w7m-YGUMfORWJg.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1797828125851,
     "type": "drone",
     "location": "Riyadh",
