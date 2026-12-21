@@ -258333,6 +258333,36 @@
     "verified": false
   },
   {
+    "id": 1797871540260,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-20",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "Statement Issued by Hezbollah:Hezbollah extends its highest expressions of appreciation, recognition, and gratitude to the most honorable and noblest of people: the Resistance supporters and their families, and all free and honorable people belonging to the Resistance community across every part of ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797871489925,
+    "type": "airstrike",
+    "location": "Tel Aviv",
+    "coordinates": [
+      32.0853,
+      34.7818
+    ],
+    "date": "2026-12-20",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonMember of the Loyalty to the Resistance Bloc, MP Hussein Al-Hajj Hassan:– We warn against turning into a police state in which freedoms are violated, and affirm our commitment to defending every voice.– We call on the Public Prosecutor at the Court of Cassation to act with the same urgency r...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797828125851,
     "type": "drone",
     "location": "Riyadh",
@@ -258470,6 +258500,131 @@
     "source": "IRGC/Khatam al-Anbiya",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "⚡️ IRGC spokesperson warns of broader response to further hostile actions📌 Tehran, IRNA – Islamic Revolution Guards Corps (IRGC) spokesperson Brigadier General Hossein Mohebbi says footage of the downed Mirage fighter jet demonstrates that Iran was aware of the United Arab Emirates’ actions and res...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797871441108,
+    "type": "airstrike",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-21",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇶 🇮🇶 | #IraqiResistance | Katai'b Hezbollah's office: His Eminence the Commander, the Mujahid Al-Hajj Abu Hussein Al-Hamidawi will be present at the (March of the Banners of Truth), carrying the banner of jihad and sacrifice—the banner of Kata'ib Hezbollah—alongside his brothers and sons, calli...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/HRtezIflN5VyJOtAlfHlh4ZC72o9kOHGmSvJ86mCOOYV5YPJivOEwj4qgecVqW9cOVMrzc9k-yYKawKPcdTU4MesQY5C-9ysSsCaKefv3cBkMIpCJWf09j4GHDplaY9tIFb6cKMVaIfCEOLcdGknyayLdmmQDCqD3aUQG_osysbTzsAKWdd7j40KNHNCk7K-711GjyJgkbtm_v640pSoU1Ly2EElhZoZMqauFFW3R1Iu3tMmvdQkt0Cl3rREpGm0fQfANAHhhJ-lt3Q3Mh8AvilO2zDjBMll_NPZ6X-RThCeM49cKWtj4KK2EmsuqonsSk9mwXSKKax1UFbw2a6zBg.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797871469763,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-21",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇱🇧 | Hezbollah statement:Hezbollah extends its highest expressions of appreciation, recognition and gratitude to the most honourable and noble people: the supporters of the Resistance and their families, and all free and honourable people belonging to the Resistance community across the entire hom...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797871500086,
+    "type": "airstrike",
+    "location": "Baghdad",
+    "coordinates": [
+      33.3152,
+      44.3661
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇶 🚨 | Breaking — A vehicle carrying a senior Iraqi Resistance faction commander and two Iranian nationals was targeted on the Basra-Baghdad road near Nasiriyah in Dhi Qar province, southern Iraq. Initial reports indicate that one Resistance leader may have been killed, while the fate of the othe...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797871529773,
+    "type": "airstrike",
+    "location": "Baghdad",
+    "coordinates": [
+      33.3152,
+      44.3661
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "— Initial confirmation: Two people were martyred and a third was injured in an explosion of an unknown vehicle on the Baghdad-Basra road. ▪️@enemywatch +",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797871454322,
+    "type": "airstrike",
+    "location": "Baghdad",
+    "coordinates": [
+      33.3152,
+      44.3661
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "— 🚨 Initial confirmation: A vehicle exploded at the Fedak checkpoint in the al-Batha’a district of Iraq’s Dhi Qar province, near Nasiriyah, on the Basra-Baghdad road. Four charred bodies and one injured person were found following the explosion. Our channel’s…",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797871505247,
+    "type": "airstrike",
+    "location": "Taba",
+    "coordinates": [
+      29.4915,
+      34.8954
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "— 🚨 Confirmation: According to Saberin News, the two Iranian martyrs have been identified as Seyed Mojtaba and Seyed Majid. Additionally, Abu Saleh al-Halafi, one of the Resistance’s intelligence commanders in Basra, has also been reported martyred. ▪️@enemywatch…",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797871444761,
+    "type": "drone",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "Iraqi sources have reported the flight of surveillance and reconnaissance drones in various areas, indicating that the enemy is trying to make contact and locate other resistance commanders by releasing certain names.",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797871476030,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📡 Iran’s ambassador to India meets Araghchi to discuss Tehran-New Delhi relations📌 Tehran, IRNA – Iran’s ambassador to India has met with Foreign Minister Abbas Araghchi to discuss bilateral relations and ways to strengthen cooperation.Mohammad Fathali, Iran’s ambassador to India, met with Araghch...",
     "media": [],
     "verified": false
   },
