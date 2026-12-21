@@ -204009,6 +204009,70 @@
     "media": []
   },
   {
+    "id": 494081895,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-20",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Drone Strike — Strait of Hormuz: Iranian Army Public RelationsAn MQM170 drone",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 Iranian Army Public Relations:An MQM-170 drone belonging to the American military was targeted and destroyed in the western sector of the Strait of Hormuz by domestically manufactured systems operated by the Army’s Air Defence Force, functioning under the supervision of the country’s unified air defence network.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494087486,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-20",
+    "time": "TBD",
+    "title": "IDF/Israel Missile Strike — Tehran, Israel: Martyr Reza Shahrabi Farahani Iranian chemical",
+    "location": "Tehran, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 🏴 | Martyr Reza Shahrabi Farahani: Iranian chemical industry scientist killed in Malard explosion:The martyr killed in the blue Nissan van explosion in Malard has been identified as scientist Reza Shahrabi Farahani. Several media outlets initially confused him with Hossein Shahrabi Farahani, an aerospace engineer and director associated with Iran’s Omid satellite projects.Martyr Reza Shahrabi Farahani was the CEO of Peyman Pajouh Sina Chemical Industries Company. He was a researcher specia",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 494076305,
     "type": "drone",
     "status": "confirmed",
@@ -204036,6 +204100,38 @@
       "other": 0
     },
     "description": "⏰ Ongoing Developments: December 21, 2026🇾🇪 Yemen• AnsarAllah announced three military operations against Saudi Arabia in response to Saudi strikes on Ras Isa Marine Terminal. The announced targets included GASCO LPG infrastructure, reportedly in Bahrah, Jeddah Islamic Port, Jazan Port and Pumping Station No. 5 of the East-West Crude Oil Pipeline near Dhurma, west of Riyadh. AnsarAllah reported fires at the GASCO facility and Jeddah Islamic Port, and damage to Jazan Port.• The villages of Al-S",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494093078,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-21",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Interception — Tehran, Strait of Hormuz: Iran Army shoots down MQM170 drone",
+    "location": "Tehran, Strait of Hormuz",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📡 Iran Army shoots down US MQM-170 drone over Strait of Hormuz📌 Tehran, IRNA – The Iranian Army’s Air Defense Force has shot down another US MQM-170 drone over the western part of the Strait of Hormuz using domestically developed air defense systems.In a statement on Monday, the Army said the advanced MQM-170 drone, belonging to the US Army, was intercepted and destroyed by indigenous air defense systems which operate under Iran’s integrated air defense network.📲 @Irna_en​",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []

@@ -258303,6 +258303,36 @@
     "verified": false
   },
   {
+    "id": 1797864225910,
+    "type": "drone",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-20",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 Iranian Army Public Relations:An MQM-170 drone belonging to the American military was targeted and destroyed in the western sector of the Strait of Hormuz by domestically manufactured systems operated by the Army’s Air Defence Force, functioning under the supervision of the country’s unified ai...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797864248649,
+    "type": "missile",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-20",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 🏴 | Martyr Reza Shahrabi Farahani: Iranian chemical industry scientist killed in Malard explosion:The martyr killed in the blue Nissan van explosion in Malard has been identified as scientist Reza Shahrabi Farahani. Several media outlets initially confused him with Hossein Shahrabi Farahani, a...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797828125851,
     "type": "drone",
     "location": "Riyadh",
@@ -258406,6 +258436,41 @@
         "type": "photo"
       }
     ],
+    "verified": false
+  },
+  {
+    "id": 1797864232697,
+    "type": "airstrike",
+    "location": "UAE",
+    "coordinates": [
+      23.8,
+      54.5
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "The UAE-based “Podcast 71” has taken down its interview with former Air Force commander Khalid Al-Buainain Al Mazrouei without explanation, amid mounting controversy over his comments on the UAE’s role in the war against Iran.📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/jG8Hc-AF_zGWAItDAFP-Cv2iU0rezhfQDzQiK6PVkcE73brZOAGbbr8QF8j-XZP9NYxDW-Lxb6R8dS0I8mueQ2TW5Ugn0MDF6ZNUKBdZnjgK6kHSMIy5iJXmIGB_Sh42R_ZoBKoJc3j5Vz40ZB4YCXr8KQ6UG7H9GygwC_OnD-PFJUwUFTD2BeCLbvEFZVv9z4Y0_Vt3yJuS9jLfw4g2pqW8KqP9nKRNyVjcFNDcUBMRnxPLne7qQPoEPgHwGNkw3gFW6WM1m61C6jqk4i3lV1GZCytl7apZZpf62i61TryTUmbKdkXJOC4ojUoFFFmmho5RKYZu_Qa7TLpNMfcJKQ.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797864256804,
+    "type": "intercept",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-21",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "⚡️ IRGC spokesperson warns of broader response to further hostile actions📌 Tehran, IRNA – Islamic Revolution Guards Corps (IRGC) spokesperson Brigadier General Hossein Mohebbi says footage of the downed Mirage fighter jet demonstrates that Iran was aware of the United Arab Emirates’ actions and res...",
+    "media": [],
     "verified": false
   },
   {
