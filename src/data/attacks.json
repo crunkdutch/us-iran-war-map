@@ -201720,6 +201720,38 @@
     "media": []
   },
   {
+    "id": 494109860,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-14",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Airstrike — Strait of Hormuz: Breaking IRGC targeted violating tanker Strait",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493451076,
     "type": "drone",
     "status": "confirmed",
@@ -204196,6 +204228,38 @@
       "other": 0
     },
     "description": "🇮🇶 🚨 | Breaking — A vehicle carrying a senior Iraqi Resistance faction commander and two Iranian nationals was targeted on the Basra-Baghdad road near Nasiriyah in Dhi Qar province, southern Iraq. Initial reports indicate that one Resistance leader may have been killed, while the fate of the other occupants remains unclear. The cause of the explosion and the identities of those involved have not yet been officially confirmed. Further confirmation is awaited.▪️@enemywatch+",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494115456,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-21",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Interception — Strait of Hormuz: Iranian Armed ForcesThe Iranian military shot",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Iranian Armed Forces:The Iranian military has shot down an American MQ-1 drone over the eastern part of the Strait of Hormuz using air defense systems.🔻@enemywatch",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
