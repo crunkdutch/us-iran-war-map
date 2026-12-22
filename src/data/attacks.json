@@ -202028,6 +202028,75 @@
     "media": []
   },
   {
+    "id": 494188295,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-14",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Hodeidah, Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Hodeidah, Yemen",
+    "coordinates": [
+      14.7979,
+      42.9545
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:During the past 24 hours, Saudi warplanes launched 174 airstrikes and missiles targeting civilian objects in the capital, Sana'a, and the provinces of Al-Jawf, Al-Bayda, Al-Hodeidah, Taiz, Hajjah, Raymah, Sa'ada, Marib, and Amran, using F-15 and Typhoon aircraft that took off from the Khamis Mushait and Taif bases, as well as missile aggression from Najran, leaving dozens of martyrs and wounded, including women and child",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/uMAmQl394lX08xpdU-9AIZDCTheKQfHp6zSmexEzifVwA1jumHMgjdhiuP0m_Ly5WpguKY6sgAq3vkbqpmDUo-cKvuumOM2Akm3ZVcDRoNuoGqjtMHR6yecX5QjSvjzsL_WDawdQ61D7-E-wgri5hy_KWGC6Fpg29D5XrUT1-5KcoDw4fQ8rNcz_horWYP8HYGiPsuf-DadIpGbc804vxeLOfTjnpeX9as_4oAqg5nAs3ElBMGrWqYydA7l3Ns8gX9QDJZa1Jq1CqOo25J5ItC2GpVq3eXm8Dt9Hb1PIV5T0qQeSukgJAQSw1O-L5qwPOEKUXvPg97H36lILT4ofBA.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 494193905,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-14",
+    "time": "TBD",
+    "title": "CENTCOM Interception — Strait of Hormuz, Persian Gulf: Public Relations Department Islamic Revolutionary Guards",
+    "location": "Strait of Hormuz, Persian Gulf",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "CENTCOM",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 Public Relations Department of the Islamic Revolutionary Guards Corps Navy:Earlier today, north of Ganim Island and east of the Strait of Hormuz, two oil tankers attempting to exit the Strait under heavy protection from the US Air Force exploded after hitting naval mines, coming to a halt.Brad Cooper, head of the US fuel smuggling network, personally contacted the owners of the oil tankers, promising them security and safe passage through the Strait; he seemingly ignored the number of downe",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493451076,
     "type": "drone",
     "status": "confirmed",
@@ -202367,6 +202436,43 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494199516,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-15",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Strait of Hormuz: Breaking Ballistic missiles were launched towards",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/T_UHOw5xJKV7EIyhUNwV7Bf8779m0m8KYfa3CJpU4wi7evkUw9Zw42nFuJ4PMwsShkGy_eyeCrWE7ZqEIvKCzI9lOGWqyTi_BGliM6AH4O1OkmNm8Jq48UxSq_pshyDoCNqADQLnZ018yM8HWaSsKIyr-9Iu0ks0YlxCEl8dSdo8uW2pGdlnH5FWeoSNP6RhoKWwiikEHWluaZOFV-8JNafOqRXxLnVc0FzvUaYzV_3443f1DFmHc8UsyB4_HW2VHU4eM-iVDblIauLvFwZhTmlaSL8VKfBiZ6cVnTfu0YXhcLlomtijg_DLscbtKQtxOZ_Q6wq0EF9JvGSItV2qag.jpg",
+        "type": "photo"
+      }
+    ]
   },
   {
     "id": 493566303,
@@ -204618,7 +204724,22 @@
     "description": "🇮🇷 Public Relations of the Islamic Revolutionary Guard Corps:By the grace and help of Allah, in response to the violation of Iran's airspace and the failed transgression of the US military against positions in the Jask region, a few minutes ago, the fighters of the Aerospace Force of the Islamic Revolutionary Guard Corps, after monitoring and identifying the source of the transgressions, targeted the location of the \"Patriot\" missile defense system at the Al-Salim airbase in Kuwait with ground",
     "satelliteImage": null,
     "videoUrl": null,
-    "media": []
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/qecZhB5QKEudbzPP4cuYr08qWtlcbme7OX8pgLbiR1QMFQlyM7g-cvgKIgjHCwH-DXqEeWfI3fzbhZBdNGIGKruvdQNzljC_dt0aRZ1zcPlowjsgpuyaHrSl5vudikSUV4Sh0jpLFm12v-2luew_ZkLK1CIVNNn_s4Bd_P7iQWBRz4zNFEEadu5JKzvc-9NITrLEL33H2hJmsgo1WG66VEVAyHvFmeJ1H8JDTR-9VJAz9y6U_OA0xVxSXxSRrLzOtcqHpsoK5F3faZwqspPwaSFjXv8siJEapqQIw7l7VqaCyMJ91O75X3yk9KgSdo7VxjVJ78F6Z-NhloE5LIEQcg.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/5296c9bece.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/sZ4M-VGZ541tWvygvmYWaiyHaRx9LZTwQxYtULPmp4_hXm240MwSkZKNWp_p7navuKAAZBGoN0Tv-HWzLsdvLqytp62mx4H2NQgn7GhNJOHQa4_zfAAYTH_iwRnrFhTsFkdqqJU2S5UZfYYHUaUHfF16xd55897ZOlHaAwa3bmQRArAztZPnwGGBWROGKKwk7d9dzzb4kN4n7su0C9fMt5zgg9FzZv8lKT6d8QaoZn4ri_joCbm_1s8S_blyZZfxFueJk-DWQyYe-YPAbSZd7ztV7g-8KU_Kcj3Rjy9XeenYtPa3lcq_ddWz1fOliTS0px6QaGXU5pZmRORmBUtOsw"
+      },
+      {
+        "url": "https://t.me/Irna_en/43472?single",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/sZ4M-VGZ541tWvygvmYWaiyHaRx9LZTwQxYtULPmp4_hXm240MwSkZKNWp_p7navuKAAZBGoN0Tv-HWzLsdvLqytp62mx4H2NQgn7GhNJOHQa4_zfAAYTH_iwRnrFhTsFkdqqJU2S5UZfYYHUaUHfF16xd55897ZOlHaAwa3bmQRArAztZPnwGGBWROGKKwk7d9dzzb4kN4n7su0C9fMt5zgg9FzZv8lKT6d8QaoZn4ri_joCbm_1s8S_blyZZfxFueJk-DWQyYe-YPAbSZd7ztV7g-8KU_Kcj3Rjy9XeenYtPa3lcq_ddWz1fOliTS0px6QaGXU5pZmRORmBUtOsw"
+      }
+    ]
   },
   {
     "id": 494177078,
@@ -204683,5 +204804,74 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494205128,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-21",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Tehran, Strait of Hormuz: Three violating tankers catch fire Strait",
+    "location": "Tehran, Strait of Hormuz",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📡 Three violating tankers catch fire in Strait of Hormuz📌 Tehran, IRNA – The Iranian Navy and the Islamic Revolution Guards Corps (IRGC) Navy have announced that three oil tankers violating Iran’s maritime regulations caught fire after hitting sea mines in the eastern and western parts of the Strait of Hormuz.In a statement on Tuesday, the Navy said one oil tanker that had switched off its radar systems and concealed its position entered a prohibited area east of the Strait of Hormuz and caugh",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494210741,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-21",
+    "time": "TBD",
+    "title": "Unknown Drone Strike — Iraq: Irans Consul General Basra Mostafa Tarfi",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Iran's Consul General in Basra Mostafa Tarfi stated that three Iranian citizens were killed in a drone strike targeting a vehicle in southern Iraq's Dhi Qar Province.Investigation is continuing alongside relevant Iraqi officials to verify the identities of the victims.📲 @Irna_en",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/aK95xXNDP31Xga0SVjW8kfUxqasshQVx75WVPlHJTS2svSTo0hu7jQrth27F9YVO49gDROmCrJMTNAmI5M3jYrIlm4uLRT86LNzIOfz8cLAeCs5E_BrWg_vUEi6Ivevtb2Qj6og4aB43XoQxq2nd2lcSRB6QUfpv6GvbEtcZ1MTgUig9TuHUImPShMUWV-9sPQj6SJaE8wtKqPDrnF9V8vie7cJ-rWA4qkKgWc6ZF9zv_8TD-PQsvTbtxEaw-1-ddagMt024NklUXKqlOmuhYFpUoCawbpAPR2rWMWxjJDdTS1bkI8D5zhUAGQsa4rp_qs0SwS-1OWAyNZtR7yez7Q.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
