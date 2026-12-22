@@ -259068,6 +259068,67 @@
     "verified": false
   },
   {
+    "id": 1797929217595,
+    "type": "naval",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "Iran's Army Navy reported that early Tuesday morning, an oil tanker operating in violation, having turned off its navigation systems while traveling through a restricted area of the Strait of Hormuz, struck a naval mine and caught fire, leaving it unable to proceed.Iran's armed forces maintain full ...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/vlw31mizUf_OivKoK0YaDRGG2zaWKJV1YrCkPpfnuj95jqq6wkzq6r7IW2wHP87PsTGB964jhvhVoK_ZUaPIkD2328odrE54kCX-xhbYxDG5l1JSriMVCATjfcEfRhKUEHmtPnmlDc7Cu346LrkrcPDI6b0Tk2KwLMFYaj6800_AWSEjTxtqhZV9P0In2pWwRvUYyJmj13WCWQNCum2UwW5lhgFgXTowBInjDVxD9ba1MjsXRWCmYhvE5atOtxVqxKFeev2IbkTgUYbRJcEwlCy8P19d0eBsdckU6n1_0uo8vW49Jbl1z-MkfzhEXCL7CyTsharw_NuSJ3qQWXx5Yw.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797929209273,
+    "type": "airstrike",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "The remains of three Iranian nationals who lost their lives in a car bombing in Dhi Qar province, Iraq were brought back into Iran via the Shalamcheh border crossing.📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/e6e805f3f5.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/TSKnjIBmAFj-cR2lKSdGvAVzWJb08xgI6JbrYyayKcLWLyQDT6pI6O3sXuXCseau_qkDsEKNUr9dyLmf_gBSmV1FQo-QwGTOqBoxiuA_avICfIloXymzM-fM1VBrYL5ad-D59QygU1_NFeCnV5TNA6Nll7wAuu143HRvLsqfx6kAo4oN7s1iNxRxPapEz-Apc8RJ81dTleeooyBRV_yBhx2DiJmyEOgNsaGY2M1nNT3vcaENP1tz4BRHGjRMDaCAxieM4-Iqbe3nQcrmDF3LjhTS3Bn63tlmiuM804fkX6jFkKg2KEla_BU-EXJpQY4a-xTLxerhAUHZe4g4w51bEQ"
+      },
+      {
+        "url": "https://t.me/Irna_en/43476",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/TSKnjIBmAFj-cR2lKSdGvAVzWJb08xgI6JbrYyayKcLWLyQDT6pI6O3sXuXCseau_qkDsEKNUr9dyLmf_gBSmV1FQo-QwGTOqBoxiuA_avICfIloXymzM-fM1VBrYL5ad-D59QygU1_NFeCnV5TNA6Nll7wAuu143HRvLsqfx6kAo4oN7s1iNxRxPapEz-Apc8RJ81dTleeooyBRV_yBhx2DiJmyEOgNsaGY2M1nNT3vcaENP1tz4BRHGjRMDaCAxieM4-Iqbe3nQcrmDF3LjhTS3Bn63tlmiuM804fkX6jFkKg2KEla_BU-EXJpQY4a-xTLxerhAUHZe4g4w51bEQ"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797929211005,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🖥 Iran strongly condemns attack on Pakistani nationals📌 Tehran, IRNA – Foreign Ministry spokesperson Esmaeil Baqaei has strongly condemned an armed attack on several Pakistani nationals in a city in eastern Iran, which left several people dead and injured.In a statement late on Monday, Baqaei cond...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797763223046,
     "type": "airstrike",
     "location": "Bahrain",

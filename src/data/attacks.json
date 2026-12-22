@@ -204771,7 +204771,12 @@
     "description": "🇮🇷 Two oil tankers explode east and west of the Strait of HormuzIRGC Navy Public Relations Department:🔹Over the past few hours, two non-compliant oil tankers exploded and caught fire after striking naval mines.🔹One tanker caught fire in the eastern part of the Strait of Hormuz, while the other suffered a severe fire in its western section.🔹The IRGC Navy warned that its surveillance and control over all activities east and west of the Strait of Hormuz remain continuous and absolute. Any coop",
     "satelliteImage": null,
     "videoUrl": null,
-    "media": []
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/vlw31mizUf_OivKoK0YaDRGG2zaWKJV1YrCkPpfnuj95jqq6wkzq6r7IW2wHP87PsTGB964jhvhVoK_ZUaPIkD2328odrE54kCX-xhbYxDG5l1JSriMVCATjfcEfRhKUEHmtPnmlDc7Cu346LrkrcPDI6b0Tk2KwLMFYaj6800_AWSEjTxtqhZV9P0In2pWwRvUYyJmj13WCWQNCum2UwW5lhgFgXTowBInjDVxD9ba1MjsXRWCmYhvE5atOtxVqxKFeev2IbkTgUYbRJcEwlCy8P19d0eBsdckU6n1_0uo8vW49Jbl1z-MkfzhEXCL7CyTsharw_NuSJ3qQWXx5Yw.jpg",
+        "type": "photo"
+      }
+    ]
   },
   {
     "id": 494182686,
@@ -204871,6 +204876,49 @@
       {
         "url": "https://cdn4.telesco.pe/file/aK95xXNDP31Xga0SVjW8kfUxqasshQVx75WVPlHJTS2svSTo0hu7jQrth27F9YVO49gDROmCrJMTNAmI5M3jYrIlm4uLRT86LNzIOfz8cLAeCs5E_BrWg_vUEi6Ivevtb2Qj6og4aB43XoQxq2nd2lcSRB6QUfpv6GvbEtcZ1MTgUig9TuHUImPShMUWV-9sPQj6SJaE8wtKqPDrnF9V8vie7cJ-rWA4qkKgWc6ZF9zv_8TD-PQsvTbtxEaw-1-ddagMt024NklUXKqlOmuhYFpUoCawbpAPR2rWMWxjJDdTS1bkI8D5zhUAGQsa4rp_qs0SwS-1OWAyNZtR7yez7Q.jpg",
         "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 494216355,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-21",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Iraq: remains three Iranian nationals lost their",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "The remains of three Iranian nationals who lost their lives in a car bombing in Dhi Qar province, Iraq were brought back into Iran via the Shalamcheh border crossing.📲 @Irna_en",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/e6e805f3f5.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/TSKnjIBmAFj-cR2lKSdGvAVzWJb08xgI6JbrYyayKcLWLyQDT6pI6O3sXuXCseau_qkDsEKNUr9dyLmf_gBSmV1FQo-QwGTOqBoxiuA_avICfIloXymzM-fM1VBrYL5ad-D59QygU1_NFeCnV5TNA6Nll7wAuu143HRvLsqfx6kAo4oN7s1iNxRxPapEz-Apc8RJ81dTleeooyBRV_yBhx2DiJmyEOgNsaGY2M1nNT3vcaENP1tz4BRHGjRMDaCAxieM4-Iqbe3nQcrmDF3LjhTS3Bn63tlmiuM804fkX6jFkKg2KEla_BU-EXJpQY4a-xTLxerhAUHZe4g4w51bEQ"
+      },
+      {
+        "url": "https://t.me/Irna_en/43476",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/TSKnjIBmAFj-cR2lKSdGvAVzWJb08xgI6JbrYyayKcLWLyQDT6pI6O3sXuXCseau_qkDsEKNUr9dyLmf_gBSmV1FQo-QwGTOqBoxiuA_avICfIloXymzM-fM1VBrYL5ad-D59QygU1_NFeCnV5TNA6Nll7wAuu143HRvLsqfx6kAo4oN7s1iNxRxPapEz-Apc8RJ81dTleeooyBRV_yBhx2DiJmyEOgNsaGY2M1nNT3vcaENP1tz4BRHGjRMDaCAxieM4-Iqbe3nQcrmDF3LjhTS3Bn63tlmiuM804fkX6jFkKg2KEla_BU-EXJpQY4a-xTLxerhAUHZe4g4w51bEQ"
       }
     ]
   }
