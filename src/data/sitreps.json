@@ -255459,6 +255459,32 @@
     "verified": false
   },
   {
+    "id": 1797958120387,
+    "type": "airstrike",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-12-13",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🏴| Saudi massacres in Yemen continue, with footage showing an entire family caught under fire during a Saudi airstrike on a residential neighbourhood in Dhafar, Sanaa, on 14 December 2026.▪️@enemywatch",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/1ff5ab0717.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/RyvBH-vuR8sn3F_XT2AU3nf2--0qAplLtlky09_Qt0vu0-p6oBlxF11vxpxOou4Klxg69C57TBN1G9Tcg56qclc4vEjszOXOi-KnNxi8AIKm4YfKNCFb85Rqo5b2W-wsxYChqrYcNgCLVxIOUeShQBWYySzy1kFVznQjvsqPZiJQkhbJRaf5s3fOujBooGmtyk08_0eeb-0jwLyYkWEoTZeB_YjXb3HsAPNamPikK3lpACBJdIQOfI_MeuKtgFtWDvNtW2gpWT_x159aWhwh1ca34VfkhforHHDeHxkfI5QdXpWeBAEkIujcnGunZaj-xfsxOXcAHEVnEZHeOG_ANQ"
+      },
+      {
+        "url": "https://t.me/enemywatch/65558",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/RyvBH-vuR8sn3F_XT2AU3nf2--0qAplLtlky09_Qt0vu0-p6oBlxF11vxpxOou4Klxg69C57TBN1G9Tcg56qclc4vEjszOXOi-KnNxi8AIKm4YfKNCFb85Rqo5b2W-wsxYChqrYcNgCLVxIOUeShQBWYySzy1kFVznQjvsqPZiJQkhbJRaf5s3fOujBooGmtyk08_0eeb-0jwLyYkWEoTZeB_YjXb3HsAPNamPikK3lpACBJdIQOfI_MeuKtgFtWDvNtW2gpWT_x159aWhwh1ca34VfkhforHHDeHxkfI5QdXpWeBAEkIujcnGunZaj-xfsxOXcAHEVnEZHeOG_ANQ"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1797262497960,
     "type": "drone",
     "location": "Yemen",
@@ -256550,6 +256576,96 @@
     "source": "IRGC/Khatam al-Anbiya",
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "🔻 ❌ 💥🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797958084894,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-15",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔻 Pezeshkian thanks Pope for opposing war, condemning US crimes in Iran📌 Tehran, IRNA — President Masoud Pezeshkian has expressed appreciation to the head of the Roman Catholic Church for his anti-war stance and condemnation of the crimes committed by the United States, as well as the Pope’s call ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797958120842,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-15",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📄 Iran to target any US base used to launch attacks, regardless of location: SNSC secretary📌 Tehran, IRNA — Secretary of Iran’s Supreme National Security Council Mohsen Rezaei warned that any US or Israeli aircraft taking off from American military bases in any country to attack Iran would prompt ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797958171210,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-15",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📡 Ghalibaf: Israeli regime nearing collapse📌 Tehran, IRNA – Parliament Speaker Mohammad Bagher Ghalibaf has said the Zionist regime is sliding toward collapse and heading for certain defeat.Netanyahu’s removal is clear evidence of the enemy’s miscalculation and strategic stalemate, Ghalibaf said, ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797958144089,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-15",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📄 Iran displays belongings of martyred Leader’s granddaughter killed in 40-day war📌 Tehran, IRNA — Belongings, including toys, of Zahra Mohammadi Golpayegani, the granddaughter of the martyred Leader of the Islamic Revolution, who was identified as the first child killed in the 40-day war imposed ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797958121595,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-15",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔊 Ghana FM urges end to war on Iran, calls for diplomatic efforts📌 Accra, IRNA – Ghana’s foreign minister has called for an end to the war against Iran, warning that its consequences extend beyond the region and affect global trade and supply chains.Speaking at a joint press conference with Irania...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797958114840,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-15",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📄 Ghalibaf ridicules US plans for Iranian surrender ceremony📌 Tehran, IRNA – Parliament Speaker Mohammad-Bagher Ghalibaf has ridiculed US plans for an Iranian surrender ceremony.In a post on his X account on Tuesday, Ghalibaf contrasted prewar US plans for an Iranian surrender ceremony with wartim...",
     "media": [],
     "verified": false
   },
@@ -259378,6 +259494,143 @@
     "source": "Telegram (irna_en)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "🔊 Tehran condemns US attack in Iraq that killed three Iranians📌 Tehran, IRNA — The Ministry of Foreign Affairs has strongly condemned a US attack on a vehicle in Iraq’s southern Dhi Qar Governorate that killed three Iranians and one Iraqi citizen, describing it as a criminal violation of Iraq’s na...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797958109013,
+    "type": "airstrike",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-22",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Message of condolence from the Leader of the Islamic Revolution on the passing of Grand Ayatollah Sayyid Kazim al-Haeri:Ayatollah Sayyid Mojtaba Hosseini Khamenei, the Leader of the Islamic Revolution, issued a message of condolence following the passing of the mujahid scholar, jurist and dis...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797958094110,
+    "type": "naval",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-22",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 Islamic Revolutionary Guard Corps Navy:Since dawn today, four non-compliant oil tankers have been subjected to explosions and fires in the eastern and western sectors of the Strait of Hormuz.Two of these tankers struck naval mines while illegally transporting crude oil through ship-to-ship (STS...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/1c5f143de6.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/PlvJpFUK8NcceYG9HLe2CQYOhC3pWEVwwPO5rMqlta5y3EABOze-8vXq12_GdpkxnwyQspVQ6UiFY9WNXByHRf-fsBvuztKNUDJCiufi0Xle23M2nf8fTyqizrJZmjLM6gwiFlRBOtqWq9Om5iotPCdtk8VKGm6FsQb514kXkq_RrmoiTq0PWxID-j9DU-ufvhhLdYxbglyYCnDyRXc47kZtKgicrjhYIaEdEiIBHFwKaIu592uSf1TOaJnHJtImw1BJik8cQi7PwkqoHZU4OQ7BTYIAq_HEbR9GvYAznknRlbKTZLbA_MLwy6EezA3Y6rxutml8eCXownfAnhmZ1Q"
+      },
+      {
+        "url": "https://t.me/enemywatch/65852",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/PlvJpFUK8NcceYG9HLe2CQYOhC3pWEVwwPO5rMqlta5y3EABOze-8vXq12_GdpkxnwyQspVQ6UiFY9WNXByHRf-fsBvuztKNUDJCiufi0Xle23M2nf8fTyqizrJZmjLM6gwiFlRBOtqWq9Om5iotPCdtk8VKGm6FsQb514kXkq_RrmoiTq0PWxID-j9DU-ufvhhLdYxbglyYCnDyRXc47kZtKgicrjhYIaEdEiIBHFwKaIu592uSf1TOaJnHJtImw1BJik8cQi7PwkqoHZU4OQ7BTYIAq_HEbR9GvYAznknRlbKTZLbA_MLwy6EezA3Y6rxutml8eCXownfAnhmZ1Q"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797958122436,
+    "type": "airstrike",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-12-22",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:In response to the brutal massacres committed by the criminal Saudi enemy against our people, the latest of which was its massacre against the descendants of Bilal in the capital, Sana’a, which claimed dozens of martyrs and ...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/GvCpAFbq9_x8dnMG9jyKdj483tjA9NmGY2qCrwOjgNrTRAXqwyCZX2lCKY-z2aDF2GK8jJxnnHHm92R4hGocC-wdjllzFUkPXuAJ6SnrMXCgLhAPH3JGc_4o9Y8kI1A5fqcqj_94aRzP90EKrn341MLJQy2HfA1vgygdpqJi3FzhXslGXwaGwTwvKSqT_FxufLMxsCSGiGhIjvVcVPytbLozcmCaO460pw25A2C3NOTXE4rDRmayvmsSz6KJ9W4YbGDgzsHp1jjU1XtJ2LBz7KJqepRaCWnhWXLcx63IXQd7sLwnmszEXjOyQGP1HMCyMCANdOHkMM3BsylTrw0-WA.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797958155418,
+    "type": "drone",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-22",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 🏴| Image of martyr Hussein Yaqoubi, one of the martyrs of yesterday’s drone attack by the terrorist American army on a vehicle in Iraq’s Dhi Qar province.▪️@enemywatch",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/fw30aexTkEdxRhJKpiOl6UDpZlkZKcfiF-PeE5uyH2uQ-_sNXRyGVVt5WiAmBBU3A-EtKhdvxUh6ttEQaTZTSLipQBANCmDNWFmABGdW5vWjhqr0ggV0BlZiWw1BIS7_D44d8gKSc7dsT5Et95g9bz-O-riKEQ1bMIYLHKfQ9vYlHlPF8IrD0jxNW9XZhU1mQyqe7KDJsGcqK0lE2_QeUHMJ80vS_qECCtNQqWpPP__ZpakSNCUZXf7oaWtcj_n4PuH1XJy-AFYSE7HHY7qpOuxVOujlGuXwzYc1Djtx_KbPJmDeAdjsvavgK4hhQSdbHrsqzWwc0qJZ8m4cbqry4w.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797958115499,
+    "type": "airstrike",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-22",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 Footage of martyr “Yousef Pourseh”, a fighter of Iran’s Quds Force, who attained the exalted rank of martyrdom during the assassination incident in Iraq.🔻@enemywatch",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/da5498c7a9.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/U0dcE2uCSaeR8YPbHp3TGoGr8G6JqBnyLB7jqOkPzMsBDdzW5ZAnIjv9_Wfe34DgzM8bhiCl1eKRN7N-CK1yTCGopQ4OdqMJkzBl75nEWkDiR1p62k6JA1BbU0qe6Aac-EOw4TJYzxDEPmT1j8HZTyeWxB-eG71HWXpV_gUdM6NzwJ5-cDKfoDYVZRLOmvVmRsafYYp8lnxEAJ3nP6SeGdnpzRTjgDztTDL1Ro4DTqDV8UCp-auZr4lzFMCVJZFuD-OOMFYbOoQE_0i2xKGXck1ZaN5zAxr9aUfzwPanYPx0dMeNHYnJOLLvwkvsP7xHPlKphjwv-gKpG4H2Rh6RWA"
+      },
+      {
+        "url": "https://t.me/enemywatch/65862",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/U0dcE2uCSaeR8YPbHp3TGoGr8G6JqBnyLB7jqOkPzMsBDdzW5ZAnIjv9_Wfe34DgzM8bhiCl1eKRN7N-CK1yTCGopQ4OdqMJkzBl75nEWkDiR1p62k6JA1BbU0qe6Aac-EOw4TJYzxDEPmT1j8HZTyeWxB-eG71HWXpV_gUdM6NzwJ5-cDKfoDYVZRLOmvVmRsafYYp8lnxEAJ3nP6SeGdnpzRTjgDztTDL1Ro4DTqDV8UCp-auZr4lzFMCVJZFuD-OOMFYbOoQE_0i2xKGXck1ZaN5zAxr9aUfzwPanYPx0dMeNHYnJOLLvwkvsP7xHPlKphjwv-gKpG4H2Rh6RWA"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1797958170075,
+    "type": "airstrike",
+    "location": "Kuwait",
+    "coordinates": [
+      29.3,
+      47.7
+    ],
+    "date": "2026-12-22",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — Violent explosions rock Kuwait’s Bubiyan Island🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797958142288,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-22",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔊 Iran takes security of its citizens in Iraq very seriously: Leader’s advisor📌 Tehran, IRNA — A senior adviser to Iran’s Leader has reiterated that the Islamic Republic is closely and sensitively monitoring developments in Iraq and takes the security of its citizens and its interests in the count...",
     "media": [],
     "verified": false
   },

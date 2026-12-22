@@ -201541,6 +201541,49 @@
     "media": []
   },
   {
+    "id": 494255681,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-13",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Sanaa, Yemen: Saudi massacres Yemen continue with footage",
+    "location": "Sanaa, Yemen",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🏴| Saudi massacres in Yemen continue, with footage showing an entire family caught under fire during a Saudi airstrike on a residential neighbourhood in Dhafar, Sanaa, on 14 December 2026.▪️@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/1ff5ab0717.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/RyvBH-vuR8sn3F_XT2AU3nf2--0qAplLtlky09_Qt0vu0-p6oBlxF11vxpxOou4Klxg69C57TBN1G9Tcg56qclc4vEjszOXOi-KnNxi8AIKm4YfKNCFb85Rqo5b2W-wsxYChqrYcNgCLVxIOUeShQBWYySzy1kFVznQjvsqPZiJQkhbJRaf5s3fOujBooGmtyk08_0eeb-0jwLyYkWEoTZeB_YjXb3HsAPNamPikK3lpACBJdIQOfI_MeuKtgFtWDvNtW2gpWT_x159aWhwh1ca34VfkhforHHDeHxkfI5QdXpWeBAEkIujcnGunZaj-xfsxOXcAHEVnEZHeOG_ANQ"
+      },
+      {
+        "url": "https://t.me/enemywatch/65558",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/RyvBH-vuR8sn3F_XT2AU3nf2--0qAplLtlky09_Qt0vu0-p6oBlxF11vxpxOou4Klxg69C57TBN1G9Tcg56qclc4vEjszOXOi-KnNxi8AIKm4YfKNCFb85Rqo5b2W-wsxYChqrYcNgCLVxIOUeShQBWYySzy1kFVznQjvsqPZiJQkhbJRaf5s3fOujBooGmtyk08_0eeb-0jwLyYkWEoTZeB_YjXb3HsAPNamPikK3lpACBJdIQOfI_MeuKtgFtWDvNtW2gpWT_x159aWhwh1ca34VfkhforHHDeHxkfI5QdXpWeBAEkIujcnGunZaj-xfsxOXcAHEVnEZHeOG_ANQ"
+      }
+    ]
+  },
+  {
     "id": 493352661,
     "type": "drone",
     "status": "confirmed",
@@ -202583,6 +202626,38 @@
       "other": 0
     },
     "description": "🔻 ❌ 💥🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494283801,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-15",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Interception — Tehran, Strait of Hormuz, Persian Gulf: tankers mines Strait Hormuz IRGC Navy",
+    "location": "Tehran, Strait of Hormuz, Persian Gulf",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⚡️ Two tankers hit sea mines in Strait of Hormuz: IRGC Navy📌 Tehran, IRNA — The Islamic Revolution Guards Corps (IRGC) Navy says two oil tankers attempting to leave the Strait of Hormuz under heavy US air cover were struck by naval mines and disabled.In a statement released Monday evening, the IRGC Navy’s public relations office said the explosions occurred north of Ghannam Island, east of the strategic waterway.​The statement said US Navy Commander Brad Cooper had personally contacted the tank",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
@@ -205127,6 +205202,192 @@
       "other": 0
     },
     "description": "🔊 Tehran condemns US attack in Iraq that killed three Iranians📌 Tehran, IRNA — The Ministry of Foreign Affairs has strongly condemned a US attack on a vehicle in Iraq’s southern Dhi Qar Governorate that killed three Iranians and one Iraqi citizen, describing it as a criminal violation of Iraq’s national sovereignty.In a statement issued on Tuesday, the ministry denounced Monday evening’s attack as a terrorist act by the United States and a flagrant violation of Iraq’s sovereignty and territori",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494261303,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Strait of Hormuz, Persian Gulf: IRGC Navy Four tankers explosions fires",
+    "location": "Strait of Hormuz, Persian Gulf",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 IRGC Navy: Four oil tankers hit by explosions and fires east and west of the Strait of HormuzThe IRGC Navy says four oil tankers were hit by explosions and caught fire in separate incidents east and west of the Strait of Hormuz.According to the IRGC Navy, two tankers struck sea mines while conducting illegal ship-to-ship crude oil transfers east of the strait, while two others, which had participated in recent oil-smuggling operations, struck sea mines in the western part of the waterway.Th",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/248a94dd29.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/HxX6omdTPKIJianpNX4iOss-icxtjFpn0kIiZ9ZVXcCNZACdNicDMx3EO4P03h8zOJIH-VH2tE7KhyaO0JGKwBKObVOGeJUYbeBaNsldKjOv_6c6FCp8w6GqEQceiNEWVwX0LkiZRk0dG2A-_9dcaxi2L-F1mFeVXxnHH38WOTlm7mJRhchUfwY4hQwBt1MUOOCE5rRoVJD4qROFJL-iy4HWk0JwY5WSik1wF43jXGSc3xbWqbHDxprCGDr4cIYDTps8v725x0OrL4ze0DJ7_TKORJ1zUeoOlhoKvm63iZZ8iVMFa9Uslg8rTIuvHTTFjiXZnBs9vDm-ZRzcmm-U-A"
+      },
+      {
+        "url": "https://t.me/enemywatch/65848",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/HxX6omdTPKIJianpNX4iOss-icxtjFpn0kIiZ9ZVXcCNZACdNicDMx3EO4P03h8zOJIH-VH2tE7KhyaO0JGKwBKObVOGeJUYbeBaNsldKjOv_6c6FCp8w6GqEQceiNEWVwX0LkiZRk0dG2A-_9dcaxi2L-F1mFeVXxnHH38WOTlm7mJRhchUfwY4hQwBt1MUOOCE5rRoVJD4qROFJL-iy4HWk0JwY5WSik1wF43jXGSc3xbWqbHDxprCGDr4cIYDTps8v725x0OrL4ze0DJ7_TKORJ1zUeoOlhoKvm63iZZ8iVMFa9Uslg8rTIuvHTTFjiXZnBs9vDm-ZRzcmm-U-A"
+      }
+    ]
+  },
+  {
+    "id": 494266926,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Riyadh, Yemen, Saudi Arabia: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Riyadh, Yemen, Saudi Arabia",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:In response to the killing of the Yemeni people, particularly in the capital, we carried out three operations deep inside Saudi Arabia today. The Al-Uthmaniyah gas facility in eastern Saudi Arabia, Aramco facilities in Riyadh, and the port of Jizan were targeted in these attacks.🇾🇪@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/JRRGCta9emWoGHRwljXbQnpkGcrcUIpX6_zB05uXEurOXEJSt7mpQI9EKkfQPDrv5NDkIi-HmloJe9FPTSrdykoUsUP3_uDsvT2OKc-TgcIbccKsTGtdj9zJhMit6z7P74iIQYHNUKhbd_dlYF1q-Cqqh2OwY1Uy-3ybxHuBSOukMI2oNaS-_SWV-vSxgMEfe7dpBXzfwncYyUtxyRWBzv3-iCIWL67Yh-BlWPrbOn8JTmHPyZXZ-_bYb-HBVumPXNK1NMIx-8sXkfZOojQS_a71Sun4TkmEwmQZXCtim4jwiH0Osrh2YXYjK84E2GIk4QlT4bW_k0FZ-ZDg0OVrBQ.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 494272550,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "TBD",
+    "title": "Unknown Airstrike — UAE: Explosion fire aboard tanker near coast",
+    "location": "UAE",
+    "coordinates": [
+      23.8,
+      54.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 Explosion and fire aboard an LNG tanker near the coast of the UAEThe UK Maritime Trade Operations (UKMTO) reported that it had received information about an incident occurring seven nautical miles southeast of Khor Fakkan, UAE.According to the report, the security officer of a liquefied natural gas (LNG) tanker stated that the vessel was struck on its port side by a projectile of unknown origin this morning (Iran time), resulting in a fire that was subsequently brought under control.🔻@enem",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/InnyZ_eaCGgeiBNcUUlzOb7nmRxcoXje9lyiQxShdAh1TNukQKDiLW8jsx1mQICLbGBl7ODrsZ4JrLLwSRa-Oyib14kQUQzeYVSXw4JpafeLd_Me7IxM3jeqQ3-bJ688AVMjUw-tC7kJD5EPd-gT8OPJq8F3DIlsxPHZ4h_N0MssRi2rLyiMpjr7RSkqQ1k0J4Ka_5Vo-sNwU9AZgR0qaNbp1xN7JYWy6r82bIPxRq-7qNU1zxybpbuIk05INPZj2iD3BhOq4iioZtjNl3uaKW6_8A--Ztl4PJyTZrAgz2FbkFtYeywVQKDVa4DzChyN8JwqdwwgYmPd64Hz8VWaFA.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 494278175,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "TBD",
+    "title": "Unknown Drone Strike — Iraq: Image martyr Hussein Yaqoubi martyrs yesterdays",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 🏴| Image of martyr Hussein Yaqoubi, one of the martyrs of yesterday’s drone attack by the terrorist American army on a vehicle in Iraq’s Dhi Qar province.▪️@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/fw30aexTkEdxRhJKpiOl6UDpZlkZKcfiF-PeE5uyH2uQ-_sNXRyGVVt5WiAmBBU3A-EtKhdvxUh6ttEQaTZTSLipQBANCmDNWFmABGdW5vWjhqr0ggV0BlZiWw1BIS7_D44d8gKSc7dsT5Et95g9bz-O-riKEQ1bMIYLHKfQ9vYlHlPF8IrD0jxNW9XZhU1mQyqe7KDJsGcqK0lE2_QeUHMJ80vS_qECCtNQqWpPP__ZpakSNCUZXf7oaWtcj_n4PuH1XJy-AFYSE7HHY7qpOuxVOujlGuXwzYc1Djtx_KbPJmDeAdjsvavgK4hhQSdbHrsqzWwc0qJZ8m4cbqry4w.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 494289428,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Tehran, Strait of Hormuz, Persian Gulf: Four tankers catch fire Strait Hormuz",
+    "location": "Tehran, Strait of Hormuz, Persian Gulf",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 Four tankers catch fire in Strait of Hormuz, IRGC Navy reports📌 Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy has reported explosions and fires aboard four oil tankers in the eastern and western parts of the Strait of Hormuz, saying the vessels were involved in illegal crude oil transfers and smuggling.In a statement issued on Tuesday, the IRGC Navy said two of the tankers hit mines and caught fire while conducting unauthorized ship-to-ship (STS) crude oil transfers east of ",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
