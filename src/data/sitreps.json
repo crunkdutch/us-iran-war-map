@@ -258928,6 +258928,36 @@
     "verified": false
   },
   {
+    "id": 1797907626257,
+    "type": "airstrike",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇶 | #IraqiResistance | Statement issued by the General Secretariat of the Islamic Resistance, Sayyid al-Shuhada Brigades:We received with great anger and profound grief the news of the heinous crime that took place in Dhi Qar Governorate, claiming the lives of a group of righteous martyrs, includ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1797907609971,
+    "type": "airstrike",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-21",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇶 | #IraqiResistance | Hezbollah Brigades:In the name of Allah, the Most Gracious, the Most Merciful.“And do not say of those who are killed in the way of Allah, ‘They are dead’; rather, they are alive, but you are unaware.”With great pride and honour, the Islamic Resistance, Hezbollah Brigades, ...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797763223046,
     "type": "airstrike",
     "location": "Bahrain",
