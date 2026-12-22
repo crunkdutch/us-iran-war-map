@@ -204921,5 +204921,69 @@
         "thumbnail": "https://cdn4.telesco.pe/file/TSKnjIBmAFj-cR2lKSdGvAVzWJb08xgI6JbrYyayKcLWLyQDT6pI6O3sXuXCseau_qkDsEKNUr9dyLmf_gBSmV1FQo-QwGTOqBoxiuA_avICfIloXymzM-fM1VBrYL5ad-D59QygU1_NFeCnV5TNA6Nll7wAuu143HRvLsqfx6kAo4oN7s1iNxRxPapEz-Apc8RJ81dTleeooyBRV_yBhx2DiJmyEOgNsaGY2M1nNT3vcaENP1tz4BRHGjRMDaCAxieM4-Iqbe3nQcrmDF3LjhTS3Bn63tlmiuM804fkX6jFkKg2KEla_BU-EXJpQY4a-xTLxerhAUHZe4g4w51bEQ"
       }
     ]
+  },
+  {
+    "id": 494227586,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-21",
+    "time": "TBD",
+    "title": "Unknown Drone Strike — Tehran, Iraq: Irans security chief vows painful retaliation",
+    "location": "Tehran, Iraq",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 Iran’s security chief vows painful retaliation against enemies📌 Tehran, IRNA – Secretary of Iran’s Supreme National Security Council (SNSC), Major General Mohsen Rezaei, says the country’s enemies, having suffered defeats on the battlefield and failed to achieve their objectives through economic blockade, have resorted to hasty assassinations, warning that a painful retaliation awaits them.In a post on his X account on Tuesday, Rezaei said Iran’s enemies suffered heavy defeats on the battlef",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494221970,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "TBD",
+    "title": "Ansar Allah Drone Strike — Beirut, Strait of Hormuz, Red Sea: Ongoing Developments December 2026 Iran Strait",
+    "location": "Beirut, Strait of Hormuz, Red Sea, Lebanon, Yemen, Saudi Arabia, Iraq",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⏰ Ongoing Developments: December 22, 2026🇮🇷 Iran / Strait of Hormuz• Iran’s Army Navy announced that an oil tanker caught fire after striking a naval mine east of the Strait of Hormuz. The Navy stated that the non-compliant tanker had disabled its navigation systems and entered a prohibited area before the incident, leaving it unable to continue sailing. The Iranian Armed Forces reiterated that safe passage through the Strait requires coordination with them and compliance with designated regul",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
