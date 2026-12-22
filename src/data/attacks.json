@@ -202663,6 +202663,43 @@
     "media": []
   },
   {
+    "id": 494295056,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-15",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Hodeidah, Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Hodeidah, Yemen",
+    "coordinates": [
+      14.7979,
+      42.9545
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:During the past 24 hours, Saudi warplanes launched 134 air raids and missile strikes targeting civilian areas in the capital Sana'a, as well as the governorates of Taiz, Lahij, Saada, Marib, Al-Jawf, Ibb, Al-Hodeidah, and Dhamar. The attacks were carried out by \"F-15\" and \"Typhoon\" aircraft that took off from the airbases of Khamis Mushait and Taif, and the missile attacks originated from Najran. The attacks resulted in ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/HgBxBmBO8Y3QWgY_ytByje4d-wA0BYXH_4pHe4Y0K5VfUSNuhwKyoJAroQwj9PaweMdi9ZQfKz2ewq_FiRyfMEG5Nogs6Yo8BVB-Fy0Uv8mSAkGmLBJsVKRqGcdrPEDS-58ka-5Frk7PpLhr9vNQHQeFWRp1lJN6hBMRioJiRxCnDRFLR16cezfErGPUmJyI4ywqyEebxK3Da_tlP5OGEmqlxqpxFIpTS4nBO8sCMpuXK7TdOiRFeChbLpb0KZVOCS2fkPoDbMOMhPgU6xZm_L_S-jyEEs2oXsPcyaHlgU-eqwvuW7Qn22a7Kt6uWabz3EBJMUjiopYAPzBDrK8_EQ.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 493566303,
     "type": "naval",
     "status": "confirmed",
@@ -205391,5 +205428,74 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494300685,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "TBD",
+    "title": "Unknown Drone Strike — Ali Al Salem Air Base, Kuwait: Breaking Reports drone attack targeting Salem",
+    "location": "Ali Al Salem Air Base, Kuwait",
+    "coordinates": [
+      29.35,
+      47.75
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 🇰🇼 | Breaking — Reports of a drone attack targeting Ali Al Salem Air Base in Kuwait.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494306315,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:At exactly 10:54 a.m., a Saudi combat formation of F-15 aircraft took off from Khamis Mushait Air Base and headed towards the capital, Sana’a. At 11:31 a.m., the formation carried out an airstrike on the Ahfad Bilal Camp, leaving dozens of martyrs and wounded, most of them women and children.The formation then departed the skies over Sana’a at 11:39 a.m. and returned to the same air base.This brutal crime, along with oth",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/FUgeoDVFbJ03e9XW-qcK3-kHhykQZV0G-FFQGy2yLAb9M3nTTLEmJCeIY8KrflAqFwUk9_Ea0a47VVx06VPwhfUNW1Qjrv9qd6L9ysv7wUtlaZ0D5FxlwXNyVUI83m5ifCo8UDGKYM1VDzVnJ6TaErxXbt-Rp3YuCcwlIfaBOSoR70mhPLIgTwZQg2ghEKSHawc-wlL8r1mSGeEv1Lu93nXUaKCNkFd219-T9mZIPt4Ypn8JabdsdlUgVtEfxWpraPrseq3EeMY2COsbDV3CKX8QTh9zBCMkCV1WjVoR6OWe1n4zlYb9USdBm30Xc3wcIYkOAnCbV3hcv9uELVgnFQ.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
