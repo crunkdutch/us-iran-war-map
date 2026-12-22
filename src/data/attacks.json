@@ -205497,5 +205497,48 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 494311946,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Iraq: Islamic Revolutionary Guards Corps name Lord",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 Islamic Revolutionary Guards Corps: In the name of the Lord of the martyrs and the righteous. Criminal America, a killer of children, after suffering a series of military and political defeats in its war against Islamic Iran, sought to cover up its incompetence and repeated failures by committing yet another act of terrorism. This act claimed the lives of four Iranian citizens who were returning from a pilgrimage to the shrine of Imam Hussein in Karbala, Iraq. The Islamic Revolutionary Guar",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/da5498c7a9.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/U0dcE2uCSaeR8YPbHp3TGoGr8G6JqBnyLB7jqOkPzMsBDdzW5ZAnIjv9_Wfe34DgzM8bhiCl1eKRN7N-CK1yTCGopQ4OdqMJkzBl75nEWkDiR1p62k6JA1BbU0qe6Aac-EOw4TJYzxDEPmT1j8HZTyeWxB-eG71HWXpV_gUdM6NzwJ5-cDKfoDYVZRLOmvVmRsafYYp8lnxEAJ3nP6SeGdnpzRTjgDztTDL1Ro4DTqDV8UCp-auZr4lzFMCVJZFuD-OOMFYbOoQE_0i2xKGXck1ZaN5zAxr9aUfzwPanYPx0dMeNHYnJOLLvwkvsP7xHPlKphjwv-gKpG4H2Rh6RWA"
+      },
+      {
+        "url": "https://t.me/enemywatch/65862",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/U0dcE2uCSaeR8YPbHp3TGoGr8G6JqBnyLB7jqOkPzMsBDdzW5ZAnIjv9_Wfe34DgzM8bhiCl1eKRN7N-CK1yTCGopQ4OdqMJkzBl75nEWkDiR1p62k6JA1BbU0qe6Aac-EOw4TJYzxDEPmT1j8HZTyeWxB-eG71HWXpV_gUdM6NzwJ5-cDKfoDYVZRLOmvVmRsafYYp8lnxEAJ3nP6SeGdnpzRTjgDztTDL1Ro4DTqDV8UCp-auZr4lzFMCVJZFuD-OOMFYbOoQE_0i2xKGXck1ZaN5zAxr9aUfzwPanYPx0dMeNHYnJOLLvwkvsP7xHPlKphjwv-gKpG4H2Rh6RWA"
+      }
+    ]
   }
 ]
