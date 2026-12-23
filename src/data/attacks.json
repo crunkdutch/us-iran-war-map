@@ -205604,5 +205604,80 @@
         "thumbnail": "https://cdn4.telesco.pe/file/U0dcE2uCSaeR8YPbHp3TGoGr8G6JqBnyLB7jqOkPzMsBDdzW5ZAnIjv9_Wfe34DgzM8bhiCl1eKRN7N-CK1yTCGopQ4OdqMJkzBl75nEWkDiR1p62k6JA1BbU0qe6Aac-EOw4TJYzxDEPmT1j8HZTyeWxB-eG71HWXpV_gUdM6NzwJ5-cDKfoDYVZRLOmvVmRsafYYp8lnxEAJ3nP6SeGdnpzRTjgDztTDL1Ro4DTqDV8UCp-auZr4lzFMCVJZFuD-OOMFYbOoQE_0i2xKGXck1ZaN5zAxr9aUfzwPanYPx0dMeNHYnJOLLvwkvsP7xHPlKphjwv-gKpG4H2Rh6RWA"
       }
     ]
+  },
+  {
+    "id": 494328845,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Airstrike — Strait of Hormuz: noncompliant tankers explode north Khasab east",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 Two non-compliant oil tankers explode north of Khasab and east of Musandam; U.S. fighter-jet escorts fail to prevent incidents in the Strait of Hormuz:IRGC Navy Public Relations Office:🔹Since early this morning, two non-compliant oil tankers attempting to transit the Strait of Hormuz through fake and unauthorised routes suffered explosions and severe fires after striking naval mines. One tanker was hit by an explosion north of Khasab, while the other was struck east of Musandam.🔹 The vess",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://t.me/enemywatch/65875",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/qEH_rrQzr_EPl8ThKrL1PaQTJAootbPoBky6uYmGs6pBi3g11zRRJI2YcXIFkgsD9oVep065cN85xjJjjTVLU2K-FxQYB1r3Ynipu3KxIotK9pydWy5QmVj0C7-eANq7rdH2waGfjPfbH2IXobXXCNn2HrquKZd5tsSKuBZQMO2-X9q_-TZOccjGxarUm-UR45asFp2vAwR2c4uw5fVJxs4W009o7Bz0is58TUqudWq6P00_PDRq90V16hf7R186At_khY1XWSKviNsjdOErEIvv8kY5aZgy_tr8_ovc2oXO4GX2Hev5n9dJj-dTkmC2nPo5drrunOS6jT0kF40Azw"
+      }
+    ]
+  },
+  {
+    "id": 494334480,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Drone Strike — Qeshm Island, Qeshm: IRGC says captured 13th American MQM170",
+    "location": "Qeshm Island, Qeshm",
+    "coordinates": [
+      26.95,
+      56
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 IRGC says it captured the 13th American MQM-170 drone south of Qeshm:The IRGC Aerospace Force says its personnel took control of the drone during a specialised electronic warfare operation and brought it down in the skies over southern Qeshm Island.According to the IRGC, eight of the 13 MQM-170 drones seized so far were captured by Aerospace Force electronic warfare specialists, while the remaining five were captured by the IRGC Navy’s electronic warfare and drone command.The IRGC also stat",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/kx1aYxtOyPIatuEfMHqJSHKQrVNpAw1x5tMNNSkxyCQ8AyMszGNKcKXeSVjXyk80KjPY-xMSmTXL9CfJ_Y6eNa5_n1iMcs5f_jLix35nYSsdvfsaZISDGy1q2gNNqEwt8gMPaIenNFybZug4J-zVqwMJIsUUMJl8khuwa0Ndou9CCvFU7rsc-_6jm0ZIlTqKg_WWDSCcNSxwZoFyJ975ydVxqePe80GVr6z-7SdVZLHyPrDL8zeGunIsUcXz_A8Yo1ONPNVhahs39T3MLyvpSRgfz8TLEQck3mYjH-h1knLG5_kDHMPZfnUsnutMP3mQZmPSBCHVXY-D49PNUlnoYw.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
