@@ -205212,6 +205212,38 @@
     "media": []
   },
   {
+    "id": 494323211,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-21",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Beirut, Lebanon: LebanonLoyalty Resistance Bloc Member Parliament Amin",
+    "location": "Beirut, Lebanon",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#LebanonLoyalty to the Resistance Bloc Member of Parliament Amin Sherri:– Burning the tree is not part of Hezbollah’s principles, and these are malicious accusations.– Burning the tree is a condemnable and reprehensible act. We respect the particularities of all religious communities and denominations.– Those who protected the nuns and churches in Maaloula would not commit such acts.– We were keen to ensure equal representation in the previous Beirut municipal elections.– One member of the Shiit",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 494221970,
     "type": "drone",
     "status": "confirmed",
