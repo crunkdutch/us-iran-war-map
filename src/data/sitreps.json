@@ -259570,6 +259570,36 @@
     "verified": false
   },
   {
+    "id": 1798008674011,
+    "type": "airstrike",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "In condemnation of the authorities’ attempts to cover up the crime of assaulting the demonstrators returning from the major national gathering in Beirut’s squares, which resulted in the martyrdom of Hassan Al-Mokdad and the injury of 28 demonstrators, and in rejection of the positions taken by the P...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798008684461,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonStatement issued by the Organizing Committee for Popular Movements:The Organizing Committee for Popular Movements denies any connection to the burning of the Christmas tree in Martyrs’ Square. The incident took place before the protests began, and the protesters extinguished the fire after t...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797950899743,
     "type": "airstrike",
     "location": "Tehran",

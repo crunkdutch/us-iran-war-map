@@ -205180,6 +205180,38 @@
     "media": []
   },
   {
+    "id": 494317578,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-21",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Lebanon: LebanonStatement issued Organizing Committee Popular Movemen...",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#LebanonStatement issued by the Organizing Committee for Popular Movements:The Organizing Committee for Popular Movements denies any connection to the burning of the Christmas tree in Martyrs’ Square. The incident took place before the protests began, and the protesters extinguished the fire after their demonstration started. The Committee affirms the peaceful nature of its movements and rejects any assault on or damage of any kind to public or private property.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 494221970,
     "type": "drone",
     "status": "confirmed",
