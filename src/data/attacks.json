@@ -201584,6 +201584,102 @@
     ]
   },
   {
+    "id": 494396531,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-13",
+    "time": "TBD",
+    "title": "Unknown Airstrike — West Bank, Gaza Strip: Occupied_PalestineHead Hamas Political Bureau Khalil AlHayya",
+    "location": "West Bank, Gaza Strip",
+    "coordinates": [
+      31.8,
+      35.3
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Occupied_PalestineHead of the Hamas Political Bureau Khalil Al-Hayya:– The Hamas Movement was founded for the sake of Palestine, and it will never relinquish its land, its people, its homeland, or its cause. It will continue along the path of the martyrs without compromise, and our appointment will be at Al-Aqsa, liberated.– We remember the founder of the Movement, Ahmad Yassin, Abdul Aziz Al-Rantisi, Ismail Haniyeh, Yahya Al-Sinwar, Saleh Al-Arouri, Mohammad Al-Deif, and all the other martyred",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494402178,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-13",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Israel: Enemy_MediaYedioth Ahronoth Hebrew newspaperThe Israeli Nati...",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_MediaYedioth Ahronoth Hebrew newspaper:The \"Israeli\" National Insurance Institute reported that the number of people injured in hostile operations inside “Israel” has reached 103,448, according to updated data. Of these, 88,688 people (approximately 86%) were added to the list since the October 7 attack and the war that erupted in its aftermath.It also noted that 27,157 of them suffer from disabilities exceeding 20%.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494407826,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-13",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Lebanon: Enemy_MediaYedioth Ahronoth Hebrew newspaper72 hours fightin...",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_MediaYedioth Ahronoth Hebrew newspaper:72 hours of fighting, rescue operations under enemy fire, and the loss of a soldier: The battle in Lebanon that the fighters of Battalion 77 will never forget.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493352661,
     "type": "drone",
     "status": "confirmed",
@@ -202700,6 +202796,70 @@
     ]
   },
   {
+    "id": 494385240,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-15",
+    "time": "TBD",
+    "title": "Hezbollah Drone Strike — Lebanon, Israel: Statement issued Hezbollah regarding Israeli aggression",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Statement issued by Hezbollah regarding the “Israeli” aggression against Lebanon:Yesterday’s Zionist terrorist aggression against Lebanon confirms that the “Israeli” enemy is continuing with its arrogance, occupation, and aggression against Lebanon and its people, and that neither concessions, direct negotiations, nor agreements of disgrace will deter it from doing so. It also confirms that changes in the faces and individuals within the enemy entity are merely superficial, as savagery and terro",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494390885,
+    "type": "rocket",
+    "status": "confirmed",
+    "date": "2026-12-15",
+    "time": "TBD",
+    "title": "IDF/Israel Rocket Attack — Israel: Enemy_MediaHebrew Channel Israeli army mistakenly carried",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_MediaHebrew Channel 12: The “Israeli” army mistakenly carried out an artillery strike toward a United Nations force in the Mount Hermon area. A number of people were wounded.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493566303,
     "type": "naval",
     "status": "confirmed",
@@ -203158,6 +203318,171 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494345753,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-16",
+    "time": "TBD",
+    "title": "Hezbollah Drone Strike — Tehran, Sanaa, Lebanon: Ongoing Developments December 1516 2026 Iran",
+    "location": "Tehran, Sanaa, Lebanon, Yemen, Kuwait, Saudi Arabia, Iraq, Israel, Qusayr",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🟡 Ongoing Developments: December 15-16, 2026🇮🇷 Iran• Iran’s Secretary of the Supreme National Security Council, Major General Mohsen Rezaei, said that when Trump withdrew from the Islamabad Agreement, Iranian officials concluded that a transformation in war management was necessary. He described the first major change as a restructuring of war management.• Rezaei highlighted the institutional learning system developed during the eight-year Iran-Iraq War, saying it had transformed young people",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494351391,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-16",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Strait of Hormuz: Breaking Ballistic missiles were launched towards",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494357030,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-16",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Airstrike — Strait of Hormuz: Breaking IRGC targeted violating tanker Strait",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494362670,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-16",
+    "time": "TBD",
+    "title": "Unknown Drone Strike — UAE: Breaking tankers were targeted drones coast",
+    "location": "UAE",
+    "coordinates": [
+      23.8,
+      54.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — Two oil tankers were targeted by six drones off the coast of Fujairah, UAE🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494368311,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-16",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Minab: consensus arrangement going fall apart least",
+    "location": "Minab",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "— If the consensus arrangement is not going to fall apart, at least raise your voices&#33; (1/2)Khatami and his associates have firmly set their sights on moving beyond the Wilayat al-Faqih system. They are counting on the naivety of those who claim to uphold revolutionary rationality but have become entangled in the filthy cloak of political consensus, and are advancing their treacherous plan. These short-sighted individuals, who serve as shock absorbers for the Western-oriented faction, have t",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/P8DhiQI8XqOeYx7rfqsNmvOp0FRstGokWcLeXIilg7hjTLarP0pSV5J1TirjM9dgmPnbSFFsM5o-1rn_PpxC4QjF5UG-PKR1RhNPppbc3DmBznERRZfjoWOUxU92GrHUpgv6bDs8OLRLtlDI_uT5hw46CEFN72c5ThVJqPNBad3dJSaxvCEpOQgKgXmE-o4u_V0Zj2UX42io4MrS2LXd2nbWEWZEDG7fe7KV-4M7fdC_mAG65cOGwq2ZNxJ7nVpvOdots7EJbUrOIHUl6VfX5wBknEskzXsQwvRf0uFRz2yeEEWFDhb_JYVHwkiT4mBuEwTDwQNPtidXgSigbla02A.jpg",
+        "type": "photo"
+      }
+    ]
   },
   {
     "id": 493659905,
@@ -203835,6 +204160,80 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494373953,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-18",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Sanaa, Hodeidah, Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Sanaa, Hodeidah, Yemen",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Over the past 24 hours, Saudi warplanes carried out 132 airstrikes and missile attacks targeting civilian sites in the capital Sanaa and the governorates of Taiz, Lahij, Saada, Hajjah, Al Hodeidah, and Al Jawf, using F-15 and Typhoon aircraft that took off from the Khamis Mushait and Taif air bases, along with missile attacks from Jizan, leaving civilians—including children and women—dead and wounded.This brings the tota",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/KfcfmtiaQYh93siHGu3kp-r0y7-AGsTPTpPtTptoFy5JpYRUxKO4YQ0tnO8_bqldFjOrGfatzdEtyLmWFL9cmOZlfDxYDCHgonKU2U0WAVfZwYF70l_Kp-F2R8U-9FoB6bB8RHaJAj14QPLkFa04NGiOwCbgzUves49NPa2gWqev5z0_fryidRmMgcAlW_ervNUqYVpky8V0MBdeanykX7ecXJ0RVx9GudWjeRhqjNqT-IaxdOjjhbLdtSpU40DMYE6WlUwaELy6i8vbXm6bB-cKq-6G1fJIkk6WCzBrDnUhS8U7DWEK2MsmH34bTZk21R5iP01Y9kbYIopm8GLU6g.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 494379596,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-18",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:By the grace of Allah, our armed forces successfully targeted the Sabya, Al-Madhaya, and Al-Usaylah electricity stations in the Jizan region. The strikes were precise and direct, causing extensive damage to the facilities and resulting in power outages across wide areas of Jizan.This targeting comes in retaliation for the Saudi enemy’s attacks on electricity stations in several Yemeni provinces.🇾🇪@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/vqHrtZLGLCBER4FqN9qR6MmgZSUJlKA8rsaZJZwn7QCcXT5jw-5fiRMT6eK6cY2Rd1B2FDgmLUEsnxsyr_M2LlMsIOPWKDzOYoqrBhfFdF8gNoPbHnYktgUKAkkXWLcA1Hk2Osdb27SFZrY29CkP9Sx96RPaCzeS_XOGy9-zNOLgIy1vkTZXm0YBmA2RRwZf0-1lyb2ZOe9YSjYof2sVkiRWOgjKEzMQ8QVNtT3wN2gI5qit3cZSAdVuDHwOD_iZUHSc7PP2GJikK_i21vVQdFkDgOCHxiJjyAQHcvplCEyEPf4Aj-Oy0wB-PgyR6ZmA2E6N_ObXZF5B9Y4jjx8Hzw.jpg",
+        "type": "photo"
+      }
+    ]
   },
   {
     "id": 493870178,
