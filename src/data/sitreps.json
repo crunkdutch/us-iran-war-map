@@ -256504,7 +256504,12 @@
     "source": "Hezbollah",
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "— If the consensus arrangement is not going to fall apart, at least raise your voices&#33; (1/2)Khatami and his associates have firmly set their sights on moving beyond the Wilayat al-Faqih system. They are counting on the naivety of those who claim to uphold revolutionary rationality but have becom...",
-    "media": [],
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/aRz1WpiKu-9WtCfgEsRgH-1mFAItMKC4gcOa1jpd228nVFHP6tWqpY6m1t7l43uViqxjVXmabbzsy3ASDKNWhfuc00s9smjqVzfRGB42nER498XxtJLXthUZuxT-Mo9A2Me0M8J0C0CWD8Al2ccRuLmCedZ0L3Fc6gYLYO-HNxMHwYSp2WpTqDiXfUj-epLJ-tLvIx-ZoY276vPZM0QpK5KT-SSxcxHbxk8vo9X3xfQNy-L7EP5tHDPcjN_e0G9dVqX4KkZfVhYZFuDpAKqTXNWQ_HCmYf7jlwmcLK-MwbcxdPuK8hBQ2-K8YSEzuel1jQhNv-_BzwiOH8fQXkcHDA.jpg",
+        "type": "photo"
+      }
+    ],
     "verified": false
   },
   {
@@ -260644,6 +260649,21 @@
     "source": "Telegram (irna_en)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "🌍 Iran vows legal action over Minab, Lamerd attacks as international cartoon expo opens📌 Tehran, IRNA – Iran is continuing legal efforts to pursue cases related to attacks in Minab and Lamerd, Foreign Ministry spokesperson Esmaeil Baqaei has said, stressing that evidence of the attacks have been d...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798116911378,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-23",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🎙 FM Araghchi visits Islamic Civilization Center in Uzbekistan📌 Tehran, IRNA — Foreign Minister Abbas Araghchi, continuing his itinerary in Tashkent, has paid a visit to the Islamic Civilization Center, the largest cultural, scientific, and educational complex in Uzbekistan.Just hours after his ar...",
     "media": [],
     "verified": false
   },
