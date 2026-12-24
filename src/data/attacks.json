@@ -206110,5 +206110,37 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494413475,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Drone Strike — Jask, Al Dhafra Air Base: Islamic Revolutionary Guard Corps Public RelationsBy",
+    "location": "Jask, Al Dhafra Air Base",
+    "coordinates": [
+      25.645,
+      57.7744
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 Islamic Revolutionary Guard Corps Public Relations:By the grace and assistance of Almighty Allah, and as part of the continued defensive successes of the Islamic Revolutionary Guard Corps fighters, an advanced American MQ-9 reconnaissance and combat drone was detected, tracked and shot down over the skies south of Jask at 08:41, using a modern air defence system belonging to the IRGC Aerospace Force.This was the 60th American MQ-9 drone belonging to the US military to be shot down. The oper",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
