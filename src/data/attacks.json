@@ -206206,5 +206206,69 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494430428,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-23",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Tehran, Strait of Hormuz, Persian Gulf: IRGC Fourth unmanned surface vessel destroyed",
+    "location": "Tehran, Strait of Hormuz, Persian Gulf, Oman, Port Said",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "💬 IRGC: Fourth US unmanned surface vessel destroyed in Strait of Hormuz📌 Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy says that it has destroyed a fourth American uncrewed surface vessel (USV) in the Strait of Hormuz.In a statement on Thursday, the IRGC Navy said its personnel detected and tracked a Global Autonomous Reconnaissance Craft (GARC) vessel before destroying it today.​The IRGC Navy said the incident brought to four the number of US unmanned surface vessels its forc",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494436081,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-23",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Airstrike — Tehran, Strait of Hormuz: Three tankers naval mines Strait Hormuz",
+    "location": "Tehran, Strait of Hormuz",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⚡️ Three tankers hit naval mines in Strait of Hormuz: IRGC📌 Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy has announced that three oil tankers exploded and caught fire after striking naval mines in the eastern and western parts of the Strait of Hormuz.In a statement, the IRGC's naval force said the incidents had occurred between early Thursday and the time of the announcement before noon. One tanker was affected east of the strait, while two others were involved in explosions i",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
