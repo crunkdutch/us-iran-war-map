@@ -206335,6 +206335,70 @@
     ]
   },
   {
+    "id": 494509661,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Israel: Islamic_RepublicIslamic Revolutionary Guard Corps American P...",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Islamic_RepublicIslamic Revolutionary Guard Corps to the American People:While your fathers are busy decorating Christmas trees, Palestinian fathers are trying to put up again the dilapidated tents that shelter their families after they have been destroyed by floods or yet another winter storm.While your mothers are preparing Christmas Eve dinner, Palestinian mothers silently shed tears so as not to deepen the sorrow of their other children, after being unable to feed their infants because of t",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494515328,
+    "type": "rocket",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Rocket Attack — Lebanon: Islamic_RepublicIslamic Revolutionary Guard CorpsWhile celeb...",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Islamic_RepublicIslamic Revolutionary Guard Corps:While we celebrate the New Year alongside our families, hundreds of thousands of residents of southern Lebanon are struggling to survive in displacement camps. Sixty-five (65) villages have been completely destroyed, while a large number of other villages have sustained partial damage. These camps remain under the threat of renewed bombardment.– Just a few months ago, these people had their homes and orchards and enjoyed relatively stable lives.",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 494424776,
     "type": "intercept",
     "status": "confirmed",
@@ -206664,6 +206728,38 @@
       "other": 0
     },
     "description": "🖥 Iran brings down US MQ-9 Drone over Persian Gulf📌 Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) says its electronic warfare specialists forced a US MQ-9 Reaper drone to land on the Persian Gulf after a 90-minute operation, before two other US drones destroyed it with Hellfire missiles.In a statement, the IRGC Public Relations Office said the operation began at 1:30 p.m. local time, when young electronic warfare specialists from the IRGC Aerospace Force disrupted the control syste",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494503995,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-24",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Naval Operation — Tehran, Strait of Hormuz, Oman: Iranian Navy Another tanker ablaze after",
+    "location": "Tehran, Strait of Hormuz, Oman",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔊 Iranian Navy: Another tanker ablaze after striking naval mine in restricted zone near Strait of Hormuz📌 Tehran, IRNA — Another oil tanker has caught fire after striking a naval mine in a restricted area east of the Strait of Hormuz, the Iranian Navy announced.In a statement on Thursday, the Navy said the vessel was sailing through a prohibited zone when it struck the mine.​The Navy added that the tanker ignored repeated warnings and navigational regulations before striking the mine on Thursd",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
