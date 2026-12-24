@@ -203485,6 +203485,81 @@
     ]
   },
   {
+    "id": 494492666,
+    "type": "rocket",
+    "status": "confirmed",
+    "date": "2026-12-16",
+    "time": "TBD",
+    "title": "IDF/Israel Rocket Attack — Israel: Enemy_MediaHebrew Channel Israeli army mistakenly carried",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_MediaHebrew Channel 12: The “Israeli” army mistakenly carried out an artillery strike toward a United Nations force in the Mount Hermon area. A number of people were wounded.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494498330,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-16",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Israel: Enemy_MediaIsraeli media sirens north were activated",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_Media“Israeli” media: The sirens in the north were activated by mistake: A truck collided with a control panel at one of the military bases, causing a malfunction.There are no suspicions of a security incident.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/54d5845693.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/sQlZHlpSeER_95nzts_4kpnkb3eY4AicV3NNvMx_CSQFZvW3q33a10YhGbf29dEqEdT2yfWIu_TwkcO8UGEnD0tTHmmcoKonvEGkWmKH62AWa-VlIJVo1oRa3martMNd7_EL7bQyef8BBRw7CxDryS0KR_ZpfxhRcIGG8b1BkSFNes7SQdFEx5xrJp_YRg5T2R8z-peBlDmJql_moebidfzjkdU3QI8M6KpSUIZEzzFJEy-9uHA__POrrKIyo-gM9Pj5MX1UunnHS7WOOYg9GOP90woVQwzgHFgxTOqib8wfObowRV_rebQ0NGQaNUcpIDTLVNIXSl0sYn76V6irhg"
+      },
+      {
+        "url": "https://t.me/mmirlb/41712",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/sQlZHlpSeER_95nzts_4kpnkb3eY4AicV3NNvMx_CSQFZvW3q33a10YhGbf29dEqEdT2yfWIu_TwkcO8UGEnD0tTHmmcoKonvEGkWmKH62AWa-VlIJVo1oRa3martMNd7_EL7bQyef8BBRw7CxDryS0KR_ZpfxhRcIGG8b1BkSFNes7SQdFEx5xrJp_YRg5T2R8z-peBlDmJql_moebidfzjkdU3QI8M6KpSUIZEzzFJEy-9uHA__POrrKIyo-gM9Pj5MX1UunnHS7WOOYg9GOP90woVQwzgHFgxTOqib8wfObowRV_rebQ0NGQaNUcpIDTLVNIXSl0sYn76V6irhg"
+      }
+    ]
+  },
+  {
     "id": 493659905,
     "type": "drone",
     "status": "confirmed",
@@ -206484,6 +206559,111 @@
       "other": 0
     },
     "description": "⏰ Ongoing Developments: December 24, 2026🇾🇪 Yemen• Saudi forces struck Al-Mokha Port, Al-Aroos Hospital and the 26 September School in Taiz. The hospital and school are located in Sabir al-Mawadim District, with the school situated in Jabal al-Arus.• Saudi aircraft carried out several airstrikes on the Amran Cement Factory in Amran Governorate.• Saudi aggression targeted the Qaa al-Qaidhi area in Sanhan District.• Yemeni Armed Forces spokesperson Brigadier General Yahya Saree announced three o",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494475680,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-24",
+    "time": "TBD",
+    "title": "Hezbollah Drone Strike — Iraq: Breaking Preliminary reports indicate that people",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🏴‍☠️ ❌ 🇮🇶 🇮🇶 | Breaking — Preliminary reports indicate that six people were killed in a U.S. airstrike targeting a vehicle in Jurf al-Nasr, Babil Governorate, Iraq.Local sources report that a U.S. Hellfire missile launched from an MQ-9 drone struck the vehicle, killing six members of Kataib Hezbollah.There are also initial claims suggesting that senior IRGC commanders and a close associate of Qaani may have been among those martyred. However, none of these claims has been confirmed, and the",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494481341,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-24",
+    "time": "TBD",
+    "title": "Unknown Interception — Qeshm Island, Qeshm, Strait of Hormuz: Irans Army Defense Force announced interception",
+    "location": "Qeshm Island, Qeshm, Strait of Hormuz",
+    "coordinates": [
+      26.95,
+      56
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Iran’s Army Air Defense Force announced the interception and destruction of an MQM-170 drone south of Qeshm Island, west of the Strait of Hormuz.According to the army, the drone was detected and destroyed using domestically developed air defense systems operating under Iran’s integrated air defense network.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/YkVz_PiElDqyi6FXHXqrwWlJ7ObcTLKntnCStdgt-0TdfTzWNkq4i-X_Pq4-x7eGgZ9XZsFku_aF97a58osO7TmcJEek_of2RmfzmRb3dsuBV5lpJ1c6WkDRQ3LtOOOiMR-3nW83dlPeZhdHq96EAh8UOgp9sJ2ZNsQT2mJMBCizTHYATL3fGVQkjznRp-D37X76PDwhNWHbov_2figSNch0J_CG7B4jLgd_q72RlPg3hWQv40CvwaOjuZVxjxJ4fypiIwHNEkr5gr9duJossQxZ9M0FYWAC-Seu9oOcS4tXlBjwuPt8bPaHok5bBM7pf35vbVF5_WaZU7ODqizy9w.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn5.telesco.pe/file/WwAAWvrqycJtraYcTT2ZqOrebeaAiS74F0cXJmCknHwUBdGrTOC_7lEhKvcmjrfSPzoysvko8A_VRKpMl1FrNQNfNZU4H_6CEU7SdRMu0Tfkbgz6fqu1byc48ketWkGalKnQzZQKiwcTRrzobeGkOOb20q7YWBtpKS8H23ubK6y6o71LWCt9n3AZ3uJKpOCkLoqEh2Dxld7WsqpkKYKyMhipKwcb_HGu3By7az_c0ggT0vwhJdeqC22u9pP-36vQBavpp88z1jQHtfIYL10TpKRox2i4mpWTLrWy7gScgok9iDoweTNujYKVM8QNvC7ABsPeI_kpxWkb_1R26H-srA.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 494487003,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-24",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Interception — Tehran, Jask, Ali Al Salem Air Base: Iran brings down Drone over Persian",
+    "location": "Tehran, Jask, Ali Al Salem Air Base, Persian Gulf, Kuwait, Iraq",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🖥 Iran brings down US MQ-9 Drone over Persian Gulf📌 Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) says its electronic warfare specialists forced a US MQ-9 Reaper drone to land on the Persian Gulf after a 90-minute operation, before two other US drones destroyed it with Hellfire missiles.In a statement, the IRGC Public Relations Office said the operation began at 1:30 p.m. local time, when young electronic warfare specialists from the IRGC Aerospace Force disrupted the control syste",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
