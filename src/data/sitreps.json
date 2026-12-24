@@ -260584,6 +260584,47 @@
     "verified": false
   },
   {
+    "id": 1798102543793,
+    "type": "intercept",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-23",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔊 IRGC downs 60th US MQ-9 drone near Jask📌 Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) has announced that its air defense forces shot down a US MQ-9 drone over an area south of Jask, southern Iran.In a statement on Thursday, the IRGC said the advanced reconnaissance and combat drone ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798102567420,
+    "type": "naval",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-23",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "The IRGC Navy destroyed a fourth US unmanned surface vessel, a Global Autonomous Reconnaissance Craft (GARC), in the Strait of Hormuz.📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/228a7dc067.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/AHE8MOI_xb6lkcHLynx-fA_9gmu79inUk047T3icYNS_ZSVOzSFf1-gWtCiCNsfrelS-31yI9GyzPkJk7pxNbBtpvLuGI0IdG8Gk3kTeZ_50ERUW2369sYwGohBVwKVOKo63QgbNSORBCfXwzAjTwBB95M9w9xuPkM40jDX00ATRlUJjRfUNZmK21XZ1KtbjzoAj9s8dWArMvuGU5QcDw2Fh2tsJbNk3ThQkR1maM1FXdET_vl7DmgWko91zWwMpC_RYmNbhShjPjyqFsQZ-ypJCf8Do7lbqkm-q17_7LeoPGvc4uGRVsi3ZgyroxOxjjwRKpILV3zDzcFTwWIv1-Q"
+      },
+      {
+        "url": "https://t.me/Irna_en/43518",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/AHE8MOI_xb6lkcHLynx-fA_9gmu79inUk047T3icYNS_ZSVOzSFf1-gWtCiCNsfrelS-31yI9GyzPkJk7pxNbBtpvLuGI0IdG8Gk3kTeZ_50ERUW2369sYwGohBVwKVOKo63QgbNSORBCfXwzAjTwBB95M9w9xuPkM40jDX00ATRlUJjRfUNZmK21XZ1KtbjzoAj9s8dWArMvuGU5QcDw2Fh2tsJbNk3ThQkR1maM1FXdET_vl7DmgWko91zWwMpC_RYmNbhShjPjyqFsQZ-ypJCf8Do7lbqkm-q17_7LeoPGvc4uGRVsi3ZgyroxOxjjwRKpILV3zDzcFTwWIv1-Q"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1797763223046,
     "type": "airstrike",
     "location": "Bahrain",
