@@ -260683,6 +260683,81 @@
     "verified": false
   },
   {
+    "id": 1798131392573,
+    "type": "intercept",
+    "location": "Jask",
+    "coordinates": [
+      25.645,
+      57.7744
+    ],
+    "date": "2026-12-23",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 The Public Relations Department of the Islamic Revolutionary Guard Corps (IRGC):At 08:41, an advanced American MQ-9 drone was shot down in the airspace over southern Jask. This is the sixty-sixth drone to be downed. The operation was carried out using a modern air defense system belonging to th...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798131358497,
+    "type": "drone",
+    "location": "Bahrain",
+    "coordinates": [
+      26,
+      50.5
+    ],
+    "date": "2026-12-23",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "+🇵🇰 Pakistan• A bombing struck a funeral prayer in the Qambar Khel area of Khyber District. Reported casualty figures varied during the day. Later updates from the provincial information adviser put the toll at 18 killed and 52 injured. Other reports gave figures of 17 killed and 23 injured, while...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798131440960,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-23",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🌲Wishing a Merry Christmas to all free people across the globe. Our prayers are with the oppressed Christian communities of Gaza, occupied Syria and Lebanon. May God free the oppressed Christians of Syria from the claws of terrorists. May they find justice, freedom and security, and may their suffe...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798131429496,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-23",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "⚡️ Pezeshkian: Diplomacy amid threats and sanctions yields no results📌 Tehran, IRNA — President Masoud Pezeshkian, in a phone call with his French counterpart, has clarified Iran’s stance on the recent regional developments, reiterating that although diplomacy is the preferred solution, it remains ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798131384608,
+    "type": "drone",
+    "location": "Baghdad",
+    "coordinates": [
+      33.3152,
+      44.3661
+    ],
+    "date": "2026-12-24",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "⏰ Ongoing Developments: December 24, 2026🇾🇪 Yemen• Saudi forces struck Al-Mokha Port, Al-Aroos Hospital and the 26 September School in Taiz. The hospital and school are located in Sabir al-Mawadim District, with the school situated in Jabal al-Arus.• Saudi aircraft carried out several airstrikes o...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797763223046,
     "type": "airstrike",
     "location": "Bahrain",
