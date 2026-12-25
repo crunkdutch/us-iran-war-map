@@ -204051,6 +204051,70 @@
     ]
   },
   {
+    "id": 494566376,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-17",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Interception — Tehran, Qeshm Island, Qeshm: Irans Army shoots down enemys MQM170",
+    "location": "Tehran, Qeshm Island, Qeshm, Persian Gulf",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "💬 Iran’s Army shoots down enemy’s MQM-170 drone📌 Tehran, IRNA — The Iranian Army has downed an advanced US MQM-170 drone south of Qeshm Island using the electronic warfare systems of the Army’s Air Defense Force.According to the Army statement, the drone was downed following detection and identification by domestically produced electronic warfare systems of the Army’s Air Defense Force within the framework of the country’s integrated air defense network, crashing deep into the waters of the Pe",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494572053,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-17",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Tehran, Strait of Hormuz, Oman: Four violating tankers catch fire Strait",
+    "location": "Tehran, Strait of Hormuz, Oman",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🌍 Four violating tankers catch fire in Strait of Hormuz in one day: IRGC Navy📌 Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy says four oil tankers violating maritime regulations caught fire after striking naval mines in the Strait of Hormuz on Thursday.In a statement issued late Thursday, the IRGC Navy’s Public Relations Office said two tankers suffered massive explosions and caught fire after striking naval mines east of the Strait of Hormuz and north of the Omani port of Kha",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493753796,
     "type": "airstrike",
     "status": "confirmed",
