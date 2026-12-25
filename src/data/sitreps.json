@@ -261237,6 +261237,21 @@
     "verified": false
   },
   {
+    "id": 1798210857581,
+    "type": "intercept",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-23",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonCommenting on Patriarch Rai’s Christmas Day remarks, in which he questioned the Lebanese identity and patriotism of an essential component of the Lebanese people, Hezbollah’s Official in Charge of Christian Relations, Hajj Mohammad Al-Khansa, made the following statement:We had expected, on ...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1798131384608,
     "type": "drone",
     "location": "Baghdad",
@@ -261314,6 +261329,21 @@
     "source": "IRGC/Khatam al-Anbiya",
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "🇮🇷 Islamic Revolutionary Guard Corps (1/3):To the American people:While your fathers are busy decorating Christmas trees, Palestinian fathers are trying to re-pitch the tattered tents sheltering their families, after they were destroyed by floods or another winter storm.And while your mothers are ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798210778493,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-24",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "💬 Iran condemns deadly terrorist attack in NW Pakistan📌 Tehran, IRNA – The spokesperson for Iran’s Foreign Ministry has strongly condemned Thursday’s deadly terrorist attack in northwestern Pakistan, which left dozens of civilians dead and injured during a funeral ceremony.Expressing sympathy with...",
     "media": [],
     "verified": false
   },
