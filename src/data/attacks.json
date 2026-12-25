@@ -204115,6 +204115,81 @@
     "media": []
   },
   {
+    "id": 494611820,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-17",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Israel: Enemy_MediaIsraeli media sirens north were activated",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_Media“Israeli” media: The sirens in the north were activated by mistake: A truck collided with a control panel at one of the military bases, causing a malfunction.There are no suspicions of a security incident.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/54d5845693.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/kw6CGDThzudbjsRMCcQDOe6jFgQWznDqbRITvVqdVPITq-JvqPphDtAE1I-LBIPzp1bFb_NLEoasEJ9KnzKInxJbztaG9PG8pSPCaqpW95wNSgkwsYASErBU5aJ_YGpzycahKbDmwa8XwlnxjDqFul3q7FkppatecZHcvEBVsymXhOA_f6GJjW9tr1qO9wzTdIjk2AKWW_vRWlPDoHWdbR5OwMM9CWIVSCkZ_ivrPdYguC8nvg6J9jGWEHbb9iosk9T1jtof8ObcGSsDBd86P4r_SiskhHUiok_S4OjFKGciNNOl6-3NHwXd_KGro0LrjhjsufRqUuW0PtUvRr1xug"
+      },
+      {
+        "url": "https://t.me/mmirlb/41712",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/kw6CGDThzudbjsRMCcQDOe6jFgQWznDqbRITvVqdVPITq-JvqPphDtAE1I-LBIPzp1bFb_NLEoasEJ9KnzKInxJbztaG9PG8pSPCaqpW95wNSgkwsYASErBU5aJ_YGpzycahKbDmwa8XwlnxjDqFul3q7FkppatecZHcvEBVsymXhOA_f6GJjW9tr1qO9wzTdIjk2AKWW_vRWlPDoHWdbR5OwMM9CWIVSCkZ_ivrPdYguC8nvg6J9jGWEHbb9iosk9T1jtof8ObcGSsDBd86P4r_SiskhHUiok_S4OjFKGciNNOl6-3NHwXd_KGro0LrjhjsufRqUuW0PtUvRr1xug"
+      }
+    ]
+  },
+  {
+    "id": 494617505,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-17",
+    "time": "TBD",
+    "title": "Hezbollah Missile Strike — Lebanon, Iraq: Islamic_RepublicIranian Foreign Minister Abbas Araghchi Unit...",
+    "location": "Lebanon, Iraq",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Islamic_RepublicIranian Foreign Minister Dr. Abbas Araghchi:– The United States and the Zionist entity were disappointed after failing to defeat us militarily, so they have once again turned to relying on sanctions and blockade. However, our people will not bow to these measures.– We consider Iraq’s security to be part of our own security, because the United States and the Zionist entity may exploit insecurity.– The US President has said several times: “We sent weapons to Iran’s opponents, but ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493753796,
     "type": "airstrike",
     "status": "confirmed",
@@ -207251,6 +207326,102 @@
       "other": 0
     },
     "description": "📄 US’s war on Iran hits dead end: IRGC spokesman📌 Tehran, IRNA – The spokesperson for the Islamic Revolution Guards Corps (IRGC) has emphasized that the “war waged by the warmongering US rulers against Iran has completely reached a dead end” and that an economic blockade cannot bring Iran to its knees.Brigadier General Hossein Mohebbi made the remarks on Friday at a press conference regarding the “IRGC’s New Year congratulatory message to the American people,” released earlier that day.​He sai",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494594771,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-24",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Gilan, Dubai, Sanaa: Ongoing Developments December 2426 2026 Yemen",
+    "location": "Gilan, Dubai, Sanaa, Aden, Riyadh, Strait of Hormuz, Yemen, Kuwait, UAE, Saudi Arabia, Iraq, Israel",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⏰Ongoing Developments: December 24-26, 2026🇾🇪 Yemen• Saudi aggression targeted the capital, Sanaa, in airstrikes. A subsequent strike reportedly hit the floodwater drainage department near Al-Thawra Park, north of Sanaa. Al-Rahma Mosque and neighbouring civilian homes in Al-Thawra District were also reportedly damaged.• Saudi airstrikes targeted Al-Qubaytah District in Lahij Governorate, injuring one civilian. A separate strike on the Dhamran area in the same district seriously injured three c",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494600453,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-24",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Kuwait: Violent explosions rock Kuwaiti portsenemywatch",
+    "location": "Kuwait",
+    "coordinates": [
+      29.3,
+      47.7
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 ❌ 🇰🇼 | Violent explosions rock Kuwaiti ports🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494606136,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-24",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Strait of Hormuz: Iranian militaryTwo tankers involved incident east",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Iranian military:Two oil tankers involved in an incident east of the Strait of Hormuz caught fire.🔻@enemywatch",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
