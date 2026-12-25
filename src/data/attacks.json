@@ -207142,5 +207142,80 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494577731,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-24",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Strait of Hormuz, Oman: IRGC NavyTwo violating tankers exploded caught",
+    "location": "Strait of Hormuz, Oman",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 IRGC Navy:Two violating oil tankers exploded and caught fire after striking naval mines, one east of the Strait of Hormuz and the other in the waters north of Ghanam Island in Oman, since dawn today until now. According to the received report, both tankers were participating in a mission to transfer and smuggle oil by ship-to-ship (STS) method.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/228a7dc067.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/AHE8MOI_xb6lkcHLynx-fA_9gmu79inUk047T3icYNS_ZSVOzSFf1-gWtCiCNsfrelS-31yI9GyzPkJk7pxNbBtpvLuGI0IdG8Gk3kTeZ_50ERUW2369sYwGohBVwKVOKo63QgbNSORBCfXwzAjTwBB95M9w9xuPkM40jDX00ATRlUJjRfUNZmK21XZ1KtbjzoAj9s8dWArMvuGU5QcDw2Fh2tsJbNk3ThQkR1maM1FXdET_vl7DmgWko91zWwMpC_RYmNbhShjPjyqFsQZ-ypJCf8Do7lbqkm-q17_7LeoPGvc4uGRVsi3ZgyroxOxjjwRKpILV3zDzcFTwWIv1-Q"
+      },
+      {
+        "url": "https://t.me/Irna_en/43518",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/AHE8MOI_xb6lkcHLynx-fA_9gmu79inUk047T3icYNS_ZSVOzSFf1-gWtCiCNsfrelS-31yI9GyzPkJk7pxNbBtpvLuGI0IdG8Gk3kTeZ_50ERUW2369sYwGohBVwKVOKo63QgbNSORBCfXwzAjTwBB95M9w9xuPkM40jDX00ATRlUJjRfUNZmK21XZ1KtbjzoAj9s8dWArMvuGU5QcDw2Fh2tsJbNk3ThQkR1maM1FXdET_vl7DmgWko91zWwMpC_RYmNbhShjPjyqFsQZ-ypJCf8Do7lbqkm-q17_7LeoPGvc4uGRVsi3ZgyroxOxjjwRKpILV3zDzcFTwWIv1-Q"
+      }
+    ]
+  },
+  {
+    "id": 494583410,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-24",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Drone Strike — Tehran: Iran hits dead IRGC spokesman Tehran",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📄 US’s war on Iran hits dead end: IRGC spokesman📌 Tehran, IRNA – The spokesperson for the Islamic Revolution Guards Corps (IRGC) has emphasized that the “war waged by the warmongering US rulers against Iran has completely reached a dead end” and that an economic blockade cannot bring Iran to its knees.Brigadier General Hossein Mohebbi made the remarks on Friday at a press conference regarding the “IRGC’s New Year congratulatory message to the American people,” released earlier that day.​He sai",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
