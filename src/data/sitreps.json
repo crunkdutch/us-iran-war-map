@@ -261806,6 +261806,36 @@
     "verified": false
   },
   {
+    "id": 1798261385563,
+    "type": "airstrike",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-24",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Iranian Armed Forces:Two oil tankers involved in an incident east of the Strait of Hormuz caught fire.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798261403883,
+    "type": "missile",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-12-26",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "⏰ Ongoing Developments: December 26, 2026🇾🇪 Yemen• Saudi aircraft carried out an attack on the capital, Sanaa, according to Saba News Agency.• Heavy fighting continued east of Taiz as Yemeni forces advanced toward the city. Saudi warplanes carried out airstrikes in an attempt to hinder their progr...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797763223046,
     "type": "airstrike",
     "location": "Bahrain",

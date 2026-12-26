@@ -207425,5 +207425,37 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494623191,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-26",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Sanaa, Persian Gulf, Lebanon: Ongoing Developments December 2026 Yemen Saudi",
+    "location": "Sanaa, Persian Gulf, Lebanon, Yemen",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⏰ Ongoing Developments: December 26, 2026🇾🇪 Yemen• Saudi aircraft carried out an attack on the capital, Sanaa, according to Saba News Agency.• Heavy fighting continued east of Taiz as Yemeni forces advanced toward the city. Saudi warplanes carried out airstrikes in an attempt to hinder their progress.• Sanaa forces called on Saudi-backed forces in Taiz to surrender through loudspeakers, assuring them of their safety.• Yemeni forces launched missiles at positions and military gatherings belongi",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
