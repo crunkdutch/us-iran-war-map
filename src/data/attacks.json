@@ -207427,6 +207427,38 @@
     "media": []
   },
   {
+    "id": 494628878,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-25",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Tehran, Strait of Hormuz: Four tankers naval mines Strait Hormuz",
+    "location": "Tehran, Strait of Hormuz",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🖥 Four oil tankers hit by naval mines in Strait of Hormuz since early Friday📌 Tehran, IRNA – Islamic Revolution Guards Corps (IRGC) Navy has reported explosions and fires aboard two more oil tankers in the Strait of Hormuz, bringing the number of vessels involved in similar incidents in the strategic waterway to four since early Friday.In a statement on Friday night, the IRGC Navy’s public relations office said the two tankers caught fire after striking naval mines in waters west of the Strait",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 494623191,
     "type": "missile",
     "status": "confirmed",

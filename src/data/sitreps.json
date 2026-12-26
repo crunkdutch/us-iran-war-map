@@ -2172,6 +2172,21 @@
     "verified": false
   },
   {
+    "id": 1798268565880,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-02-28",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔊 Pezeshkian: National unity key to overcoming Iran’s challenges📌 Tehran, IRNA – President Masoud Pezeshkian says national unity between the Iranian people and officials serves as an essential factor to overcome the country’s current challenges, as he marked 300 consecutive nights of public gather...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1785851238980,
     "type": "airstrike",
     "location": "Strait of Hormuz",
@@ -261818,6 +261833,62 @@
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "🇮🇷 | Iranian Armed Forces:Two oil tankers involved in an incident east of the Strait of Hormuz caught fire.🔻@enemywatch",
     "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798268533662,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-24",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "Christmas celebrations in IranIran’s Christian community marked the birth of Jesus Christ on Thursday evening, December 24, 2026, with church services and prayers at St. Gregory the Illuminator Armenian Church and the Chaldean Catholic Church of St. Joseph in the capital, Tehran.https://en.irna.ir/p...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/LkUD9yr1lVz0ONzMS4oU3oG2r5cvCIdSfxJNoOr_gIUY5UxHlUJyfVdgEOnLQe9hdi99pMv8qCR4iOnc2DqsqE7rAmSqz1oYbwgL_J7m1Rda_DnOUkBCxzoMDnni99Y3Y-7LSAfE7ODIumb7mWGMi28iZ5q2ZD2zV4wxc97QQJJv6rB8HR_viku5jrPCaw2SvfbD8kfYh2FpmuJDYzzDKHLxEnZLpl-0PTwHIRHmjpojbrBsQOAbc3CPUdpBikH26ah02ju4Oif_4SLkp1cDy32-gTPcWBPL9L8m8S5lS4fKJnzFc77TYOkL3iyK01-tSnLnJCVMttWUuyuQmqEhaA.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/YI-A6DJiWoGDjl_LnqBhbprqZvpcDzuGRsDizbtzXp7zgEkENrFqY6JXjNtn9wB7GWgao583MN-Q8PEYFaj9dzGIlMYBlQI3-3IoXNS6aKmx7I09Y_QkaPh6V3VqecckSk1GEZJMDaedcV6aptJ97vX09GUQPl3ze9bCP_cWwwd0td8d6XkEDANR5xVgceOrXL56SoK2aNhYUkjmjcFipJspIsSvCjjpaJkFmpPM2PZXBDIq_qjoPI1xWl4eeauprF5H11dsEtEuKzXPexYhVpcYUyHUEyb7BNGpxVfh-QumozB8fOqad92i-cI6Tl52mHpH6dCVKLipxcK3o6Gn1g.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/Ublf02mijJz-7sYzKj7j6jerqZPKWraIdbXoegmv7fVWXUtJ1_fYwQLrrF9dGOTzfFWrW0P7KXEWwY4fJ7sS6LN8fIrT678IaWm1lJdaB3vkJjzT5MXmhqClsI8yqVg2J74xyNV3RKGpw5MYXScC9Gcl1PQoP60sh5S6eZwJbvCTHA_PT8Lu_Uzwvwr4oSE9sXP9aZbscN-AEvbxeWfq3pFNzFWc1HlKgVr6EIiXrZi6Mx_PS9mZVFffEVW0AEb2zvUWEjr26FhOMC9VzdLXGlXxmDKQOkITx4s8iINiT1HGzRpQC-1uZSO8O6yNi7CYrvydlXVrgyJzYNHFEGRgNA.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/h9g5QdgGYQt5sQg1C31ffJIpQb0yhQD3ub3wd1iM18viyS485NO_GJMGIdczbEF0WAwqxqN65GRWedtW0FM3VPQBrElrZGcvrRYd6C1NVgwVHRJIMBuNQ6Cgvf1tBLcViLRA1pdNZ057hdhoIRVPbCYSOtJ31YBKdj9iDLa2ArzTkmtDj934HDCNef-ybl79BbodD5Spt0MGZ01Or4xkU_R2EQeoACgj2cGRn-3R104-IBe8l0XPhBErzKfyIml1dXsgYEvFjnBIu99XnXgUBALYkqMf50rU5oYYHg4XufYo_N1gLTBhusFLuHlLrF9p3pihm0ZLRopsIWDc_eDUPg.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/k22-rL1sO2I3IOvOwp416rzm2H7jtcSFAJOwstUQRwEdKfw_pd2up5zotEGeSqkYjTa8HgT4D_QDn6U0MJmo2SvG8XN3y0JyaDSFPOW2TEbwSv1i5usWqAX2jKHXEp4gBfHyRHlpbkOq9MPJJngEYGebhEnqOHtlhEI6PKyP5LfCz4112sY7YaQAkcc8u2tHcfwLjKtHFjWmPVEzzwM2btSW3kSdTOY3mtlvAgE-3iP8i3CtmcD8rQifirbuEKpZbDQABVjCDeEoXF5KTKjSQWAfSQAiaB_-sxD0iAvrplvfyWoeRsifvc5JplWCtRrqzO8KgdwjvrDw0XJhohkAFg.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/g0tutpbZ_87EWmL0Om6gEDc0CXpnHzlQIP3C9-fe4UtX3Zj8Z-7Smi0eiwWyINQr7lozE0HTgtw1yj1Ywgf4HLZCSIJ-E4rVa_YT-MXd60c_Zzg15aB89t9mUE_L1RnqibsDFHKz5idsTvrqwZcSkuglW3ww666iN5Wa36gH7LS_pdXStpMeMtyPm-i_PavzYQJXZivufl9LkfTl3otgYmTBvblnIc8s9PgTftVxlTnkFeIarjQUClPhjpXBYznE-BgPLRxc1hJU2T940o2Y6_y-pDh20-QSnnAWYg3uPoA39C3GoDa7x6CmFhXLZGcBmpT3bR4taNnClFeF9Nw88A.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/N4jqZ1mysOrdKbyym8hSZ36hNX6eUPRltRX3fTftrqJLosS0skzljIOi1GqtWLgkTg9GMIvASAqRwSLkMYj9x_ke6MmXe0CMfMQyGtDmmFt2YxsjFVgt0QBie1IYLM7jJu1OXWjx_57cxRsN4YkpMsqjQOreiQ4vG3sHokyn4j1aunHldyahwKtKRBd3tzno1ksoK01hTUeF-blQPpu3ZmtXKkDCDE8l55JiBje5TaKevfY2jee5ludxmXc8rR5zU9gR3ipEk1X8koNBliNXsNHI9us9ZaO3HZS9FfikrJld9TDxsTr2iyBhKmOiN3qXXm4mrOtd3cQqWSkdLVVN_g.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/qBGkAZB6s3izHR1ES1y6cI5Y_3ydp12jOcvJLBsp9BzDOVShdnLtreMxwdbEGAZt_g8Dy4pWkZ44AHgb6BDeVmt1Qjwi8GjxbPedgGTN4vdXSLye_UqRhxRoh6QudfHOkFJv45kB0mbNPBMxSVkZFYB68oEruEp1gmsnkzKlT3aWN5BQfdt3JBcT-BwRItm59wQykPnkerX9FxTsnLmxKIF5m5DEhDN8CQMf5qlvoJdJj2CGTONFUruk__IVOHgOwzTiyxyFz8Mvj4oQTTtOTIQIUerXruThw-1Jhk5tiuKmR2gAQqhs7cj9zkgZS5aJSwEg6_oPpeGL-sa1LQmLPA.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/KvmseCEIGNSr62WvFg462IiTK0npLrnR5FyuPTWe4xKWKIRAvfoI2FHmCg9xpBhByU21rre3Dkhx12vfE4Ao0JvTG7kHLO5FnrzYzU-6W3BSw5pLXXyr06fYGpiQPEvOOlFYfITDyKGuEedkPJZFODYSL43vHWoTT9rX7y2jofdZjnWU3xkeTxCQop_m2d1Kx-w4nTutTNSu7jiQyi7U7g3Rbr0EcsmYHRpTMiQcPrP3BprYiRrAtj8VmB3kDbh4JmXOQ89hTLfcgmIkaVNPjgREmUuZdacakffqfH4HPHxK_7vtaAmguSi6XEskYp8znQqQZJYCwdwnB20Yd6qe8A.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/l3XsoBnXaj2zMTFYOg8OjjleLyak50kFzuHpMQ9g1KGngxhIpqaCD575B9TbPY9LRxQWdQsBaGeSgRhe5GmzPdTD42XjAOMv4RzmDfHJBYf7iR5MG7eNa38uQ1tXGTaIMqwbuJR60PpBi35T1WDYwALNh22I2694nS8hlG-FJLEk5xY2RriSeAoZzPEF6bV5vWqwkwc9DTY9kIaDpIe4imJJNggEa4AtjQ9advBsF-BsZd4HDQSj8S83q07ndC1yj2n3-iZE13o-txKdc6Vxcj7BjBm4fxtthGsWf_P7WEVEqmu0-jjOWY0BbmdESj211WKJuSYlVmbbwWRoGszm0w.jpg",
+        "type": "photo"
+      }
+    ],
     "verified": false
   },
   {
