@@ -262114,6 +262114,21 @@
     "verified": false
   },
   {
+    "id": 1798290229341,
+    "type": "intercept",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "date": "2026-12-25",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇱🇧 | Statement issued by Hezbollah regarding the indictment related to the Beirut Port explosion: Six years after the tragic Beirut Port explosion—a catastrophe that brought immense suffering, despair, and pain to all Lebanese—and following six years of malicious, politically motivated smear campa...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1798261403883,
     "type": "missile",
     "location": "Sanaa",
@@ -262140,6 +262155,66 @@
     "source": "IRGC/Khatam al-Anbiya",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "🎙 Iran will defeat enemies at every stage: IRGC commander📌 Tehran, IRNA – Islamic Revolution Guards Corps (IRGC) Commander, Major General Ahmad Vahidi, says that Iran’s Armed Forces will defeat their adversaries at every stage and remain resilient against any threat.Vahidi made the remarks on Satu...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798290270213,
+    "type": "airstrike",
+    "location": "Aden",
+    "coordinates": [
+      12.7855,
+      45.0187
+    ],
+    "date": "2026-12-26",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 | Yemeni Armed Forces:In the name of God, the Most Gracious, the Most MercifulBased on the directive of Brother President Field Marshal Mahdi al-Mashat to activate the presidential amnesty decision, the leadership of the local authority in Taiz Governorate coordinated with the Yemeni armed forc...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798290272263,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-26",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔻 Araghchi receives copies of credentials of new Lithuanian, Bangladeshi ambassadors to Iran📌 Tehran, IRNA — The newly appointed ambassadors of Lithuania and Bangladesh to Iran have submitted copies of their credentials to Foreign Minister Abbas Araghchi.Marius Janukonis, Lithuania’s ambassador ac...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798290266589,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-26",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📡 Iran U-20 football team to travels to Iraq’s Basra for friendly matches📌 Tehran, IRNA — Iran’s U-20 football team traveled to Basra, Iraq, on Saturday to play two friendly matches against the Iraqi U-20 side as part of preparations for the 2027 AFC U-20 Asian Cup in China.Ghasem Haddadifar’s squ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798290191572,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-26",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔊 Araghchi meets Azerbaijani president’s aide📌 Tehran, IRNA — Foreign Minister Abbas Araghchi has met and held talks with an aide to the president of the Republic of Azerbaijan.Araghchi met with Hikmat Hajiyev, assistant to the Azerbaijani president, who is in Tehran for consultations with senior ...",
     "media": [],
     "verified": false
   },
@@ -262178,6 +262253,10 @@
     "media": [
       {
         "url": "https://cdn4.telesco.pe/file/ignX7abvyRG40xcvPN-upbiebnsIlqlqr87sMgkm5BO8vE6zVJ-bCLlPUmCOaWbkTyFB28CopsrKnGUs7g2_0ldC94nUJb5NsX1_5fyxpiyR2xO95aakOqs7vVbQvqf2M4aExb96B1dBRXDoKbqhfik1cd2wDdsPv3ES6s6esOGVSMpYovvB9a1qdYn78TfajRjWrUFaiuKJ8-tScg9H6jfI07M_9bHUBtudM5UsYMVOI365zvnuWyT7UyxCqbj_P53fO_s8VoSEUzJ154t7AA0NJQWkJVJp01NR6ttF79htUI8XMJ7Rl2W-dbmWkl14BmCcglqocD42cIDFQBoIgw.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/SPpl0K0crJWMg-n03P4WsGdO0L8ku4qu5dx-SaZQQ806AcMOuXjXhh6e7kP1-O7I56xGi8pXHcTA70_cRbPPWGYEk_S4wVTLfL_iPLNx5EbPb8N6C5s5pxuLg6vCUJDPcuTZdLKmmPlgeJMsvavyDX2PF8aK-UZahASDPiLGeaGInvpP9YF4Bt51xuVb6_uB1XCqhoiuqGgBL0Mwa5GIAH1SRsq0d1xIqcgBGFct9mXmgNx4l6NYIrNbROdtIELFWovaXiQB-K5ElzzYf90dJ1GO2kTPeOSK36bNf7ZhshW1IsrvfT8oowSiIRQYgcADxQJQmiRaq_c3_7sfwCJwDw.jpg",
         "type": "photo"
       }
     ],
