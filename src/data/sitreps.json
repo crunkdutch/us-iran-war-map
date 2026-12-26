@@ -258591,6 +258591,10 @@
       {
         "url": "https://cdn5.telesco.pe/file/Kh_nfEoZxupnaarac3Qyyx38DXSALw22VgEUHe-bHjCd5aeTJ6GULQJGF7hO-jYsHjx09JrD7yf4KiwWIHzBm4PNeqBRD2AUHUvJpeQ9jrA8pezC_ilbfCEDwWeF6fy7yVNLKucr9kLWFKltC3dIlOVWzI4c-Cfu6FjKNhBdMtGiY_McwotPGHLkZZohvzA8PK7MzfagXV3bGo57ZINCJVwc7AI3h9R7cA31vX3Pg_MYtDKaJAqjo_ci1tEMZFtmcISVO110nrH3dfbwC0VAoT7axB5O2xSrGH069KzMpSA3w6rQG9ngaxLm3jaaLztZTCxVjA049frtthqFqYTh3Q.jpg",
         "type": "photo"
+      },
+      {
+        "url": "https://cdn5.telesco.pe/file/P2JEMS_uj3yMOQN9l5_ieQtN9SIhRX2-pgellmqTT-CnjCrVJeLEIxkUlWbIZbCgZ81AknNcasPF7f4Sz0Z4g72T_wvownXEoFQcpy_3p2GalH29SljrYWiyF8YC3fsESipqdyoiqwhRIlK9zMGkUD4-7P7WO2A_8oKDts0AtkCrin3P7tKQDkMwlP_LOhOBxbUsiQMGhyzCVs-_UHDbrWU9Ci2bUO_15JcSYi0QzjFBPHw5joSfXmN5f2AL6xoN7jE6teDCmX65bIas84qOMIaM9uz0PvuX7CVyy4EKOyvF3CG0ZtgZBlGXFmn3sD1mc5isCSBk0nrrhXj9NJup5g.jpg",
+        "type": "photo"
       }
     ],
     "verified": false
@@ -258768,6 +258772,10 @@
     "media": [
       {
         "url": "https://cdn5.telesco.pe/file/KfcfmtiaQYh93siHGu3kp-r0y7-AGsTPTpPtTptoFy5JpYRUxKO4YQ0tnO8_bqldFjOrGfatzdEtyLmWFL9cmOZlfDxYDCHgonKU2U0WAVfZwYF70l_Kp-F2R8U-9FoB6bB8RHaJAj14QPLkFa04NGiOwCbgzUves49NPa2gWqev5z0_fryidRmMgcAlW_ervNUqYVpky8V0MBdeanykX7ecXJ0RVx9GudWjeRhqjNqT-IaxdOjjhbLdtSpU40DMYE6WlUwaELy6i8vbXm6bB-cKq-6G1fJIkk6WCzBrDnUhS8U7DWEK2MsmH34bTZk21R5iP01Y9kbYIopm8GLU6g.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn5.telesco.pe/file/C51E8dpLrj9MANI0wxY-1HKULVfBi1uuTgd22eJDjLidiRLR4wQ6RFPV8iUhtLTUQC63wKz591BnbWJk5oPbMgDiKwfKwYa5kYa89Yeah42mcsMLgo6T7dQk0vjwzsooVJjqiMZfSqSQ2ZlvrcbzubBqsnedBz0KpNBleDstdztQcrxr9NGdXix3pCq8wkNcwd5bUSMNYgd52-7cmEL2EdNjYnsd4pJ-oktWxlSIbl2k5SujpLNMyj0IM_ptw1e61D11Stc7syNHCPZGtVemAjPV7jxM8SBwY8QKPNUi8zGySEFC8tKEEIvlNbBCtTPrxuIiyGVjMMDeFuEyD_8-XA.jpg",
         "type": "photo"
       }
     ],
@@ -258989,6 +258997,66 @@
         "type": "photo"
       }
     ],
+    "verified": false
+  },
+  {
+    "id": 1798311898716,
+    "type": "airstrike",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-18",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#IraqStatement by the Secretary-General of Kata’ib Hezbollah, Hajj Abu Hussein Al-Hamidawi:In the Name of Allah, the Most Compassionate, the Most Merciful“Those who believe in Allah and the Last Day do not ask you for exemption from striving with their wealth and their lives, and Allah knows the God...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798311927980,
+    "type": "airstrike",
+    "location": "Tel Aviv",
+    "coordinates": [
+      32.0853,
+      34.7818
+    ],
+    "date": "2026-12-18",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonGrand Jaafari Mufti Sheikh Ahmad Qabalan:– The UN Security Council resolution makes it clear that we are facing a new international sedition, the essence of which is that Lebanon no longer exists except as a paper colony under the tutelage of the Zionist “Framework”.– What is even more dange...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798311873536,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-18",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonMember of the Loyalty to the Resistance Bloc, MP Hussein Al-Hajj Hassan:– We will all take to the public sit-in square tomorrow, in defense of Lebanon, the Resistance, its popular support base, and the families of the martyrs, prisoners, and wounded, and in defense of freedom and independenc...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798311929906,
+    "type": "airstrike",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-12-18",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "A military source to Yemeni media:With the help and victory of Allah, the Al-Aqroudh front, southeast of the city of Taiz, has been fully secured. Equipment and weapons have been seized, and dozens of members of the militias affiliated with the Saudi enemy have been captured.#Military_Media",
+    "media": [],
     "verified": false
   },
   {
@@ -259703,6 +259771,10 @@
     "media": [
       {
         "url": "https://cdn4.telesco.pe/file/fDSZbYPaOSQXaDAKGeiRWaEHTm-C6JL34QHazDAUNq73D-a0YZpaX0Ng5Cd3uXTitWg_clBZdtSoRu9EFH8oU_uDvJenWp-14Gw17fYbP4gLzGCZD9fN_sG4PifBAdmPUbWrjbMWlYhIp0GvvuwAeN9bIZ-8ZDW9lThv7D_fYtfuci1Ayb8K3tcRnxm23RGue4hWBK-sySds2Y5aeUddj2MmZ76PLmkHLakmCvv3Hk9haRezQUE_i_g0w9nwzOMyF2Y1mtuisI9ZipBB17qa6blyvxOiJf15hTY3GcOfyM3Q2VB6BZVe8mJ-DpDP9Ilm8RmfrwXBlOCqD7ILdKLeoA.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/UGtnorABIV3VMo_EYiBrcWNG-7rITMspGiUzSgNe7x-8EJbvwWIfs8-VkVMuqbT6kFn28CAgS39F7g1tBtju9HWZpzJgcm2scUmC69tqo7j8iEy0PG52A2S8t-11kcXGYgqlYcO4hDHsZnQZ_AXJgldmF5RIvyNXqd2uB_qgIgdSQvumQDKbYDoScPR55SOdA8e8mihvrlp22qeKlIsULMca6fJZn4UM2vHREUVOIdgJppS9r1AzHZQsFfRtPccFA5l0nI1VQjFybsd6c8XJ1yYaYw3H6V1ndMm2yS5Y94xAiXQ4FA7IKPl6_zjXHzrRWyPDYqGLqIKVHEKbiHJtEw.jpg",
         "type": "photo"
       }
     ],
@@ -260578,6 +260650,21 @@
     "source": "Telegram (mmirlb)",
     "sourceUrl": "https://t.me/s/mmirlb",
     "description": "#Enemy_MediaOffice of the “Israeli” Enemy Prime Minister Gadi Eisenkot: A short while ago, while aboard the “Wing of Zion” aircraft and en route to meet with the U.S. President, the Prime Minister contacted the Chairman of the Foreign Affairs and War Committee, requesting that an emergency session o...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798311893975,
+    "type": "missile",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-20",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
     "media": [],
     "verified": false
   },
@@ -262249,6 +262336,21 @@
     "source": "Hezbollah",
     "sourceUrl": "https://t.me/s/mmirlb",
     "description": "This matter in itself requires judicial action by all concerned parties. The authorities responsible for the media in Lebanon must also assume their responsibilities and put an end to the incitement, lies, and slander taking place in the media. Lebanese people today also have the right to ask: Who w...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798311898455,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-24",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonSpeech by Loyalty to the Resistance Bloc Member of Parliament Ali Ammar during the peaceful popular mobilization along Airport Road, protesting the authorities’ targeting of the Resistance and its people:– Your presence in the squares affirms your loyalty to and support for the Resistance pa...",
     "media": [],
     "verified": false
   },
