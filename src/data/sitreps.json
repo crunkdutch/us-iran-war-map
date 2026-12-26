@@ -259689,6 +259689,91 @@
     "verified": false
   },
   {
+    "id": 1798297431095,
+    "type": "airstrike",
+    "location": "Tel Aviv",
+    "coordinates": [
+      32.0853,
+      34.7818
+    ],
+    "date": "2026-12-19",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "Benjamin Netanyahu, the former Prime Minister of the Israeli regime, in a video message, called on his supporters to demonstrate on Saturday in Tel Aviv against the cabinet of Gadi Eisenkot.📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/fDSZbYPaOSQXaDAKGeiRWaEHTm-C6JL34QHazDAUNq73D-a0YZpaX0Ng5Cd3uXTitWg_clBZdtSoRu9EFH8oU_uDvJenWp-14Gw17fYbP4gLzGCZD9fN_sG4PifBAdmPUbWrjbMWlYhIp0GvvuwAeN9bIZ-8ZDW9lThv7D_fYtfuci1Ayb8K3tcRnxm23RGue4hWBK-sySds2Y5aeUddj2MmZ76PLmkHLakmCvv3Hk9haRezQUE_i_g0w9nwzOMyF2Y1mtuisI9ZipBB17qa6blyvxOiJf15hTY3GcOfyM3Q2VB6BZVe8mJ-DpDP9Ilm8RmfrwXBlOCqD7ILdKLeoA.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1798297409651,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-19",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔊 Education Minister offers condolences over death of four people in shooting📌 Tehran, IRNA — The Minister of Education has offered his condolences following the deaths of four members of the Zirkuh County educational community in an attack during Friday prayers in eastern Iran.In a message releas...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798297414158,
+    "type": "naval",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-19",
+    "source": "CENTCOM",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔻 Tehran protests US restrictions on Iranian shipping at IMO meeting📌 London, IRNA – Iran has protested “illegal” US measures targeting its shipping industry during a meeting of the International Maritime Organization (IMO), demanding an end to the naval blockade of Iranian ports and the misuse of...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798297497845,
+    "type": "airstrike",
+    "location": "Minab",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "date": "2026-12-19",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📄 Araghchi: We will never forgive nor forget US crime in Minab📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/ZEeA0GIFhzS3h1siM6o5ZYuI-IcwJlJSYDfMIRzQ2EP_FV9f0fqjTUij8tVuQgJXW8Hn27nlgRUNpQQNkqyuFIUUGvyXyKo0Tlx35RdZcvioGoFEAISypGpG1HKPYDBLq_O_5bNNkTq1l_AX71HkEve7xDOe1X0RNV7SBgpdcHVjoixBOVGO_OGyY01evovl6AP5hwEzk7CYjw7Gy-H7spRQGd-raqRrPbgm-G7JF_i9-SCt8VpvzVbXA8B1YhFjSL8O23-CimkV94_TlFwdVgQ555mlr2cnoDRT64zvNuI8fRA7k-8ZkfelKNBcAmZtDeVWnbHHB_vQ-gtt2bg5_A.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1798297490259,
+    "type": "missile",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-19",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📄 Baqaei says US must answer for soldier’s suicide after war against Iran📌 Tehran, IRNA — Foreign Ministry spokesperson Esmaeil Baqaei has called on the US government to answer for the suicide of American soldiers who suffered psychological trauma and guilt over their participation in the US-Israe...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797770398772,
     "type": "airstrike",
     "location": "Golestan",

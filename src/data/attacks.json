@@ -205198,6 +205198,38 @@
     ]
   },
   {
+    "id": 494685803,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-19",
+    "time": "TBD",
+    "title": "IDF/Israel Missile Strike — Tehran, Minab, Israel: Baqaei says must answer soldiers suicide",
+    "location": "Tehran, Minab, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📄 Baqaei says US must answer for soldier’s suicide after war against Iran📌 Tehran, IRNA — Foreign Ministry spokesperson Esmaeil Baqaei has called on the US government to answer for the suicide of American soldiers who suffered psychological trauma and guilt over their participation in the US-Israeli war against Iran and the killing of Iranian children.In a post on X on Saturday, Baqaei reacted to reports of an increasing suicide rate among US soldiers following the war on Iran, recounting the ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493998150,
     "type": "intercept",
     "status": "confirmed",
