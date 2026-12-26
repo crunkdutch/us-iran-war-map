@@ -207500,6 +207500,70 @@
     "media": []
   },
   {
+    "id": 494651636,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-24",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Beirut: Statement issued Hezbollah regarding indictment Beirut",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Statement issued by Hezbollah regarding the indictment in the Beirut Port explosion case:Six years after the Beirut Port explosion disaster, and the national tragedy it left behind, bringing anguish, suffering, suspicion, and pain to all Lebanese, and six years after the brazen, suspicious campaigns of disinformation and the malicious, hateful, and dubious political and media accusations targeting Hezbollah, as well as the ongoing, paid attempts, day and night, to fabricate accusations and fabri",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494657328,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-24",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Lebanon: This matter itself requires judicial action",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "This matter in itself requires judicial action by all concerned parties. The authorities responsible for the media in Lebanon must also assume their responsibilities and put an end to the incitement, lies, and slander taking place in the media. Lebanese people today also have the right to ask: Who will hold accountable those who misled public opinion, made accusations, and incited others throughout the past six years? And who will apologize to Hezbollah, its supporters, and the families of the m",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 494628878,
     "type": "naval",
     "status": "confirmed",
@@ -207559,6 +207623,102 @@
       "other": 0
     },
     "description": "⏰ Ongoing Developments: December 26, 2026🇾🇪 Yemen• Saudi aircraft carried out an attack on the capital, Sanaa, according to Saba News Agency.• Heavy fighting continued east of Taiz as Yemeni forces advanced toward the city. Saudi warplanes carried out airstrikes in an attempt to hinder their progress.• Sanaa forces called on Saudi-backed forces in Taiz to surrender through loudspeakers, assuring them of their safety.• Yemeni forces launched missiles at positions and military gatherings belongi",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494640255,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-26",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Tehran: Araghchi hopes common sense will prevail",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🖥 Araghchi hopes ‘common sense will prevail’ in White House📌 Tehran, IRNA – Foreign Minister Abbas Araghchi has expressed hope that common sense will eventually prevail in the White House, urging US officials to abandon their policy of economic pressure and sanctions against Iran and adopt a more rational approach.Speaking in an exclusive interview with Russia’s TASS news agency in Tashkent, Araghchi said there are currently no serious negotiations between Tehran and Washington and that Iran h",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494645945,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-26",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Naval Operation — Tehran, Strait of Hormuz: Third violating tanker catches fire Strait",
+    "location": "Tehran, Strait of Hormuz",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 Third violating tanker catches fire in Strait of Hormuz: Iranian Navy📌 Tehran, IRNA — The Iranian Navy has announced that a third violating oil tanker caught fire after striking a naval mine in a restricted area east of the Strait of Hormuz.In a statement early on Saturday, the Navy said another offending oil tanker entered the restricted area east of the Strait of Hormuz — despite previous warnings and navigational regulations — and caught fire after hitting a naval mine.​It added that this",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494663021,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-26",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Lebanon, Israel: Statement issued Committee Organizing Popular MobilizationsI...",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Statement issued by the Committee Organizing the Popular MobilizationsIn protest against the authorities’ decisions targeting the Resistance and its supporters, in condemnation of the positions taken by the Presidents of the Republic and the Council of Ministers, their incitement against a national segment of the Lebanese people and their threats to subject it to repressive measures, and in denunciation of the authorities’ continued squandering of their people’s rights, their subservience to ext",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
