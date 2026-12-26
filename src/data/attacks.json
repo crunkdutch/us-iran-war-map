@@ -207890,6 +207890,80 @@
     "media": []
   },
   {
+    "id": 494725710,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-25",
+    "time": "TBD",
+    "title": "Ansar Allah Drone Strike — Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Our armed forces, thanks to Allah, successfully shot down a Saudi enemy ScanEagle reconnaissance drone while it was carrying out hostile activities in the airspace of Hajjah Governorate, using an appropriate weapon.This is the tenth drone of its kind that our armed forces have successfully shot down since the beginning of the escalation.🇾🇪@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/lWkjh6sobsBcouEc9ibbSMlgv81xDv-63GN2r0ACr9y0nuSKj2GhXIxT_tuN9cIjQgG-68linI1P4Arifq46nmP5QStQcm55poARsxvZnXUUm6snLLu385atQqpxBZei-O4Rr7qdJiv3ra73g50u47Z-bAVwcvKf9dPMvKuHGvBcZhkCxjiF7-MR5-qK80Y4uJYOYN0k1c-iODyAgmuQ19OlCFNpZiusV-Ixrxf42OPToqlU5NKjhTxzzKeWdghNPPUkeQpuMJ6jjOxPhMXJm7eRqyJMkQsOlWNDH6I8v-eklG1RYak4B3dF9LASzLxXqLL5FIqOyIXzEqcDc0-i3Q.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 494731415,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-25",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Riyadh, Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Riyadh, Yemen",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:In response to the targeting of power stations and the brutal massacres committed by the criminal Saudi enemy against our great people, our armed forces, with Allah's help, carried out three qualitative military operations:The first operation targeted Power Station No. 8 in the capital of the Saudi enemy, Riyadh, and the hit was direct and precise, causing major damage.The second operation targeted Power Station No. 5 in",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/u8oy-kDsD5cyOfk6vf9zyRQ4u7es4_CEpDFfLTSgFX59_af2YbVgg-9uI3455IrPskJl-lp-TWRi0quBwcuCI1xMAJXWF_4S60BM2e3zTCpcNHEBaRw5P8UyIm6Nz0YFze11tQ_onb_dJBO4hW6MaJCjWhrky2kfi5Vh06qaKTlrWkKGDKTSFFyeP3Rv5mec6155y781FKPfutQCYAAOegwyxtIppO55qWtRqt4I-afKgWci1xq96qCpwAgjEcIzTjHvkx59clmD_jZSXu5NgkhBu8y2kLOotzj_ggoiHF2G0wqpbHaJjY6_Bn0jqRG4L9yzTEi5-HQerMEf0ksWdQ.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 494623191,
     "type": "missile",
     "status": "confirmed",
