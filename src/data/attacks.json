@@ -205230,6 +205230,76 @@
     "media": []
   },
   {
+    "id": 494691501,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-19",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Missile Strike — Jask, Hormozgan, Strait of Hormuz: IRGC Navy says noncompliant tankers exploded",
+    "location": "Jask, Hormozgan, Strait of Hormuz",
+    "coordinates": [
+      25.645,
+      57.7744
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 IRGC Navy says two non-compliant oil tankers exploded after striking mines in the Strait of Hormuz.One tanker was hit north of Ghanam Island and the other in the eastern area of the Strait of Hormuz. Both remain ablaze, according to the IRGC Navy. The IRGC Navy says the tankers were transiting unauthorised routes and warns that shipowners and captains who ignore its maritime notices face grave risks.Reports have also emerged of missile launches towards the sea from Lark Island and Jask in H",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://t.me/enemywatch/65683",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/aXI_WBk4dKgzJG890E3My97CiW5YltEwnO9aaTeYAPosiW4IrQVhSmztaXZnOCoB0SBTS2I-bgSrLZmSXPznsjR_yJfsWrTiu5tyIax0mw39ZmF-1heKkN1zAojJ38CVrub7e0JfeGDR5aPke9esVwxSNoiafJlJNrW0iHgLtrbrrz41lsi-1UdPWGJcnNLMXBfLPwSkCOEysbxTwPJbr27i1qnqJxnw4skAazqqLKW0x3L3-h-u-XHO7EDRTjb_Vke6zBIBTFPkXRV5pEnKqKdPvlcVbUwDnXvXNiS_Jic1ak8Zy64bXiRcuvD2mSCFa34elY8BrgAx6vr7aIbl0w"
+      }
+    ]
+  },
+  {
+    "id": 494697200,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-19",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Beirut, Gaza City, Lebanon: Saudi Arabia Saudiled coalition announced that",
+    "location": "Beirut, Gaza City, Lebanon, Syria, Yemen, Saudi Arabia, Israel, West Bank",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "sources": [
+      {
+        "name": "IDF",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "+🇸🇦 Saudi Arabia• The Saudi-led coalition announced that an electrical load-distribution station in Al-Madaya, Jizan Region, had been attacked by Yemen.• Explosions were also heard in Najran.🇵🇸 Palestine• An Israeli airstrike targeted a house in Al-Maghazi refugee camp in central Gaza.• The martyrdom of two children, Siraj Hamada Abu Bayd, 15, and Ziyad Khalid Jundiya, 13, was reported following an Israeli airstrike near the Shuja’iyya intersection, east of Gaza City. Several others were inj",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 493998150,
     "type": "intercept",
     "status": "confirmed",
@@ -207628,6 +207698,38 @@
     "media": []
   },
   {
+    "id": 494702900,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-24",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Israel: Statement issued Committee Organizing Popular MobilizationsT...",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Statement issued by the Committee Organizing the Popular MobilizationsThe peaceful sit-in being held by the Committee Organizing the Popular Mobilizations along Airport Road is directed exclusively against the authorities’ decisions targeting the Resistance and its people. Any disruption or difficulties faced by some citizens along Airport Road are the result of the authorities’ insistence on continuing their practices, escalating their inciting rhetoric against the peaceful opposition to their ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 494628878,
     "type": "naval",
     "status": "confirmed",
@@ -207753,7 +207855,12 @@
     "description": "🖥 Araghchi hopes ‘common sense will prevail’ in White House📌 Tehran, IRNA – Foreign Minister Abbas Araghchi has expressed hope that common sense will eventually prevail in the White House, urging US officials to abandon their policy of economic pressure and sanctions against Iran and adopt a more rational approach.Speaking in an exclusive interview with Russia’s TASS news agency in Tashkent, Araghchi said there are currently no serious negotiations between Tehran and Washington and that Iran h",
     "satelliteImage": null,
     "videoUrl": null,
-    "media": []
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/R2gVtbvDkMJpx8Cy5uDFkq-w83oZWDGQw9MLQttB0h89ZWpxe-eLPD0KIk_BlJRZUanKiLyRlnGZJXudUVB1OwbhUoVxlRzK-aeEpqXeS46-48LkAbloWas6PluilBUcs6gcUVAWKRUw7zH8U2clSUQurthViCaQ81O7FpSd_VDhA0gWm1oWphrxK29xnanYdxYEHU9YSTgW-kFidrRf7WX40B86DK1TtCPLYkG7rAmy_15J5BKQc1I2U8vWPXDAPIRQQYHg3aeBOZUp-ycC9gOt3HPXHkmmsS1Nqw8ct8wiTExU4cvXIji5pbEk-T_Re8rIyyXlk46SM5KMBeKNRQ.jpg",
+        "type": "photo"
+      }
+    ]
   },
   {
     "id": 494645945,

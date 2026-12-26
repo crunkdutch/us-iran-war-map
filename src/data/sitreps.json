@@ -259774,6 +259774,116 @@
     "verified": false
   },
   {
+    "id": 1798304684913,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-19",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷🏴| Ayatollah Sayyid Mohsen Kharazi, a member of the Society of Seminary Teachers of Qom, has passed away. Born in Tehran in 1937, he pursued his seminary studies under eminent scholars, including Ayatollahs Fesharaki, Golpayegani, Araki, and others. ▪️@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798304707651,
+    "type": "airstrike",
+    "location": "Baghdad",
+    "coordinates": [
+      33.3152,
+      44.3661
+    ],
+    "date": "2026-12-19",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 🇮🇶 | Breaking — Iran has ceased the export of all gas to Iraq, which is needed for Baghdad to generate a large chunk of its electricity.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798304705189,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-19",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇶 | The Victorious Islamic Resistance Movement Harakat al-Nujaba:We believe that the decision to dissolve and integrate the brigades of Kata’ib Hezbollah was made within the framework of external pressure and diktats, particularly those imposed by America and israel.The activities of American env...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798304664987,
+    "type": "airstrike",
+    "location": "Kuwait",
+    "coordinates": [
+      29.3,
+      47.7
+    ],
+    "date": "2026-12-19",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇰🇼 🇮🇷 | Kuwait's Ayatullah Hussein Al-Ma'touq from Iran's Qom al-Muqaddasah: In the name of Allah, the Most Gracious, the Most MercifulIn these circumstances in which the Ummah (nation) is experiencing an existential struggle between authentic Muhammadan Islam and the forces of global arrogance—...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/Kh_nfEoZxupnaarac3Qyyx38DXSALw22VgEUHe-bHjCd5aeTJ6GULQJGF7hO-jYsHjx09JrD7yf4KiwWIHzBm4PNeqBRD2AUHUvJpeQ9jrA8pezC_ilbfCEDwWeF6fy7yVNLKucr9kLWFKltC3dIlOVWzI4c-Cfu6FjKNhBdMtGiY_McwotPGHLkZZohvzA8PK7MzfagXV3bGo57ZINCJVwc7AI3h9R7cA31vX3Pg_MYtDKaJAqjo_ci1tEMZFtmcISVO110nrH3dfbwC0VAoT7axB5O2xSrGH069KzMpSA3w6rQG9ngaxLm3jaaLztZTCxVjA049frtthqFqYTh3Q.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1798304705385,
+    "type": "missile",
+    "location": "Jask",
+    "coordinates": [
+      25.645,
+      57.7744
+    ],
+    "date": "2026-12-19",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "⏰ Ongoing Developments: December 18-19, 2026🇾🇪 Yemen• A Saudi airstrike targeted a home in Al-Matali village, Al-Aqroud subdistrict, Al-Misrakh District, Taiz Governorate, killing a boy and a girl and injuring a woman and another girl.• A woman was injured by mortar shrapnel after Saudi-backed for...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798304704762,
+    "type": "drone",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "date": "2026-12-19",
+    "source": "IDF",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "+🇸🇦 Saudi Arabia• The Saudi-led coalition announced that an electrical load-distribution station in Al-Madaya, Jizan Region, had been attacked by Yemen.• Explosions were also heard in Najran.🇵🇸 Palestine• An Israeli airstrike targeted a house in Al-Maghazi refugee camp in central Gaza.• The mart...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798304722383,
+    "type": "airstrike",
+    "location": "Taba",
+    "coordinates": [
+      29.4915,
+      34.8954
+    ],
+    "date": "2026-12-19",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Islamic Revolution Leader Ayatollah Sayyid Mojtaba Hosseini Khamenei Offers Condolences to Ayatollah Sheikh Isa Qassim on the Passing of His Wife:In the Name of Allah, the Most Compassionate, the Most MercifulHis Eminence, Grand Ayatollah Sheikh Isa Ahmad Qassim, may Allah protect him,Peace b...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797770398772,
     "type": "airstrike",
     "location": "Golestan",
@@ -262300,6 +262410,41 @@
     "source": "Telegram (irna_en)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "🔊 Araghchi meets Azerbaijani president’s aide📌 Tehran, IRNA — Foreign Minister Abbas Araghchi has met and held talks with an aide to the president of the Republic of Azerbaijan.Araghchi met with Hikmat Hajiyev, assistant to the Azerbaijani president, who is in Tehran for consultations with senior ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798304694518,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-26",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔊 Veteran Iranian artists showcase visual, traditional artworks in Tehran📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/R2gVtbvDkMJpx8Cy5uDFkq-w83oZWDGQw9MLQttB0h89ZWpxe-eLPD0KIk_BlJRZUanKiLyRlnGZJXudUVB1OwbhUoVxlRzK-aeEpqXeS46-48LkAbloWas6PluilBUcs6gcUVAWKRUw7zH8U2clSUQurthViCaQ81O7FpSd_VDhA0gWm1oWphrxK29xnanYdxYEHU9YSTgW-kFidrRf7WX40B86DK1TtCPLYkG7rAmy_15J5BKQc1I2U8vWPXDAPIRQQYHg3aeBOZUp-ycC9gOt3HPXHkmmsS1Nqw8ct8wiTExU4cvXIji5pbEk-T_Re8rIyyXlk46SM5KMBeKNRQ.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1798304695036,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-26",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔻 IRGC Aviation Protection Corps has foiled 228 hijacking attempts in 42 years: Spokesperson📌 Tehran, IRNA – Iran’s Islamic Revolution Guards Corps (IRGC) says its Aviation Protection Corps has foiled at least 228 attempts to hijack aircraft over the past 42 years, with no personnel killed while c...",
     "media": [],
     "verified": false
   },
