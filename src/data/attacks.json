@@ -205875,6 +205875,38 @@
     "media": []
   },
   {
+    "id": 494822831,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-20",
+    "time": "TBD",
+    "title": "Unknown Drone Strike — Iraq: Breaking tankers have been attacked drones",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — Two oil tankers have been attacked by drones near Iraq's Basra port, with one vessel catching fire and the other sustaining damage. 🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 494076305,
     "type": "drone",
     "status": "confirmed",
@@ -208358,6 +208390,43 @@
     "media": [
       {
         "url": "https://cdn5.telesco.pe/file/EL5nqDteMV7rGH6Oy43F4bE1fcQX7BSBxH0T_3NZko78hR3PovjGqEIDv8tz_lomt634AMFT4Jpw1KRk6nmq3nn2DXLSo7b_txNA9PJSEALzkYSWD6Hs3-tKYEmoZ5tvA9inE_NpWhF2Uk8umpklf0Z55mko4Yv4zTg-p9wXsGiXyAA60riYLWOHgotO4H--imMbIR2zlFK_SnMghlW8RwNc_CLU87EJ2_9_Fya-M3w6YysY569EfTrvJ8gH_VidSS-nMflaiav6_1EsYisZeAhRVijaxZU3gcz7iWAqjS7wzVIYJ4739VLyHG4Jzon5tT7PcYgLZHmPa1FtmuonMg.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 494828553,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-26",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Syria: Just Another Jolanis Syria Allegations Kidnappings",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 121,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇸🇾 🇸🇾 Just Another Day in Jolani's Syria: Allegations of Kidnappings and Organ Trafficking Targeting ChildrenA Syrian security source has alleged that human trafficking and organ-harvesting networks operating in Syria have kidnapped more than 121 people during 2026, with the majority reportedly being Alawite children.According to the source, victims, including women, men and children, are abducted from coastal and central regions before being transferred to unlicensed medical facilities near",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/R7FhpIOyVKr6l0urMHjgDupvfc6LLCv2h4tpY_KVRW5QY0GEAlZUHgyGqJ9Hlk4WEr0KNT8b_LYJx5hOmoVCx6nDfXACpLU4itWUfneOv3HqJTdXvzHRwCARWQ0rlIUQVm7RqAzK0AymS94F2YQnMWM-etUlbY7kUncEeZghGp4Z8ESjqMYpF3e3dt6uSRl2YGMFYzCtWnilEkPNLoJTitpVokwPy6YqIV9bB6v_LFNjBHUR1Stno8IoFqspFRiessMll_gSayqgE-lLHN5RaoVixXMXDzayqb6ZNLgVckXxEPXzLYIBH7L1iqxTmwg_WWyDd6NuwcisK-nOJVk-Hw.jpg",
         "type": "photo"
       }
     ]
