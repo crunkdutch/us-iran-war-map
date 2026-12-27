@@ -208262,6 +208262,38 @@
     "media": []
   },
   {
+    "id": 494782805,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-26",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Doha, Beirut, Lebanon: Occupied_PalestineIn Name Allah Most Gracious Most",
+    "location": "Doha, Beirut, Lebanon, Syria, Iraq, West Bank",
+    "coordinates": [
+      25.2854,
+      51.531
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Occupied_PalestineIn the Name of Allah, the Most Gracious, the Most MercifulStatement Issued by the Palestinian Islamic Jihad MovementWe extend our heartfelt condolences to our brothers in Hezbollah and the cadres of the Islamic Resistance in Lebanon on the martyrdom of the senior Jihadi commander, the martyr Mohammad Ali Sharaf, “Hajj Abu Issa,” following a treacherous Zionist assassination operation last night in the Doha Aramoun area, south of Beirut.As the Palestinian Islamic Jihad Movement",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 494759955,
     "type": "airstrike",
     "status": "confirmed",
