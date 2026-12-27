@@ -208765,5 +208765,133 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 494845725,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-27",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Riyadh, Jeddah, Yemen: Statement Issued Yemeni Armed Forces name",
+    "location": "Riyadh, Jeddah, Yemen",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Statement Issued by the Yemeni Armed Forces: In the name of Allah, the Most Gracious, the Most Merciful.The Almighty says:“Whoever transgresses against you, then transgress against them in the same manner as they have transgressed against you.” Allah Almighty has spoken the truth.In the context of responding to the brutal Saudi aggression against our country, and in retaliation for its savage crimes against our people and its targeting of civilian facilities, including factories, sch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494851451,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-27",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Airstrike — Strait of Hormuz: Breaking IRGC targeted violating tanker Strait",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 💥🚢🚢 | Breaking — The IRGC has targeted a violating tanker in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494857178,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-27",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Interception — Qeshm Island, Qeshm, Strait of Hormuz: Islamic_RepublicAn American MQM170 Drone Captured Iranian",
+    "location": "Qeshm Island, Qeshm, Strait of Hormuz, Persian Gulf",
+    "coordinates": [
+      26.95,
+      56
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Islamic_RepublicAn American MQM-170 Drone Captured by the Iranian Army's Electronic Warfare SystemsAs part of the continued and ongoing monitoring and surveillance of aerial movements in the Persian Gulf region and the Strait of Hormuz, the locally developed electronic warfare systems of the Army's Air Defense Force succeeded in taking control of one MQM-170 drone belonging to the US army and bringing it down.According to this report, the drone was targeted using electronic warfare measures sou",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494862906,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-27",
+    "time": "TBD",
+    "title": "CENTCOM Interception — Kuwait: Enemy_MediaSecret Report Reveals Armys Failures During",
+    "location": "Kuwait",
+    "coordinates": [
+      29.3,
+      47.7
+    ],
+    "sources": [
+      {
+        "name": "CENTCOM",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_MediaSecret Report Reveals US Army's Failures During the War on Iran: Unprepared for a Confrontation with ChinaAccording to a report published by The New York Times and reviewed by Yedioth Ahronoth:– Ammunition depletion: In less than six weeks, the US Air Force used twice the amount of ammunition that US Central Command had expected to use.– Years needed to rebuild stockpiles: The United States may need between five and ten years to replenish its stockpile of offensive weapons to the lev",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
