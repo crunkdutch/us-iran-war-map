@@ -263841,6 +263841,73 @@
     "verified": false
   },
   {
+    "id": 1798412970569,
+    "type": "airstrike",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-12-27",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 ❌ 🇸🇦 | Breaking — AnsarAllah has launched multiple operations against Riyadh in Saudi Arabia.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798412950169,
+    "type": "intercept",
+    "location": "Qeshm Island",
+    "coordinates": [
+      26.95,
+      56
+    ],
+    "date": "2026-12-27",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Public Relations Department of the Iranian Army:As part of its ongoing monitoring and surveillance of air activity in the Persian Gulf region and the Strait of Hormuz, Iranian electronic warfare systems successfully intercepted an MQM-170 drone belonging to the U.S. military south of Qeshm Is...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/d629df6880.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/ahqtsMNCUqXjJbyamPQHHnDTiZ3IRKciXVLOQhzcE8o0GvFIhAeRDdnfgjoLHPpRjJSRiMYuwtyY1_iqpdPejQ-_htaShL3TuQv5OrRBA2dPe8HVaqPgSaIB1DVnMRw2HDbWpZou8rWo3dV1yoGUc_np_yOsLlyHi6qO-tCrbR5Z2LSq1SX5NGgpPrZfCxHAQ-D0j9rwpoOjdLDEGUBA0W5O_dWnuEIQ36tFn3thkeQ1OFRyKq5plH7yQr02tXMm9kCRHtB3F-p9hirb3UbqgzH8IOH9wi3LotF0cX3PONAfrMsEYqcI6Hq1pB_omoomV13TV9s_QTsoio1Ma1t9wA"
+      },
+      {
+        "url": "https://t.me/enemywatch/65968",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/ahqtsMNCUqXjJbyamPQHHnDTiZ3IRKciXVLOQhzcE8o0GvFIhAeRDdnfgjoLHPpRjJSRiMYuwtyY1_iqpdPejQ-_htaShL3TuQv5OrRBA2dPe8HVaqPgSaIB1DVnMRw2HDbWpZou8rWo3dV1yoGUc_np_yOsLlyHi6qO-tCrbR5Z2LSq1SX5NGgpPrZfCxHAQ-D0j9rwpoOjdLDEGUBA0W5O_dWnuEIQ36tFn3thkeQ1OFRyKq5plH7yQr02tXMm9kCRHtB3F-p9hirb3UbqgzH8IOH9wi3LotF0cX3PONAfrMsEYqcI6Hq1pB_omoomV13TV9s_QTsoio1Ma1t9wA"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1798413023375,
+    "type": "drone",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-27",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Islamic_Republic An American MQM-170 Drone Captured by the Iranian Army's Electronic Warfare Systems As part of the continued and ongoing monitoring and surveillance of aerial movements in the Persian Gulf region and the Strait of Hormuz, the locally developed…",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/b1188dc509.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/WtuanVdnPhGDPghdahGbgEXNT-kVM_k82lIqlvuyWYSMPojTVg7nAjyaZaoakusNKwkov19pHYaQvCMHM9St4lp0d7jxTAMqItgicylTRtKUh2WETX_D4bNAZT2KSwTfHSi97uXnZThGLNEytzQOzg48-YqqG01jqt2WlIFwbaukZdm1RKT9wRTR7tf5yULKYEvSW8K9boYtmLxqJX06zLVB_waP8Mq5pz_0mmc_3b--XusAxGyEoVf48yoOxNwMmpIHHlT4_cIKv-8gILRWUeC7gFOMamkz_nyjSPNZr8MAIx8864olG7ZfkbLylIY7fPtYv5-U3zBWxBWQAM7tRA"
+      },
+      {
+        "url": "https://t.me/mmirlb/41901",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/WtuanVdnPhGDPghdahGbgEXNT-kVM_k82lIqlvuyWYSMPojTVg7nAjyaZaoakusNKwkov19pHYaQvCMHM9St4lp0d7jxTAMqItgicylTRtKUh2WETX_D4bNAZT2KSwTfHSi97uXnZThGLNEytzQOzg48-YqqG01jqt2WlIFwbaukZdm1RKT9wRTR7tf5yULKYEvSW8K9boYtmLxqJX06zLVB_waP8Mq5pz_0mmc_3b--XusAxGyEoVf48yoOxNwMmpIHHlT4_cIKv-8gILRWUeC7gFOMamkz_nyjSPNZr8MAIx8864olG7ZfkbLylIY7fPtYv5-U3zBWxBWQAM7tRA"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1797611591441,
     "type": "airstrike",
     "location": "Strait of Hormuz",
