@@ -201,6 +201,21 @@
     "verified": false
   },
   {
+    "id": 1798362413865,
+    "type": "airstrike",
+    "location": "Doha",
+    "coordinates": [
+      25.2854,
+      51.531
+    ],
+    "date": "1971-09-10",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "A Brief Biography of the Senior Jihadi Commander, the Martyr Mohammad Ali Sharaf, “Hajj Abu Issa”:– Place and date of birth: The southern town of Mais Al-Jabal, September 10, 1971.– He joined the ranks of the Islamic Resistance in the mid-1980s.– He gradually assumed operational responsibilities and...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1785002022135,
     "type": "airstrike",
     "location": "Lebanon",
@@ -262725,6 +262740,51 @@
     "verified": false
   },
   {
+    "id": 1798362408270,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-25",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaHebrew Channel 14: In the “Israeli” army, the state of alert in the northern region was raised tonight. Among other measures, preparations are being made for the possibility of Hezbollah responding in various ways, whether by targeting our forces stationed in Lebanon or the areas adjacen...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798362421665,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-25",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaHebrew Channel 14: Field forces of the “‘Israeli’” army were instructed to switch to a full defensive posture in southern Lebanon and along the border.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798362455053,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-25",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media“Israeli” Army Radio: The “Israeli” army is preparing for the possibility that Hezbollah may decide to respond to the assassination operation. It has therefore instructed its forces stationed in the security zone to reinforce their state of alert.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1798261403883,
     "type": "missile",
     "location": "Sanaa",
@@ -262967,6 +263027,71 @@
     "source": "Hezbollah",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "⚡️ Hezbollah confirms martyrdom of commander in Israeli strike near Beirut📌 Tehran, IRNA – The Lebanese resistance movement, Hezbollah, has confirmed the martyrdom of its senior commander Mohammad Ali Sharaf, better known as Hajj Abu Issa, in an Israeli attack.In a statement issued early on Sunday,...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798362390707,
+    "type": "naval",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-27",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "Iran's Army Navy: Two violating oil tankers caught fire east of the Strait of Hormuz after colliding with naval mines.📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/UJn2NLvvMptRz2Mm_qLw0IjOW4ptE2SmZdj-WdKwTPDkTdLWRiIQuOOPr4jIj1ryKTRn3NZ_zxPcMp3ELJiAdymVP3GUrADF7Qtzxaymlmn59Ru_nxBhj-5U9L-GT6qek3YO31FGvpJM-HnYjeGmNeuegcFeC_TtQ5E6CYE0z01WLEXF0ZZvCKHTkVhkEx1sYc-13V9EwHDzFktcqOB7d4d9n4vzOE5P1qZMPdJMe2yraqfyDF9eriDde-LUVle6Xq2sWuaOGMH7GmsfEtO91L_wW8UzhptyGnryUBUpLZQ6mntC7nO-h_wR4W-9WmxF7DGxfk_dZXtEf8bMhPHb1Q.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1798362430577,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-27",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "⚡️ Tehran will not allow US to undermine Iran’s ties with Iraq: Security chief📌 Tehran, IRNA – Secretary of the Supreme National Security Council Major General Mohsen Rezaei says Iran will not allow the United States to achieve its objectives against relations between the Iranian and Iraqi nations,...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798362394911,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-27",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🎙 Pezeshkian visits family of Christian martyr ahead of New Year📌 Tehran, IRNA – Iranian President Masoud Pezeshkian has visited the family of Robert Lazar, a Christian martyr of Iran, on Christmas and ahead of the New Year.During the visit to Tehran on Sunday, Pezeshkian met with Lazar’s mother a...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798362433533,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-27",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonStatement Issued by the Organizing Committee of the Popular Movements:The “Israeli” aggression against our country and the targeting of the senior Jihadi commander, Hajj Mohammad Ali Sharaf (Abu Issa), will not deter our people from continuing their movement in defense of their legitimate ri...",
     "media": [],
     "verified": false
   },
