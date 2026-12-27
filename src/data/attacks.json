@@ -205907,6 +205907,43 @@
     "media": []
   },
   {
+    "id": 494834276,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-20",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Saudi warplanes carried out 146 airstrikes over the past 24 hours, targeting civilian sites in the capital Sana’a and the governorates of Taiz, Lahij, Marib, Hajjah, Al-Hudaydah, Al-Jawf, Ibb, and Al-Dhale.The strikes were conducted using F-15 and Typhoon aircraft that took off from the Khamis Mushait and Taif air bases. They resulted in civilian casualties, including women and children, with people martyred and wounded.",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/LTLL-eS3su0zmIPYQVqqRZMeFUh8bWvF-072h690qFhRvDgYKxOiVMMVpdB3WX8YkIyKuKHg2_82juiS4GyY0RRsmV4lp3PTxgfHLdiX_jUy9p9oumz3JGSb1CAJVEVTBDHltfpvVnKz0O8dTfp5CcTAmtcUQG7-YYPSS1klxPpGXVgNDUmthy9n0YWw4cRJtJFGENEE-LNZsMzkk1DEHMDuT6JWO8-dtmB9oJVdwsVuX1bCDVKckNYKPIAP0vMMEhHNSqXDkittgloxfeUr19PIJ-EUUKLRT9N939bWI0jyElgEBfLpU2tnaKY770i6YSKEB0BqIQTsZQ1wIg9VrA.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 494076305,
     "type": "drone",
     "status": "confirmed",
@@ -208691,5 +208728,42 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494840000,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-27",
+    "time": "TBD",
+    "title": "Unknown Drone Strike — Iraq: Iranian drone strike against Iranian Kurdish",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 ❌ 🇮🇶 | Iranian drone strike against an Iranian Kurdish separatist group in Iraq's Kurdistan region.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/V-Z4fXeyN06rW0XGGnKh4cyMlirXhS7vijpvUPM2l9kqVs6WpABjYKpMWg5pYWj10KVHaybHrkopd37zlxtV_TM-Kin8Jq7Ftc07cz5gzHjqScgrNnGGFcoVGFXunStdjY31EPZYRQc4JmBA23tGOIfA64pr7aLxDuK1lmmF8ttsyUQN3xdRVBoZMb-_s5yZVuR2R9eeeTNrrU4cKMrGWOOhtr-ZOFdmO1NR2PLDIh_GQg1iLJWOsVsZ0MVci05AzdwQHzIyntOyktbl9-TZk7ryMTYY8fXPTfP_gbJad7K2OsXmjjidLsdLcjBRG-e03k96dGbdEd85_NrJhBksGQ.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
