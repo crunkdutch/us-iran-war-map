@@ -208294,6 +208294,75 @@
     "media": []
   },
   {
+    "id": 494788520,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-26",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Naval Operation — Strait of Hormuz: Public Relations Naval Force Islamic Revolutionary",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻🇮🇷 | Public Relations of the Naval Force of the Islamic Revolutionary Guard Corps:Early this morning, two violating oil tankers were subjected to explosions and fires after colliding with naval mines, one in the waters north of Ghanam Island and the other west of the Strait of Hormuz.The tankers were engaged in the transfer and smuggling of crude oil through ship-to-ship (STS) operations.The naval force warned ship owners and captains that any attempt to cross unauthorized routes in the Stra",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494799953,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-26",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Beirut, Lebanon, Israel: Islamic_RepublicIranian Foreign Ministry strongly condemns I...",
+    "location": "Beirut, Lebanon, Israel, West Bank",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Islamic_RepublicIranian Foreign Ministry strongly condemns the “Israeli” aggression against a residential area in southern Beirut and the assassination of Commander Mohammad Ali Sharaf, “Hajj Abu Issa.”– The Iranian Foreign Ministry strongly condemned the terrorist attack launched by the Zionist entity against a residential area in southern Beirut on the evening of Saturday, December 26, 2026, which resulted in the martyrdom of senior Resistance commander Mohammad Ali Sharaf, “Hajj Abu Issa,” a",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/EL5nqDteMV7rGH6Oy43F4bE1fcQX7BSBxH0T_3NZko78hR3PovjGqEIDv8tz_lomt634AMFT4Jpw1KRk6nmq3nn2DXLSo7b_txNA9PJSEALzkYSWD6Hs3-tKYEmoZ5tvA9inE_NpWhF2Uk8umpklf0Z55mko4Yv4zTg-p9wXsGiXyAA60riYLWOHgotO4H--imMbIR2zlFK_SnMghlW8RwNc_CLU87EJ2_9_Fya-M3w6YysY569EfTrvJ8gH_VidSS-nMflaiav6_1EsYisZeAhRVijaxZU3gcz7iWAqjS7wzVIYJ4739VLyHG4Jzon5tT7PcYgLZHmPa1FtmuonMg.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 494759955,
     "type": "airstrike",
     "status": "confirmed",
@@ -208422,6 +208491,38 @@
       "other": 0
     },
     "description": "#LebanonStatement Issued by the Organizing Committee of the Popular Movements:The “Israeli” aggression against our country and the targeting of the senior Jihadi commander, Hajj Mohammad Ali Sharaf (Abu Issa), will not deter our people from continuing their movement in defense of their legitimate rights. Rather, our people will carry his blood and uphold his will by continuing along the path of Resistance, protecting the sacrifices of its martyrs, and confronting the trusteeship authority.The Zi",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494794236,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-27",
+    "time": "TBD",
+    "title": "IDF/Israel Interception — Tehran, Israel: Iran defeated aggression backed more than",
+    "location": "Tehran, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📡 Iran defeated aggression backed by more than 30 countries: Military spokesperson📌 Tehran, IRNA – Brigadier General Abolfazl Shekarchi, senior spokesperson for Iran’s Armed Forces, says the enemies used the capabilities of more than 30 countries in their recent joint US-Israeli aggression against Iran.Speaking at a conference in Tehran on Sunday, Shekarchi said the enemies deployed not only their own advanced weaponry but also the military and intelligence-gathering capabilities of other coun",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
