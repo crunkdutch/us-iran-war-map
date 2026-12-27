@@ -208526,5 +208526,101 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494805671,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-27",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Sanaa, Strait of Hormuz, Lebanon: Ongoing Developments December 2026 Yemen AnsarAllah",
+    "location": "Sanaa, Strait of Hormuz, Lebanon, Yemen, Saudi Arabia, Israel, Gaza Strip",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⏰ Ongoing Developments: December 27, 2026🇾🇪 Yemen• AnsarAllah announced the capture of Al-Kurayfah, Ras Al-Rawn, Dar Al-Nasr and its surrounding towns. It also confirmed capturing Tha’bat, on the southeastern outskirts of Ta’izz, the previous day.• AnsarAllah announced to have captured the center of Mashra’a and Hadnan district. This remains unconfirmed, following intense clashes in the area, including FPV drone strikes.• Saudi aircraft carried out two airstrikes on the government complex in H",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494811390,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-27",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Doha, Beirut, Lebanon: LebanonPresident Nabih Berri Halting Israeli aggression",
+    "location": "Doha, Beirut, Lebanon, Israel",
+    "coordinates": [
+      25.2854,
+      51.531
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#LebanonPresident Nabih Berri: Halting the “Israeli” aggression and ending the occupation are national priorities that take precedence over all others.Commenting on the “Israeli” aggression that targeted the outskirts of the capital, Beirut, in the Doha area, the town of Nabi Chit and the Eastern Mountain Range in the Bekaa, as well as the ongoing attacks in the South, Speaker of Parliament Nabih Berri stated:“The ‘Israeli’ aggression against Lebanon and its South, yesterday, today, and continuo",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494817110,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-27",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Beirut, Lebanon, Israel: LebanonHezbollah Executive Council Chairman Eminence Sheikh",
+    "location": "Beirut, Lebanon, Israel",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#LebanonHezbollah Executive Council Chairman His Eminence Sheikh Ali Daamoush’s Speech During the Funeral of Commander Abu Issa at the Sayyed Al-Shuhada Complex:– Today, we bid farewell with immense pride and honor to the great commander Mohammad Sharaf, accompanying him to the place he had wished to reach, after Allah chose him to be His companion and close friend in the highest abode.– We extend our congratulations to his honorable family, his Mujahid brothers, the Resistance’s supporters, and",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
