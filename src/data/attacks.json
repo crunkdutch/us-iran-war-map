@@ -207964,6 +207964,75 @@
     ]
   },
   {
+    "id": 494737121,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-25",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Beirut: Hezbollah statement indictment Beirut Port explosionSix",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇱🇧 | Hezbollah statement on the indictment in the Beirut Port explosion:Six years after the Beirut Port explosion disaster, which left behind a national tragedy and brought suffering, anguish, suspicion and pain to all Lebanese, and after six years of vicious and suspicious disinformation campaigns, malicious, hateful and politically motivated accusations in the media and political arena targeting Hezbollah, as well as continuous, paid efforts, day and night, to fabricate accusations and conco",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/EL5nqDteMV7rGH6Oy43F4bE1fcQX7BSBxH0T_3NZko78hR3PovjGqEIDv8tz_lomt634AMFT4Jpw1KRk6nmq3nn2DXLSo7b_txNA9PJSEALzkYSWD6Hs3-tKYEmoZ5tvA9inE_NpWhF2Uk8umpklf0Z55mko4Yv4zTg-p9wXsGiXyAA60riYLWOHgotO4H--imMbIR2zlFK_SnMghlW8RwNc_CLU87EJ2_9_Fya-M3w6YysY569EfTrvJ8gH_VidSS-nMflaiav6_1EsYisZeAhRVijaxZU3gcz7iWAqjS7wzVIYJ4739VLyHG4Jzon5tT7PcYgLZHmPa1FtmuonMg.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 494742828,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-25",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Lebanon: Some them even hesitate openly flaunt",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Some of them do not even hesitate to openly flaunt their close relationship with the Zionist enemy.This matter in itself requires judicial action by all concerned parties. The authorities responsible for the media in Lebanon must also fulfil their responsibilities and put an end to the incitement, lies and slander taking place in the media.Lebanese citizens also have the right to ask today: Who will hold accountable those who misled public opinion, levelled accusations and incited people through",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 494623191,
     "type": "missile",
     "status": "confirmed",
