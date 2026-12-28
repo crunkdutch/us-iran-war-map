@@ -209234,5 +209234,74 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494925980,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-28",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Syria, Yemen, Saudi Arabia: senior Syrian military official from Ministry",
+    "location": "Syria, Yemen, Saudi Arabia",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇸🇾| A senior Syrian military official from the Ministry of Defense was killed in a Yemeni missile attack. The incident occurred shortly after he arrived in Saudi Arabia.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/umeShyFcsT5ipUJbjViUnmP9RNLvnPP330A2J9QPUCV4SsN4k_um-E3JtDHeUHRrxXYcoXw8FhUf2CCsXtGIlMM2nN5_APvyXXUFEYVszchUuBdJppHhzNQMzLIPeMTytEYomDBcTHgWcXimu4nijpI8mqCJ1azMrmPzmfiauIGaJdV-kXU4cz12L0PqNcqciZPjDHtCRvfPx_LvxsDZJreXuq2W392T6nQg47gRpb5WCqNZeFjHqlyqCskyNRbM4AM1n-aH5Or2vtJ660TCUaMdvdVvWjcKl7LKbJ3tf07ACW9HwbKgvkEpyEjidsKi2-wCuUP3sh8KZoSKcm5Nlg.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 494931720,
+    "type": "rocket",
+    "status": "confirmed",
+    "date": "2026-12-28",
+    "time": "TBD",
+    "title": "IDF/Israel Rocket Attack — Strait of Hormuz, Lebanon, Yemen: Ongoing Developments December 2026 Iran Strait",
+    "location": "Strait of Hormuz, Lebanon, Yemen, Oman, Israel",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⏰ Ongoing Developments: December 28, 2026🇮🇷 Iran / Strait of Hormuz• A ship was targeted in the Strait of Hormuz after violating transit regulations.• Iranian Foreign Minister Sayyid Abbas Araghchi held a telephone conversation with Oman’s Foreign Minister Sayyid Badr Albusaidi to discuss the latest regional developments.🇴🇲 Oman / Maritime• UKMTO reported that a tanker was struck by an unidentified projectile on the starboard side of its bridge, 9 nautical miles east of Kumzar, Oman, while c",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
