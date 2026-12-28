@@ -261450,7 +261450,18 @@
     "source": "Iranian Army (Artesh)",
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "🇮🇷 | Iranian Armed Forces:The Iranian military has shot down an American MQ-1 drone over the eastern part of the Strait of Hormuz using air defense systems.🔻@enemywatch",
-    "media": [],
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/57370a63dd.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn5.telesco.pe/file/e5Oay38AH6ufhy5yCSjevD8D9yeeHRnQxHtz8qcfW63rE4c8Rs-cmfaewibhwj6gz0glxZZWvpRp8fStxGESsKlSxOO-uj5jlVUwgIJ8xmenmACHAHb0EMu73QxDxxffwr4P6sreunXy4AYRSG4kZ6gsP0YjFI1BcTbvShMyKKaxF_eqrpNwjRwOUQ8GjK1r59QDJ8ggSJwVf16c1jEElDBh77-nKHe_oiDRxyxlgwaAF6c-Ob2YTpRsNNviSL9iCJMJ5KAbqRoxsLNfqpOje21zxgzBkJNMo89YZcRrRvKaTjfbxfaUEnw_4YAQMbepsFo0z4LEAAG2-hYbbyu4Gw"
+      },
+      {
+        "url": "https://t.me/enemywatch/65835",
+        "type": "video",
+        "thumbnail": "https://cdn5.telesco.pe/file/e5Oay38AH6ufhy5yCSjevD8D9yeeHRnQxHtz8qcfW63rE4c8Rs-cmfaewibhwj6gz0glxZZWvpRp8fStxGESsKlSxOO-uj5jlVUwgIJ8xmenmACHAHb0EMu73QxDxxffwr4P6sreunXy4AYRSG4kZ6gsP0YjFI1BcTbvShMyKKaxF_eqrpNwjRwOUQ8GjK1r59QDJ8ggSJwVf16c1jEElDBh77-nKHe_oiDRxyxlgwaAF6c-Ob2YTpRsNNviSL9iCJMJ5KAbqRoxsLNfqpOje21zxgzBkJNMo89YZcRrRvKaTjfbxfaUEnw_4YAQMbepsFo0z4LEAAG2-hYbbyu4Gw"
+      }
+    ],
     "verified": false
   },
   {
@@ -264302,6 +264313,21 @@
     "source": "Hezbollah",
     "sourceUrl": "https://t.me/s/mmirlb",
     "description": "#Enemy_Media\"Israel Hayom\" Hebrew Newspaper – Lilach Shoval: It should not be overlooked that the assassination of Hezbollah’s military commander the day before yesterday reflects direct “Israeli” interference in Lebanon’s internal crisis, amid tensions escalating to a new level.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798492442938,
+    "type": "airstrike",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "date": "2026-12-27",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media\"Israeli\" media:Syrians are reaching out to the Eisenkot government, requesting direct dialogue under American mediation.The Syrian message to “Israel”:“We are prepared to establish a demilitarized zone between us and ‘Israel’, consisting of international forces and acceptable to the Tru...",
     "media": [],
     "verified": false
   },
