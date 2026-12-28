@@ -260170,6 +260170,36 @@
     "verified": false
   },
   {
+    "id": 1798477920386,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-19",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "– Blood was shed for the liberation of the South, which is a trust entrusted to us by Sayyed Musa Al-Sadr, who carried its cause to all international forums. It was for this purpose that he established the Amal Movement.– It is also a trust entrusted to us by the martyr Sayyed Hassan Nasrallah, thro...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798478009891,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-19",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "– More than half of the Lebanese people want this Resistance. The authorities have committed three grave errors: they staged a coup against the National Pact and coexistence; they relinquished sovereignty when the “negotiating delegation” directly signed the agreement with America and “Israel,” ther...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797770398772,
     "type": "airstrike",
     "location": "Golestan",
@@ -261672,6 +261702,66 @@
         "type": "photo"
       }
     ],
+    "verified": false
+  },
+  {
+    "id": 1798477983000,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇦🇪 🇮🇷| An Emirati government aircraft landed in Tehran.🔹@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798477961829,
+    "type": "drone",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-21",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 Iranian Army Public Relations:An MQM-170 drone belonging to the American military was targeted and destroyed in the western sector of the Strait of Hormuz by domestically manufactured systems operated by the Army’s Air Defence Force, functioning under the supervision of the country’s unified ai...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798477918374,
+    "type": "missile",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 🏴 | Martyr Reza Shahrabi Farahani: Iranian chemical industry scientist killed in Malard explosion:The martyr killed in the blue Nissan van explosion in Malard has been identified as scientist Reza Shahrabi Farahani. Several media outlets initially confused him with Hossein Shahrabi Farahani, a...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798477938343,
+    "type": "missile",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "media": [],
     "verified": false
   },
   {

@@ -206481,6 +206481,102 @@
     ]
   },
   {
+    "id": 494908766,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-21",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Drone Strike — Strait of Hormuz: Iranian Army Public RelationsAn MQM170 drone",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 Iranian Army Public Relations:An MQM-170 drone belonging to the American military was targeted and destroyed in the western sector of the Strait of Hormuz by domestically manufactured systems operated by the Army’s Air Defence Force, functioning under the supervision of the country’s unified air defence network.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494914503,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-21",
+    "time": "TBD",
+    "title": "IDF/Israel Missile Strike — Tehran, Israel: Martyr Reza Shahrabi Farahani Iranian chemical",
+    "location": "Tehran, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 🏴 | Martyr Reza Shahrabi Farahani: Iranian chemical industry scientist killed in Malard explosion:The martyr killed in the blue Nissan van explosion in Malard has been identified as scientist Reza Shahrabi Farahani. Several media outlets initially confused him with Hossein Shahrabi Farahani, an aerospace engineer and director associated with Iran’s Omid satellite projects.Martyr Reza Shahrabi Farahani was the CEO of Peyman Pajouh Sina Chemical Industries Company. He was a researcher specia",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494920241,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-21",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Strait of Hormuz: Breaking Ballistic missiles were launched towards",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 494221970,
     "type": "drone",
     "status": "confirmed",
