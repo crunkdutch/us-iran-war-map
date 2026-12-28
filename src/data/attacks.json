@@ -209106,5 +209106,37 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494903030,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-28",
+    "time": "TBD",
+    "title": "Unknown Drone Strike — Tehran: Araghchi says poses urgent threat international",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📡 Araghchi says US poses urgent threat to international peace, security after Cuba attack📌 Tehran, IRNA – Foreign Minister Abbas Araghchi, reacting to the US military aggression against Cuba, has described the attack as another example of Washington’s illegal approach and stressed that the United States poses a serious and imminent threat to international peace and security.In a post on his X account on Monday, Araghchi said, “The illegal and unjustified U.S. attack on Cuba is yet another mani",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
