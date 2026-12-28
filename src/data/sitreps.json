@@ -261655,6 +261655,26 @@
     "verified": false
   },
   {
+    "id": 1798456279245,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🌍 In photos: First Salman Farsi National Festival concludes in Tehran📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/W81g3CyYKXISAp9l6_bir632cj18GU2F4unonGj22TOy22hFSag7SS-57b-CGJXpVN2uQniYq2RO9geHhXbUYhv49g7WC5E_6UCDh9CVJGvmjx2Oli4xL3lP1BWkAOfND7WR8XB1mXeAIbfumOPSeIiWyiAdkRIlPs3lMj2VvTr2LMnsSTUEvCyKjnByqqleToP55FiQSWW4x2zBGtJ2lH2i9ERT1Z6aGBY5f9A8XP7rpLIi3cAM9dmm1b5b07iRmrq5rZYKuoefJAXos681wZZxWUkFNcywQifpftlBAUkurdkffDRSkrLQ4dmWnEh5EIQALRk1w7m-YGUMfORWJg.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1797950899743,
     "type": "airstrike",
     "location": "Tehran",
@@ -264050,6 +264070,51 @@
     "verified": false
   },
   {
+    "id": 1798456336729,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-27",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaYedioth Ahronoth Hebrew Newspaper– Smadar Peri: No one, neither in “Israel,” nor in Lebanon, nor even in Washington, is taking Joseph Aoun’s condemnation of the “Israeli” airstrike carried out the day before yesterday seriously. It came in the form of a weak reprimand intended to appease...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798456279858,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-27",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Islamic_RepublicIranian Foreign Ministry Spokesperson Esmaeil Baghaei: The Zionist entity has committed a major crime in Lebanon. We congratulate the martyrdom of Commander Mohammad Ali Sharaf.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798456329304,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-27",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media\"Israel Hayom\" Hebrew Newspaper – Lilach Shoval: It should not be overlooked that the assassination of Hezbollah’s military commander the day before yesterday reflects direct “Israeli” interference in Lebanon’s internal crisis, amid tensions escalating to a new level.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1798449034838,
     "type": "airstrike",
     "location": "Tehran",
@@ -264061,6 +264126,21 @@
     "source": "Telegram (irna_en)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "⚡️ Foreign adversaries will fail to achieve their goals: Judiciary chief📌 Tehran, IRNA – Iran’s Judiciary Chief Gholamhossein Mohseni-Eje’i says that foreign adversaries continued pursuing their objectives against the country but would fail to achieve them, citing public support as the main pillar ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798456291869,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-28",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🔊 Iran to host 5th International Conference on Energy Efficiency📌 Tehran, IRNA – The 5th Iran International Energy Optimization and Efficiency Conference and Exhibition will be held on December 29-30 at the Milad Tower Conference Center in Tehran, focusing on public participation in energy optimiz...",
     "media": [],
     "verified": false
   },

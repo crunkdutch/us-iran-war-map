@@ -206444,6 +206444,43 @@
     ]
   },
   {
+    "id": 494897295,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-21",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Tehran, UAE, Israel: Baqaei faces greater international responsibility over",
+    "location": "Tehran, UAE, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📡 Baqaei: UAE faces greater international responsibility over admission of role in Iran attacks📌 Tehran, IRNA – Foreign Ministry spokesperson, Esmaeil Baqaei, says an admission by a former Emirati military official that the UAE participated in the recent US-Israeli aggression against Iran increases the UAE government’s international responsibility.Baqaei made the remarks on Monday during his weekly press conference in Tehran, in response to an IRNA question about recent statements by a former ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/W81g3CyYKXISAp9l6_bir632cj18GU2F4unonGj22TOy22hFSag7SS-57b-CGJXpVN2uQniYq2RO9geHhXbUYhv49g7WC5E_6UCDh9CVJGvmjx2Oli4xL3lP1BWkAOfND7WR8XB1mXeAIbfumOPSeIiWyiAdkRIlPs3lMj2VvTr2LMnsSTUEvCyKjnByqqleToP55FiQSWW4x2zBGtJ2lH2i9ERT1Z6aGBY5f9A8XP7rpLIi3cAM9dmm1b5b07iRmrq5rZYKuoefJAXos681wZZxWUkFNcywQifpftlBAUkurdkffDRSkrLQ4dmWnEh5EIQALRk1w7m-YGUMfORWJg.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 494221970,
     "type": "drone",
     "status": "confirmed",
