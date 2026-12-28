@@ -208968,5 +208968,106 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494880096,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-27",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:In the name of Allah, the Most Gracious, the Most Merciful.In fulfillment of the Armed Forces' pledge to the martyrs who were run over while they were captives in Dhubab, led by the criminal mercenary leader, the so-called Hamdi Shukri, who impersonated the commander of the Fourth Military Region, and other crimes he committed against the sons of this people, and after monitoring and tracking by the Armed Forces and Secu",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/thbQS9NwxOy8phEdLK4bPMTUZf3qKuzTJCRCPiCGoP1rG-OoZuT8LB4cI3JhkUTCVGikjkyKvNYpTlWBXU4dfaSLpHogHCZpV_3so2KXgcakXmmKe3NpADx56uzxey-fcrSLUgLuVd87oXVVtgb3EYRN5O7mDCXATNilT1C8H8MxGDLOeuIlZXKwVrnVX_vj5yqTIOSJ1ApCWYWw-uE9pheyiXKwpFQefi1BPnSk3M70U7a2g0WuGkAJdUZgnrMVcjD4PZguL1_GdcFOEcClrKjBrHuXb5f4rE6oGbGHAA9cjPBnRKfs9WPBtkEIeRc3NYg9b_fJI63rEBRK2VYxLQ.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 494885828,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-28",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Tehran, Gilan, Tel Aviv: Foreign adversaries will fail achieve their",
+    "location": "Tehran, Gilan, Tel Aviv",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⚡️ Foreign adversaries will fail to achieve their goals: Judiciary chief📌 Tehran, IRNA – Iran’s Judiciary Chief Gholamhossein Mohseni-Eje’i says that foreign adversaries continued pursuing their objectives against the country but would fail to achieve them, citing public support as the main pillar of Iran’s national strength.Addressing a joint meeting of senior judicial officials, Mohseni-Eje'i said public participation remained the main source of Iran’s national strength, arguing that popular ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494891561,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-28",
+    "time": "TBD",
+    "title": "Unknown Naval Operation — Tehran: Direct talks with meaningless without addressing",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📡 Direct talks with US meaningless without addressing sanctions: Iran📌 Tehran, IRNA – Iran’s Foreign Ministry spokesperson says direct negotiations with the United States would be meaningless unless the issue of sanctions and the economic blockade is addressed.Esmaeil Baqaei made the remarks on Monday in response to reports that US officials had sent a message to Iran proposing direct negotiations.​He said the message was sent through intermediaries about three weeks ago and that both its tran",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
