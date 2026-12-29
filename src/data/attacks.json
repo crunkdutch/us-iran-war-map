@@ -209303,5 +209303,37 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494937461,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-28",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Airstrike — Strait of Hormuz: IRGCAn hour three tankers that were",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 🔻| IRGC:An hour ago, three oil tankers that were simultaneously attempting to pass through fake and unauthorized routes in the Strait of Hormuz exploded and caught fire in an extremely intense blaze after striking naval mines. One of these oil tankers north of Khasab Port and the other two west of the Strait of Hormuz exploded and caught fire, despite being under the air cover of U.S. military fighter jets, unaware of the naval mines.The Navy of the Islamic Revolutionary Guard Corps warns ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
