@@ -264332,6 +264332,51 @@
     "verified": false
   },
   {
+    "id": 1798535757054,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-27",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaHebrew Channel 13 website: Despite the assassination of Hezbollah’s military commander, the “Israeli” army had previously succeeded in carrying out targeted assassination operations more quickly and easily. However, after three years of war and the assassination of numerous senior offici...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798535759550,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-27",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaHebrew Channel 13 website: The “Israeli” army estimates that the assassination of a figure such as Abu Issa will affect Hezbollah’s efforts to rebuild its capabilities for a certain period. Nevertheless, the army understands that there is no human target whose assassination would bring t...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798535751950,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-27",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Islamic_RepublicIranian Parliament Speaker Mohammad Bagher Ghalibaf:– We congratulate Lebanon and Hezbollah’s Mujahideen on the martyrdom of Commander Mohammad Ali Sharaf in the attack launched by the “Israeli” occupation.– Iran affirms the legitimate and inalienable right of the Lebanese people an...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1798449034838,
     "type": "airstrike",
     "location": "Tehran",
@@ -264461,6 +264506,41 @@
     "media": [
       {
         "url": "https://cdn5.telesco.pe/file/ZaltahsAgZmzY07QIBa_KmsiXjZtQpbObtk924KzyGH78lFa2xp-zpjVO3RopIc3NIaEdV9uDhg_GScPqdN45gLoHGXYiOUBbaVN6Qki2Zj6o3xqtn8knHrTMus4Rcedp_gronWBDUWhljNlKjpKBrjN0lbd7tYtXjZGCpNeF1NApobMO-5DVBxvMlHZdU92fBOtJpe8bAhcydjbQdnr0yqSEIonRNPfOjYjHIquaq_kNzw9PYIFns0lO6CC4bIFnEH1LkuWt0Nc7D_gj-EeOigUD0aRqCUUWtdNRV5ZACsRVw-0MyRrZinRZckVMFncEzW5oapH1SqvpgNxD6jqNg.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1798535733367,
+    "type": "naval",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-28",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🎙 Science minister describes US-Israeli confrontation with Iran as war against technology📌 Tehran, IRNA – Iran’s minister of science, research and technology says the confrontation with the United States and the Israeli regime was a technological battle, arguing that attacks on universities and ac...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798535676150,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-28",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📄 In photos: Culture minister holds press conference in Tehran📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/eJC9HlRWuJTvYusiIBqMqLqNjgn5v4CdB9tTzSJ4wT3XJuvycqQCssEpIbFXFndy4X6kN_r5NGGn9dsH36niZ6HDr-ktVby_1eQ5cgw0sUWfAZifQnboudGxDGzPoUTAgGKcaDtW90piNljq1EWUVChEEF42COBxI6aeU60ZrHgirZVHtex--ZgrAEiw7wwqe-GcGLV7zdA6nwTepmIBIynqDsVaWo0ZuO2sSR2pxvwFBdwVh67xMjVXJP6uboWSXWUeO8kgAxfqcZNOlxopSiFU9Y1ZhjXsIr0-Kg1NEvIwQA-KQN9KgXELuw8rYtDHmN9paGRg96MDNGAyi2b44A.jpg",
         "type": "photo"
       }
     ],
