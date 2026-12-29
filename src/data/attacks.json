@@ -209627,5 +209627,69 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 494989175,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-29",
+    "time": "TBD",
+    "title": "Unknown Drone Strike — Tehran: Attack Cuba exposes desperation over quagmire",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 Attack on Cuba exposes US desperation over ‘quagmire’ of war on Iran: Security chief📌 Tehran, IRNA – Secretary of the Supreme National Security Council Major General Mohsen Rezaei says that the illegal US attack on Cuba was based on unfounded pretexts and reflected Washington’s desperation to extricate itself from the quagmire of war on Iran.In a post on his X account on Tuesday, Rezaei said, “The illegal and theatrical attack on Cuba, under baseless pretexts, exposed above all Washington’s ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494994926,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-29",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Tehran, Taba: Aref attack Cuba lays bare flawed",
+    "location": "Tehran, Taba",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📄 Aref: US attack on Cuba lays bare flawed pretext for aggression against Iran📌 Tehran, IRNA – First Vice President Mohammad-Reza Aref has questioned those who blamed Iran for the US bombing of Tehran over its uranium enrichment program, asking whether Cuba also enriched uranium or supported the Resistance Front.In a post on his X account on Tuesday, Aref reacted to the US attack on Cuba, recalling that when Washington bombed Tehran, some people argued that Iran had brought the attack upon its",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
