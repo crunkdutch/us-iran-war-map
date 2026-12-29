@@ -209755,5 +209755,37 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 495012185,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-29",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Yemen, Iraq: Irans Ambassador military aggression against Cuba",
+    "location": "Yemen, Iraq",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔊 Iran’s Ambassador to the UN: US military aggression against Cuba is a clear violation of the UN Charter📌 New York, IRNA – Iran’s Ambassador and Chargé d’Affaires to the United Nations Gholamhossein Darzi has condemned the United States' military aggression against Cuba in the strongest possible terms; this aggression constitutes a blatant violation of Article 2, Paragraph 4 of the United Nations Charter and the fundamental principles of international law.Darzi made the remarks at the UN Secu",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
