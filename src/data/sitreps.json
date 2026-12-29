@@ -262321,6 +262321,117 @@
     "verified": false
   },
   {
+    "id": 1798557413390,
+    "type": "drone",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-22",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "Iran's Consul General in Basra Mostafa Tarfi stated that three Iranian citizens were killed in a drone strike targeting a vehicle in southern Iraq's Dhi Qar Province.Investigation is continuing alongside relevant Iraqi officials to verify the identities of the victims.📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/aK95xXNDP31Xga0SVjW8kfUxqasshQVx75WVPlHJTS2svSTo0hu7jQrth27F9YVO49gDROmCrJMTNAmI5M3jYrIlm4uLRT86LNzIOfz8cLAeCs5E_BrWg_vUEi6Ivevtb2Qj6og4aB43XoQxq2nd2lcSRB6QUfpv6GvbEtcZ1MTgUig9TuHUImPShMUWV-9sPQj6SJaE8wtKqPDrnF9V8vie7cJ-rWA4qkKgWc6ZF9zv_8TD-PQsvTbtxEaw-1-ddagMt024NklUXKqlOmuhYFpUoCawbpAPR2rWMWxjJDdTS1bkI8D5zhUAGQsa4rp_qs0SwS-1OWAyNZtR7yez7Q.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1798557391558,
+    "type": "naval",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-22",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "Iran's Army Navy reported that early Tuesday morning, an oil tanker operating in violation, having turned off its navigation systems while traveling through a restricted area of the Strait of Hormuz, struck a naval mine and caught fire, leaving it unable to proceed.Iran's armed forces maintain full ...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/vlw31mizUf_OivKoK0YaDRGG2zaWKJV1YrCkPpfnuj95jqq6wkzq6r7IW2wHP87PsTGB964jhvhVoK_ZUaPIkD2328odrE54kCX-xhbYxDG5l1JSriMVCATjfcEfRhKUEHmtPnmlDc7Cu346LrkrcPDI6b0Tk2KwLMFYaj6800_AWSEjTxtqhZV9P0In2pWwRvUYyJmj13WCWQNCum2UwW5lhgFgXTowBInjDVxD9ba1MjsXRWCmYhvE5atOtxVqxKFeev2IbkTgUYbRJcEwlCy8P19d0eBsdckU6n1_0uo8vW49Jbl1z-MkfzhEXCL7CyTsharw_NuSJ3qQWXx5Yw.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1798557417761,
+    "type": "airstrike",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-22",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "The remains of three Iranian nationals who lost their lives in a car bombing in Dhi Qar province, Iraq were brought back into Iran via the Shalamcheh border crossing.📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/e6e805f3f5.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/TSKnjIBmAFj-cR2lKSdGvAVzWJb08xgI6JbrYyayKcLWLyQDT6pI6O3sXuXCseau_qkDsEKNUr9dyLmf_gBSmV1FQo-QwGTOqBoxiuA_avICfIloXymzM-fM1VBrYL5ad-D59QygU1_NFeCnV5TNA6Nll7wAuu143HRvLsqfx6kAo4oN7s1iNxRxPapEz-Apc8RJ81dTleeooyBRV_yBhx2DiJmyEOgNsaGY2M1nNT3vcaENP1tz4BRHGjRMDaCAxieM4-Iqbe3nQcrmDF3LjhTS3Bn63tlmiuM804fkX6jFkKg2KEla_BU-EXJpQY4a-xTLxerhAUHZe4g4w51bEQ"
+      },
+      {
+        "url": "https://t.me/Irna_en/43476",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/TSKnjIBmAFj-cR2lKSdGvAVzWJb08xgI6JbrYyayKcLWLyQDT6pI6O3sXuXCseau_qkDsEKNUr9dyLmf_gBSmV1FQo-QwGTOqBoxiuA_avICfIloXymzM-fM1VBrYL5ad-D59QygU1_NFeCnV5TNA6Nll7wAuu143HRvLsqfx6kAo4oN7s1iNxRxPapEz-Apc8RJ81dTleeooyBRV_yBhx2DiJmyEOgNsaGY2M1nNT3vcaENP1tz4BRHGjRMDaCAxieM4-Iqbe3nQcrmDF3LjhTS3Bn63tlmiuM804fkX6jFkKg2KEla_BU-EXJpQY4a-xTLxerhAUHZe4g4w51bEQ"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1798557344636,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-22",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🖥 Iran strongly condemns attack on Pakistani nationals📌 Tehran, IRNA – Foreign Ministry spokesperson Esmaeil Baqaei has strongly condemned an armed attack on several Pakistani nationals in a city in eastern Iran, which left several people dead and injured.In a statement late on Monday, Baqaei cond...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798557385022,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-22",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "⚡️ Pakistanis hold gathering in support of Iran’s Leader, Palestine📌 Islamabad, IRNA – A gathering has been held in Pakistan to reaffirm allegiance to Ayatollah Sayyid Mojtaba Hosseini Khamenei, the Leader of the Islamic Revolution, and express solidarity with the oppressed peoples of the region, p...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798557391781,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-22",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🖥 Leader condoles on passing of Ayatollah Kazem Haeri📌 Tehran, IRNA – The Leader of the Islamic Revolution, Ayatollah Sayyid Mojtaba Hosseini Khamenei, has sent a message of condolence on the passing of the scholar and distinguished jurist, Ayatollah Sayyid Kazem Haeri.The full text of the Leader’...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1798102543793,
     "type": "intercept",
     "location": "Tehran",
@@ -264392,6 +264503,21 @@
     "verified": false
   },
   {
+    "id": 1798557348367,
+    "type": "intercept",
+    "location": "Sanaa",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "date": "2026-12-27",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#YemenHead of the National Delegation, Mohammad Abdulsalam:– The U.S. Embassy’s statements regarding Taiz reveal the dimensions of the battle and expose the unpatriotic agenda behind the Saudi military build-ups.– The U.S. Embassy is going along with the Saudi regime in its blockade of Yemen and its...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1798449034838,
     "type": "airstrike",
     "location": "Tehran",
@@ -264588,6 +264714,36 @@
     "source": "Telegram (irna_en)",
     "sourceUrl": "https://t.me/s/irna_en",
     "description": "🖥 Iran and Lithuania discuss consular issues📌 Tehran, IRNA — Foreign Minister Abbas Araghchi and his Lithuanian counterpart have reviewed consular issues.Araghchi spoke with Kęstutis Budrys in a telephone conversation on Tuesday.​The two sides consulted on matters of mutual interest to the two cou...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798557409118,
+    "type": "airstrike",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-12-28",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 | Yemeni Security Services Foil Saudi-Directed Plot to Target Civilians in Sana’a and Dhamar:Yemeni security services stated:“Thanks to Allah, we have succeeded in foiling a plot orchestrated by the Saudi enemy to target civilians in the free areas, particularly in the capital Sana’a and Dhamar...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798557399184,
+    "type": "missile",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-29",
+    "source": "IDF",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "⏰ Hourly Updates (+ve): December 29, 2026🇾🇪 Yemen• Yemeni ballistic missiles launched towards concentrations of Saudi-backed militias in Taiz.• Saudi warplanes carried out airstrikes on a power station in the Khumr area of Amran Governorate, severely damaging nearby houses.• The death toll from th...",
     "media": [],
     "verified": false
   },

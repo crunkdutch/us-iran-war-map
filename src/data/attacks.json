@@ -207258,6 +207258,38 @@
     ]
   },
   {
+    "id": 494966181,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Interception — Tehran, Strait of Hormuz: Iran Army shoots down drone over",
+    "location": "Tehran, Strait of Hormuz",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⚡️ Iran Army shoots down US MQ-1 drone over Strait of Hormuz📌 Tehran, IRNA – The Iranian Army’s Air Defense Force has shot down a US MQ-1 drone over the eastern Strait of Hormuz, the Army’s Public Relations Office says.In a statement on Monday, the Army said the drone was intercepted and destroyed by advanced air defense systems operating within the country’s integrated air defense network.​It added that this was the second drone downed by the Army’s advanced air defense systems on Monday.​The ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 494424776,
     "type": "intercept",
     "status": "confirmed",
@@ -209193,6 +209225,38 @@
     ]
   },
   {
+    "id": 494983425,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-27",
+    "time": "TBD",
+    "title": "Ansar Allah Interception — Sanaa, Yemen: YemenHead National Delegation Mohammad Abdulsalam Embassys",
+    "location": "Sanaa, Yemen",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#YemenHead of the National Delegation, Mohammad Abdulsalam:– The U.S. Embassy’s statements regarding Taiz reveal the dimensions of the battle and expose the unpatriotic agenda behind the Saudi military build-ups.– The U.S. Embassy is going along with the Saudi regime in its blockade of Yemen and its brutal crimes against the Yemeni people in various governorates.– No Yemeni governorate is free from Saudi crimes committed using American weapons.– The alleged siege of Taiz has become tedious polit",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 494885828,
     "type": "airstrike",
     "status": "confirmed",
@@ -209393,5 +209457,175 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 494948946,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-28",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Yemen: Yemeni Security Services Foil SaudiDirected Plot",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 | Yemeni Security Services Foil Saudi-Directed Plot to Target Civilians in Sana’a and Dhamar:Yemeni security services stated:“Thanks to Allah, we have succeeded in foiling a plot orchestrated by the Saudi enemy to target civilians in the free areas, particularly in the capital Sana’a and Dhamar Governorate.The hostile plot was led by the Saudi enemy and directed by Saudi officer Brigadier General Zayed bin Musfer Ghaidan al-Eisi, one of the officers of what is known as the Saudi Special Com",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/thbQS9NwxOy8phEdLK4bPMTUZf3qKuzTJCRCPiCGoP1rG-OoZuT8LB4cI3JhkUTCVGikjkyKvNYpTlWBXU4dfaSLpHogHCZpV_3so2KXgcakXmmKe3NpADx56uzxey-fcrSLUgLuVd87oXVVtgb3EYRN5O7mDCXATNilT1C8H8MxGDLOeuIlZXKwVrnVX_vj5yqTIOSJ1ApCWYWw-uE9pheyiXKwpFQefi1BPnSk3M70U7a2g0WuGkAJdUZgnrMVcjD4PZguL1_GdcFOEcClrKjBrHuXb5f4rE6oGbGHAA9cjPBnRKfs9WPBtkEIeRc3NYg9b_fJI63rEBRK2VYxLQ.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 494954690,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-28",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Drone Strike — Qeshm Island, Qeshm, Gilan: Further Details Emerge About Drone Discovered",
+    "location": "Qeshm Island, Qeshm, Gilan",
+    "coordinates": [
+      26.95,
+      56
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 Further Details Emerge About Drone Discovered Off the Coast of Qeshm Island:The commander of the Maritime Border Guard Base stated:🔸 “Following the arrival of specialist teams and the completion of the necessary examinations, the drone in question was handed over to personnel of the IRGC Aerospace Force for further specialised investigations.”According to a correspondent of the Police News Agency, Colonel Javad Mirzaei provided the following details:🔸 “The operational and intelligence tea",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494960435,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-29",
+    "time": "TBD",
+    "title": "IDF/Israel Missile Strike — Lebanon, Yemen, Bahrain: Hourly Updates December 2026 Yemen Yemeni",
+    "location": "Lebanon, Yemen, Bahrain, Oman, Saudi Arabia, Iraq, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "IDF",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⏰ Hourly Updates (+ve): December 29, 2026🇾🇪 Yemen• Yemeni ballistic missiles launched towards concentrations of Saudi-backed militias in Taiz.• Saudi warplanes carried out airstrikes on a power station in the Khumr area of Amran Governorate, severely damaging nearby houses.• The death toll from the Saudi airstrike targeting workers on the coast of Mokha has risen to 30 martyrs, including children, with 12 others wounded.• Four children were wounded in an initial toll from Saudi airstrikes targ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494971928,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-29",
+    "time": "TBD",
+    "title": "IDF/Israel Naval Operation — Tehran, Israel: Silence aggression against Cuba erodes international",
+    "location": "Tehran, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "💬 Silence on US aggression against Cuba erodes international law: Iranian government spox📌 Tehran, IRNA – The Iranian government spokesperson has condemned the US military aggression against Cuba as a “flagrant violation of international law,” warning that all international laws will be eroded if the world keeps silent.“I condemn the United States’ attack on Cuba in the strongest possible terms. This action constitutes a flagrant violation of international law,” Fatemeh Mohajerani said in a pr",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 494977676,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-29",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Tehran: Iran Russia expanded bilateral ties regional",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 Iran, Russia expanded bilateral ties, regional and int’l cooperation in 2026: Envoy📌 Moscow, IRNA – Iran’s Ambassador to Russia, Kazem Jalali, says Tehran and Moscow significantly expanded their bilateral ties and regional and international cooperation in 2026.In a post on his X account on Tuesday, Jalali said Iran and Russia held more than 40 high-level meetings in 2026, including four meetings between the two countries’ presidents, the most significant of which was President Masoud Pezeshk",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/eJC9HlRWuJTvYusiIBqMqLqNjgn5v4CdB9tTzSJ4wT3XJuvycqQCssEpIbFXFndy4X6kN_r5NGGn9dsH36niZ6HDr-ktVby_1eQ5cgw0sUWfAZifQnboudGxDGzPoUTAgGKcaDtW90piNljq1EWUVChEEF42COBxI6aeU60ZrHgirZVHtex--ZgrAEiw7wwqe-GcGLV7zdA6nwTepmIBIynqDsVaWo0ZuO2sSR2pxvwFBdwVh67xMjVXJP6uboWSXWUeO8kgAxfqcZNOlxopSiFU9Y1ZhjXsIr0-Kg1NEvIwQA-KQN9KgXELuw8rYtDHmN9paGRg96MDNGAyi2b44A.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
