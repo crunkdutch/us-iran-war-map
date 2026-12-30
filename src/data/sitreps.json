@@ -206452,6 +206452,21 @@
     "verified": false
   },
   {
+    "id": 1798600719556,
+    "type": "airstrike",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-09-30",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇶 | #IraqiResistance | Iraqi Hezbollah Brigades:The weapons of the Islamic Resistance belong to the people and the Popular Mobilization Forces; they are the tools that broke the spines of invaders and forced them to retreat. This was made possible only through the blessed blood of martyrs shed in...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1790631740423,
     "type": "naval",
     "location": "Iraq",
@@ -261997,6 +262012,10 @@
       {
         "url": "https://cdn5.telesco.pe/file/GvCpAFbq9_x8dnMG9jyKdj483tjA9NmGY2qCrwOjgNrTRAXqwyCZX2lCKY-z2aDF2GK8jJxnnHHm92R4hGocC-wdjllzFUkPXuAJ6SnrMXCgLhAPH3JGc_4o9Y8kI1A5fqcqj_94aRzP90EKrn341MLJQy2HfA1vgygdpqJi3FzhXslGXwaGwTwvKSqT_FxufLMxsCSGiGhIjvVcVPytbLozcmCaO460pw25A2C3NOTXE4rDRmayvmsSz6KJ9W4YbGDgzsHp1jjU1XtJ2LBz7KJqepRaCWnhWXLcx63IXQd7sLwnmszEXjOyQGP1HMCyMCANdOHkMM3BsylTrw0-WA.jpg",
         "type": "photo"
+      },
+      {
+        "url": "https://cdn5.telesco.pe/file/Lk7UW_wD5TQ1iA5RJ7Ia12-B5OCq2Mxs-Qbok6xRaoCyXCHHG5Tuw8NmtKF1kiuXcNIAPGSph5husIAkK9jmduPkn9jMVLjlGj5uch4zk_mRy73AwPpTRdfMPdLM7g4UQYWFY1BCwa_5veTGabN9PIcrKrctOZac9AF--gsQakS_BovzD64jT4pE45sgYC2vxwL6TTuNjkrOxDFh-4e-Kn9hafbRlGbzEz8jQZkayqE_QWzUsG4SuuK-tXc8DUi3CmVQvXzNLZnOvzqPct7iZb-0AqQKmpsgKPzLuU-m9Hk_OB0hkszfgCljTWl-FqExuY_N2wi1-z5-APoChbK69Q.jpg",
+        "type": "photo"
       }
     ],
     "verified": false
@@ -264868,6 +264887,51 @@
     "source": "Telegram (enemywatch)",
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "🇷🇺: 🇨🇺 | Russia’s Putin called his Cuban counterpart, offering his full moral support. He did more or less the same before the fall of Venezuela and Syria... 👀—@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798600699620,
+    "type": "airstrike",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-12-29",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces:As part of responding to the blatant Saudi aggression against our country and in response to its targeting of the oil facilities belonging to our people, the Yemeni armed forces, with the help of Almighty God, carried out four high-quality military operations:The firs...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798600694126,
+    "type": "airstrike",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-12-29",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces:70 commanders and members of Saudi-backed forces reportedly killed breaking Taiz siege.Reports say the dead include the commander of the attacking forces, Hamdi Shukri al-Subaihi, and several other commanders. Names published include Wijdan al-Subaihi Abu Wafi, Omar H...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798600728084,
+    "type": "drone",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-29",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "⏰ Ongoing Developments: December 29-30, 2026🇮🇷 Iran / Iraq• Iranian Foreign Minister Sayyid Abbas Araghchi held a telephone conversation with Iraqi Foreign Minister Fuad Hussein for the second time this week. They discussed regional developments, bilateral issues and the latest internal developmen...",
     "media": [],
     "verified": false
   },
