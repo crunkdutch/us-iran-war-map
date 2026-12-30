@@ -261790,6 +261790,10 @@
       {
         "url": "https://cdn5.telesco.pe/file/DRnLwQIY7aU98pnUPwxdGsvW6kj1PBQVcdVNHszXK1vp5i2oC-IpSN2aG7PaB7A5yFt_Up6Pyehh_WFagpcWctoI5bkQvmkSprkov92ASv1gkpBLRfw4u3f1ybYhpDC6MzrcMtZyxI5M-n06U1QaWGs_etqs1S6GfvJwZDzXaaP2KuI1KgkXMzmcrJFxkN9tUQupSf6EBI18p7jblEx3HJ9WgHqhwvCTBG0gcMpnsuRBuIvO7mznfeWtHnJivtzRIBImcmKlOU8qoVRmVTfcjVGVX95EcPd_Cyb1KEcl-Hq5BBRUOhnFum8EKsyyQPq2dE19cx3hcHLkkn4es0gkNQ.jpg",
         "type": "photo"
+      },
+      {
+        "url": "https://cdn5.telesco.pe/file/IAD2IaiC2Km7l5cpeswMX-HXL_p9loqtXnev0rGSIiKKZxv5VO1IOcB6xUZ6qXK9hlil-K9-IGcQljvA7iiM1P3QvAAFkkznKi9gfAPZ7JZzLi7VRg2ZU-9Iv1bG9USRoeoqYtqhpfjxTk8_UnUeCP1QjKoroyqUotrFm1n9Llldnc1OWeorYnsTJ3oypBMgpRo3VbElqTPC_DXa-jlpOcqYGreSOw01XqbcR0xQU9hzj9sF20vJj5U09Maf5n5WK8rcKx-l8vsVEMwRiamn4_kCnJdi-oKSEKV36JMNcg8HUQSW5f4t_wdkdS6eVVUA6okMX5kdnbuBHT9xcn-sXg.jpg",
+        "type": "photo"
       }
     ],
     "verified": false
@@ -262043,6 +262047,67 @@
     "sourceUrl": "https://t.me/s/mmirlb",
     "description": "#Enemy_MediaOffice of the “Israeli” Enemy Prime Minister Gadi Eisenkot: A short while ago, while aboard the “Wing of Zion” aircraft and en route to meet with the U.S. President, the Prime Minister contacted the Chairman of the Foreign Affairs and War Committee, requesting that an emergency session o...",
     "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798658456796,
+    "type": "airstrike",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Message of condolence from the Leader of the Islamic Revolution on the passing of Grand Ayatollah Sayyid Kazim al-Haeri:Ayatollah Sayyid Mojtaba Hosseini Khamenei, the Leader of the Islamic Revolution, issued a message of condolence following the passing of the mujahid scholar, jurist and dis...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798658477276,
+    "type": "naval",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-21",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 Islamic Revolutionary Guard Corps Navy:Since dawn today, four non-compliant oil tankers have been subjected to explosions and fires in the eastern and western sectors of the Strait of Hormuz.Two of these tankers struck naval mines while illegally transporting crude oil through ship-to-ship (STS...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/1c5f143de6.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/CVOXqrdZ81ctupoe7QWtJW9iSbbHJ3z9hVOc2yqAUV3v0Z_guu-nL9MbO_Y-jpVtZq3vHIEOem0v-pKZ5lPQdxklKjOtSnUvq4mCaBj8gM--2a7S8pPIbIPdl9WZP7C05F4lCiH2dzm6CuaIMggjDYUwKQ_n3LHMzS1va8xgea0viv9nucclv0uYhqKvuUrkRiXOnYEnp11jvR-5h3jTamNmV8UV_CO1SphUVkNQa2bz0ZtEvIo0-R9ChNnj7yP1RgbVY2NjGLonFKv_EFupurAa7pPe30GBMGUVGTl_fZpevilwFZLD3YLiaL1QpjmVXQHDKvdIMfvXavEd9uokOA"
+      },
+      {
+        "url": "https://t.me/enemywatch/65852",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/CVOXqrdZ81ctupoe7QWtJW9iSbbHJ3z9hVOc2yqAUV3v0Z_guu-nL9MbO_Y-jpVtZq3vHIEOem0v-pKZ5lPQdxklKjOtSnUvq4mCaBj8gM--2a7S8pPIbIPdl9WZP7C05F4lCiH2dzm6CuaIMggjDYUwKQ_n3LHMzS1va8xgea0viv9nucclv0uYhqKvuUrkRiXOnYEnp11jvR-5h3jTamNmV8UV_CO1SphUVkNQa2bz0ZtEvIo0-R9ChNnj7yP1RgbVY2NjGLonFKv_EFupurAa7pPe30GBMGUVGTl_fZpevilwFZLD3YLiaL1QpjmVXQHDKvdIMfvXavEd9uokOA"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1798658498477,
+    "type": "airstrike",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-12-21",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:In response to the brutal massacres committed by the criminal Saudi enemy against our people, the latest of which was its massacre against the descendants of Bilal in the capital, Sana’a, which claimed dozens of martyrs and ...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/tIN5hrIEIjBMGHdeg_lhJ6TZuqC7EwbAEUvquxe8TZp-DF5_8LP81tzGzWaMN6ua1TTaehxfMZ38a5r9dOBJLWfQMJsivOgHD6nxI8d3hAmWSXqgu2p6r7h_eEBN4ZOAerJJn3k94IITuu8sxRV12XyVroG-HNKZ53yAeAxgqL6dQLQS6lQ5lfqU-8DTf0hRVpV5JsUa850uboqO9Y7VrWhuAyeiAGUjbW6uEkQGgfzL6sMViVFpCfJhDeAiovhv6J4n3W5TSxr4SyCK-xFri2okBI87k0KlesKvghsk9qpUUA1TGlJSWyWi3TmWGtbwd5881HA4vuoAK4ykM86-RQ.jpg",
+        "type": "photo"
+      }
+    ],
     "verified": false
   },
   {
@@ -264966,6 +265031,36 @@
     "verified": false
   },
   {
+    "id": 1798658458527,
+    "type": "missile",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-28",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798658437186,
+    "type": "drone",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-28",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonLebanese Army: An “Israeli” enemy drone targeted a civilian Syrian bus in Tripoli, with no injuries reported. An initial on-site inspection revealed that there were no weapons or military ammunition inside the bus.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1798557399184,
     "type": "missile",
     "location": "Lebanon",
@@ -265400,6 +265495,36 @@
     "source": "Ansar Allah",
     "sourceUrl": "https://t.me/s/mmirlb",
     "description": "Statement Issued by the Yemeni Armed ForcesIn the Name of Allah, the Most Gracious, the Most MercifulAllah Almighty says:“So whoever transgresses against you, then transgress against him in the same manner as he transgressed against you.”Allah Almighty is TruthfulAs part of the response to the bruta...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798658412661,
+    "type": "missile",
+    "location": "Gilan",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "date": "2026-12-30",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "⏰ Ongoing Developments: December 30, 2026🇮🇷 Iran• Brigadier General Morteza Ahmadi, political deputy of the IRGC Aerospace Force, said Iran could not be brought to its knees through the Venezuela and Iraq formula. He said economic pressure and fomenting domestic unrest were the new focus of U.S. e...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798658462245,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-30",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "Imminent joint USA-Israeli aggression against Iran.",
     "media": [],
     "verified": false
   },

@@ -206641,6 +206641,80 @@
     "media": []
   },
   {
+    "id": 495115928,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-21",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Riyadh, Yemen, Saudi Arabia: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Riyadh, Yemen, Saudi Arabia",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:In response to the killing of the Yemeni people, particularly in the capital, we carried out three operations deep inside Saudi Arabia today. The Al-Uthmaniyah gas facility in eastern Saudi Arabia, Aramco facilities in Riyadh, and the port of Jizan were targeted in these attacks.🇾🇪@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/dK4t5QvNz_a-lw4JHLAkARh5gEdn2ueW8IVQ91oNyWrypKTHrNE5jK3OkvfFPF1BwITG57ED2HP-O6cxNnzFuoZue6UfocbFmkxWy2gz45E_iMumvqOPievOPAGymTSHLA3cP4-H5T1gOVXNKAOA8h8finSH4H9lEsbwndjujPBDkQTdQblddSnCe0Iju91-Q2Ntgc6bGCPbspBl4qHA4gcHnZqzkF8ASzHhyhEg4sgRnsQk34sasEYel0IBIr1jvlUl49qaCRrK7aQtbdKoOOTtHruYqrduB60d5pthFp1sivEUIq0kCV5JevTLrWSAydNhAdQR62NTO6wkL-UG5w.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 495121701,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-21",
+    "time": "TBD",
+    "title": "Unknown Airstrike — UAE: Explosion fire aboard tanker near coast",
+    "location": "UAE",
+    "coordinates": [
+      23.8,
+      54.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 Explosion and fire aboard an LNG tanker near the coast of the UAEThe UK Maritime Trade Operations (UKMTO) reported that it had received information about an incident occurring seven nautical miles southeast of Khor Fakkan, UAE.According to the report, the security officer of a liquefied natural gas (LNG) tanker stated that the vessel was struck on its port side by a projectile of unknown origin this morning (Iran time), resulting in a fire that was subsequently brought under control.🔻@enem",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/idUT0RhONDnktV3FYQCCSfHiDZKhnzxeHDhQNhSp1lYVo52g15c2Cvut4OmN_YMrg8MpGeUtiu8t-9oXbVkxOsegFP9isMiknd8nR1e9La7elFInlFAsG8JZMCE0x7pV6Z_TuoF-0GlKoasKG24gZR33bpIx37AkopPO3DW3CTnXeFH0CEJelqqLXHd0qIGD4BDWd3WeUDiq9Ze_MHMYggKKh9wvnzFoyGVTDD_lrHpohP3G2oIDdjelp8-Gr5tJLvoQM8j4mReqWhj2lNpNdfFcjG_3ZKLaI_70BLm-QjResqXF7Lwseu-fnXH2sciuOtZSdkpqoXbxO5Dqs3kuSw.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 494221970,
     "type": "drone",
     "status": "confirmed",
@@ -209757,6 +209831,107 @@
     ]
   },
   {
+    "id": 495127475,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-28",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Strait of Hormuz: Breaking Ballistic missiles were launched towards",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Ballistic missiles were launched towards targets in the Strait of Hormuz.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495144803,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-28",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Lebanon, Israel: Statement Issued Hezbollah Israeli Aggression That",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Statement Issued by Hezbollah on the “Israeli” Aggression That Targeted a Bus in Northern Lebanon:Hezbollah strongly condemns the “Israeli” aggression that targeted a bus in northern Lebanon, specifically near the city of Tripoli, in a new assault on Lebanon’s sovereignty and the dignity of its people. It affirms that this ongoing and dangerous aggression, accompanied by the enemy’s false and baseless claims that the bus was carrying weapons belonging to Hezbollah, comes within the context of an",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/ZaltahsAgZmzY07QIBa_KmsiXjZtQpbObtk924KzyGH78lFa2xp-zpjVO3RopIc3NIaEdV9uDhg_GScPqdN45gLoHGXYiOUBbaVN6Qki2Zj6o3xqtn8knHrTMus4Rcedp_gronWBDUWhljNlKjpKBrjN0lbd7tYtXjZGCpNeF1NApobMO-5DVBxvMlHZdU92fBOtJpe8bAhcydjbQdnr0yqSEIonRNPfOjYjHIquaq_kNzw9PYIFns0lO6CC4bIFnEH1LkuWt0Nc7D_gj-EeOigUD0aRqCUUWtdNRV5ZACsRVw-0MyRrZinRZckVMFncEzW5oapH1SqvpgNxD6jqNg.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 495150581,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-28",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Lebanon, Syria, Israel: LebanonLebanese Army Israeli enemy drone targeted",
+    "location": "Lebanon, Syria, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#LebanonLebanese Army: An “Israeli” enemy drone targeted a civilian Syrian bus in Tripoli, with no injuries reported. An initial on-site inspection revealed that there were no weapons or military ammunition inside the bus.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 494960435,
     "type": "missile",
     "status": "confirmed",
@@ -210437,6 +210612,70 @@
       "other": 0
     },
     "description": "Statement Issued by the Yemeni Armed ForcesIn the Name of Allah, the Most Gracious, the Most MercifulAllah Almighty says:“So whoever transgresses against you, then transgress against him in the same manner as he transgressed against you.”Allah Almighty is TruthfulAs part of the response to the brutal Saudi aggression against our country, and in retaliation for its heinous crimes against our people and its targeting of citizens’ livelihoods and civilian infrastructure, including factories, ports,",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495133250,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-30",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Lebanon, Israel: Statement issued Hezbollah regarding Israeli aggression",
+    "location": "Lebanon, Israel",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇱🇧 | Statement issued by Hezbollah regarding the Israeli aggression targeting a bus in northern Lebanon: Hezbollah strongly condemns the Israeli aggression that targeted a bus in northern Lebanon, specifically near the city of Tripoli. This is yet another violation of Lebanon’s sovereignty and the dignity of its people. Hezbollah emphasizes that this persistent and dangerous aggression, along with the enemy’s false and baseless claims about Hezbollah weapons allegedly found on the bus, is part",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495139026,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-30",
+    "time": "TBD",
+    "title": "IDF/Israel Missile Strike — Gilan, Sanaa, Lebanon: Ongoing Developments December 2026 Iran Brigadier",
+    "location": "Gilan, Sanaa, Lebanon, Syria, Yemen, UAE, Oman, Saudi Arabia, Iraq, Israel",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⏰ Ongoing Developments: December 30, 2026🇮🇷 Iran• Brigadier General Morteza Ahmadi, political deputy of the IRGC Aerospace Force, said Iran could not be brought to its knees through the Venezuela and Iraq formula. He said economic pressure and fomenting domestic unrest were the new focus of U.S. efforts to destabilize Iran, stressing national unity, cohesion and public vigilance.• Iran’s Intelligence Ministry announced the dismantling of four organized operational cells affiliated with Takfiri",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
