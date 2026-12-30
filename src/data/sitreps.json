@@ -206467,6 +206467,21 @@
     "verified": false
   },
   {
+    "id": 1798615152764,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-09-30",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📡 Kata’ib Hezbollah: Differences with Iraqi government must be resolved through state institutions📌 Tehran, IRNA – Iraqi resistance movement Kata’ib Hezbollah says any differences with the Baghdad government must be resolved through state institutions, following a meeting between the group’s secre...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1790631740423,
     "type": "naval",
     "location": "Iraq",
@@ -261941,6 +261956,96 @@
     "verified": false
   },
   {
+    "id": 1798615149338,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-21",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "Statement Issued by Hezbollah:Hezbollah extends its highest expressions of appreciation, recognition, and gratitude to the most honorable and noblest of people: the Resistance supporters and their families, and all free and honorable people belonging to the Resistance community across every part of ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798615180592,
+    "type": "airstrike",
+    "location": "Tel Aviv",
+    "coordinates": [
+      32.0853,
+      34.7818
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonMember of the Loyalty to the Resistance Bloc, MP Hussein Al-Hajj Hassan:– We warn against turning into a police state in which freedoms are violated, and affirm our commitment to defending every voice.– We call on the Public Prosecutor at the Court of Cassation to act with the same urgency r...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798615145607,
+    "type": "airstrike",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonMember of the Loyalty to the Resistance Bloc, MP Hassan Fadlallah, during the commemorative ceremony for martyr Hussein Sobhi Haidar in Beirut’s southern suburb:– The historic popular gathering that filled downtown Beirut reaffirmed its Arab identity of Resistance and drew the lines of loyal...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798615121405,
+    "type": "airstrike",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "date": "2026-12-21",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonMember of the Loyalty to the Resistance Bloc, MP Ali Al-Mokdad, at the funeral of martyr Hassan Al-Mokdad:– The ambush of strife would not have taken place had it not been for the voices of incitement and provocation.– These people do not represent the honorable people of Beirut, nor do they...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798615119727,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media“Israeli” Enemy Army Radio correspondent: Did Netanyahu really expect Eisenkot to simply carry out an attack that Netanyahu had ordered, just days after Eisenkot took office as Prime Minister, despite Eisenkot’s reservations about a series of principles on which Netanyahu had based his o...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798615136510,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-21",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaOffice of the “Israeli” Enemy Prime Minister Gadi Eisenkot: A short while ago, while aboard the “Wing of Zion” aircraft and en route to meet with the U.S. President, the Prime Minister contacted the Chairman of the Foreign Affairs and War Committee, requesting that an emergency session o...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797950899743,
     "type": "airstrike",
     "location": "Tehran",
@@ -264933,6 +265038,62 @@
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "⏰ Ongoing Developments: December 29-30, 2026🇮🇷 Iran / Iraq• Iranian Foreign Minister Sayyid Abbas Araghchi held a telephone conversation with Iraqi Foreign Minister Fuad Hussein for the second time this week. They discussed regional developments, bilateral issues and the latest internal developmen...",
     "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798615111414,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-29",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "Iran holds international exhibition on energy consumption optimizationThe 5th International Conference and Exhibition on Energy Consumption Optimization and Efficiency of Iran opened on Tuesday, December 29, with President Masoud Pezeshkian in attendance. The two-day event is held at Milad Tower Int...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/J9tDTNpHeBiWZxFXX0xTQUrkqDe5Q1C7gvVG0pw38qfpfcwZUJPeX0Voy_-Wwe7hifTHX1RUu4R7nmArtVeBVky-30H8jnXptVdnQL0Yujwz9DTSXZXw4uFMF-TMdWX3CJMXsynUuU8PIWxkwTUzLqOX77XJkNK61E3y-KsE47Pvbgn-mZ7T9-xD-kABrwG4kYLyb6he7_SMXB5OeDpFoBMZcRVrM5PxY8YJpbqcLWWPkH1Avpa8pBD10Ih6uU-jETWJA9k7R4-PQlihvz90OHiamTkJFSIG7TzGAZGn2GX8X_slokbJHOTd4dBcnC9lK-ibGy7Cj0f4g6xrkCtjHQ.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/bMgk18aUWrYX4xytdEnLeKP21YTn_xcdERae3MNhrc5DzCAJSUPWHUBcyV4S9QQMK4_k3cvx9SBn4chA21v2mmF9Yyv4q4QhecKVgekcRBmBLI-2oduPFX5PU7DHUKI9gTroAw21fWuEMgcGpE-nbMOnjKlpQ5HKxN5tvZ1PqBKXToEfAdDc20GssfViyuHQgPSht7NKzgXVkcO2lHJg3elVrulgnThyjVhj3GIOBSr6MU6esizURX-7EG6FyrJqykkUAenM0VqI85X_Fws3DYzxzfS9DaCBZp47YO18lh1v4xdeOeEP15kt37mgm-Ok37BcvXRzZf_J9TpqJLHo0A.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/GrGNavezFIPpuSwyTbRD8DjgAGU3spCFRcExptZ6MqxumU1SjhsIMKetC1QbC3AzQZPG6fQzoFQg8-tECxmsOqVcFrsftG7kQ4tUK4VRIIhP-BBauUXati7bW-HdZIjknnij4y3EazQ358rW1_514D-07egQATT2jVMauDJIsbfSy_vVGJFDNdP2v_2KkizVyV4NTP6E0h9Q0JA-AlbEkkLSCAqhlkMyEbkaz__7c7Nj2-W9-5wZ4zNOXiKWDlD1uhSFf0ufFlO8sZMg7oWu0IsN9hnVyQ33UTom-pkdlRrVieIU_STCECdT84zJ6P7WGtTS6EdyiQQ5U0MqmHp78Q.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/B29QfqL0nn1ysBfe7_AzLikK639NX1cotJVS6lQPZbb2-10Xn97YzNy6om8Os1k1kpnVpUN_Ew-FBBsiNtJDVc_w-Os0_5Yd7naBstRTFurnHNX_xT-hbIAZzMkh18aOdgvKMSHoi6_FCwTRSsjwMilVUMRnvKImRoIhad5WrASfGdWSNZ4es2ckNfvIQeVdLqdEVi7onKKMYrfkLQE_JTQVgQCDBljPVbWsamlCrb_2hxrtpK4_r86gfdq3e5REftO3PuXOUSbCT-Wi2xY9H0DZP13HH_VwEt1ZvfI6uqBPYV_WObWi4XrstvlYLrkhEIyzkeTOBAgMAgkvsMDIBg.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/dt-EOOpS6D2gDizRzoWB0eelmJhirIqlGEt_Te_bJWtIC-VqrAF8KelZSvf_484dea7t0u_3JNVkgZ4nGo7BN-5esb6rYvwRGibKHAQNRXLXfNSeNNUvo3OcsSJNnHvpqvGZhsQQlTPt4W4Ts89WLJ7VvanIqxabGsf4YnPPTTSUWEJbT7EW5Easz85g-K4Lv1HSWxBASAKqJcX54ktTaKNs9CQjLwSlARV3RgR4wlapyuDTizbDMI0xpM3XEQrtMFrnn58eDBh2R5tCakuzDzqego9XdyvSPSQO5Ex7SRxFKXwAGqmLqAmM_Y1bzJ_fkP19SVKb-tZCKmPPQadPFA.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/ie8oZnLPadKu2_tErAgRze35BCcDhqv-AewAVXNgqGc2M0X8bAW3axarhpb91TgV56uma40OAYylhIPnp6ylGeO7Ruj96ba9BFq1L9oVqS6goNy1Oa-z93f2h8xUI4jnZHpeWCsfxC9l0k42qCe8FdbtDibHgb_GK_mDS3t8IGKpIQGVzXs09loDmUZmcrb-fCNeB2cKwp_nwh6nCwJBILj41aTdl2B58pWA8lp6yMhAoMhMRCvsG7Gh562A9ZO17KjV9MDvOYxR05d1DSFB0tvNbhZGNXQEjruM2IbWGsa59XBjIjfANg6b7ziOz55qUHwR71pmDyhtYYtSJtnqyg.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/F8BGEEHechJNqTXW9KTJhcyPRRIZyiecMMGcrYa5G_oOLn8Kojw6Xq4nSez1jxsp8Tbi9IEc8l7xYv2TSPTF5LsdugF81Ct4IsJhApYgva13Dvq6z-TmnqYjpBMf0IIguo1kW1oijSmZorQyEPqCPXFtjDV80Vwws9ve1vBHWITURplpn_9oYhpfp6n2sSbwRhSoYd2c8hUs4KmSjdvzY8gMpKQ8AAkqS0A5DkbVSKR7zTAADLZX4xrJGblpLbxWDMzBN44w1VJMmJUCQTgovWR8r1jRy8oAnkOOa4QQ67MvmY4sy2SNoPzsCTHlihC5JdxdR9LX0RdvJNEv2NyhSg.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/VIBNpCAhqNK-rCdD1goSKYXuJpmxjUe1HSWokCZ3dxyGTFuDq3Wv-abjQCXQqO3tJcLgXDDsgrjyrdqyKJsKrArceq-k3EnrB1eaALJvh55FhzDgQHmEujB3cdRxW0kehCo_AT9vIQrl8AoB2waiTIAjisZWrzDLfcfbD4RB4-JNuU4y6rT3MBNkqeCtrnGqugwrqp_pS_W-02tZF7vHG9vvin9PzUTsLuoD9N35ZSgAjD0c2Hsh6p02qVVZtl8kUKa0xuOyzaF4-wZA9hvx7cVQZouOl3676WwJVsuX2_HixFS8See4uRP7hceyZdKCDSfSRtGHq81gHG4skMCTWg.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/DBcLhXAlNufTRhZWaDhf0yBUykMeKcBYjJ6fuWjV7IzzL4tlNm5YM_DZdWQu4xvz_xGQhLhLkAuNkuzLwvIRFNqwFlUZGDq27wczYK2AdCmXbzx8UEtbq6nBi3MFH0_z8Y6PKyLhYpKxZ5XSRrxr1Q0sAB9KTMcFOkuqMdQR5BO4JQ_QoDRccE8LpLsNS0WZbOaYNfW1uAjvfCyEiCJpG3qqnMEZ22GHn7LWsrwZTLGISIeBLJN6eqe_-xMPqw083SDXBNgCyKCWfWRp_UqGODzmyMEqyxYT82pvfCzOKhWeWNWmVIGmmYUK406-7ltLTx6BCF_H8EsvmIzLX03fBg.jpg",
+        "type": "photo"
+      },
+      {
+        "url": "https://cdn4.telesco.pe/file/T95oEA2mbJKq5Mgy-CkxTKXpU0skgtap3SImdy2sZkfrHzgg0jixy-MAiwbnOZgz5Vk1SklGc02vxIyPcOmm1HuIKt3d3J2NuHsi6Bl97f8H9u4I9ELsnvnjaRlTZXbhxibmUHjJSjN5uddsQTW3DEwEanvOPYdUhjdW4lkzN-No1Occlqhbu6kF0x_ufkfqHHvLBieZ9kzostHWdaa5raJ0pT3ZqOY9TTuiuA3OBH_3lwcEs1wyDtRqTzNBzKlDsLxn0qTNidfumpLe0wbojoImPaEUVu0tSaGR795sKIrcCAN2sOjZBt0brSJ_WXgCxboLwD7rqx-TMaWTtXVWtQ.jpg",
+        "type": "photo"
+      }
+    ],
     "verified": false
   },
   {
