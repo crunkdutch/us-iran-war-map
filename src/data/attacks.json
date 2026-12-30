@@ -209986,6 +209986,38 @@
     "media": []
   },
   {
+    "id": 495058253,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-29",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Iraq: IraqiResistance Islamic Resistance Movement NujabaIn name",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇶 | #IraqiResistance | Islamic Resistance Movement of Nujaba:In the name of Allah, the Most Gracious, the Most Merciful.“Among the believers are men who have fulfilled what they promised Allah. Some of them have fulfilled their vow, while others are still waiting. They have made no change.” We in the Islamic Resistance Movement of Najba remain steadfast to our oaths, holding fast to our principles and objectives. We will continue to be an inseparable part of the Resistance Axis under the lead",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 495040970,
     "type": "naval",
     "status": "confirmed",
