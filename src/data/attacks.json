@@ -209677,6 +209677,86 @@
     ]
   },
   {
+    "id": 495098615,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-28",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Iraq: IraqIslamic Resistance AlNujaba MovementIn Name Allah",
+    "location": "Iraq",
+    "coordinates": [
+      33,
+      43
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#IraqIslamic Resistance – Al-Nujaba MovementIn the Name of Allah, the Most Gracious, the Most Merciful“Among the faithful are men who are true to the covenant they made with Allah. Of them are those who have fulfilled their vow, and of them are those who are still waiting, and they have not changed in the least.”We, in the Islamic Resistance – Al-Nujaba Movement, remain steadfast in our covenant and committed to our principles and objectives. We will remain an inseparable part of the Resistance ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/f383ac0259.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn5.telesco.pe/file/EydbXA8IeA60Vc0XrByyayKAoZXstS9rmiUaq-pJIOMJl2RqzTJM6xuxtVilmws_xgWCu3RRK7Tx6cq1briwAFkp1tbLOk4hhb-2s6-irBlqFSj1HLb_t755wr9PUYkfYpd5kSnVLZGt0ponY3IUu_bANnV8R8A9I1Qh75oO-XZAdD2w2aqbnWDV8gKtaOJapzjG6pigeThCUxx-sVIxPGoc7M3oD5LJsWPz1oYmLPFpLtUb6vObrYhgI3DcdyQedwXpXOdWunU0skn3urEG1SI6wqDFuB9guMh3bTAS6HwNwFUFkQd8NXFQFN-FB-tGM7-9KYxyaiC0JUBHrCW1lw"
+      },
+      {
+        "url": "https://t.me/enemywatch/65980",
+        "type": "video",
+        "thumbnail": "https://cdn5.telesco.pe/file/EydbXA8IeA60Vc0XrByyayKAoZXstS9rmiUaq-pJIOMJl2RqzTJM6xuxtVilmws_xgWCu3RRK7Tx6cq1briwAFkp1tbLOk4hhb-2s6-irBlqFSj1HLb_t755wr9PUYkfYpd5kSnVLZGt0ponY3IUu_bANnV8R8A9I1Qh75oO-XZAdD2w2aqbnWDV8gKtaOJapzjG6pigeThCUxx-sVIxPGoc7M3oD5LJsWPz1oYmLPFpLtUb6vObrYhgI3DcdyQedwXpXOdWunU0skn3urEG1SI6wqDFuB9guMh3bTAS6HwNwFUFkQd8NXFQFN-FB-tGM7-9KYxyaiC0JUBHrCW1lw"
+      }
+    ]
+  },
+  {
+    "id": 495104385,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-28",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Yemen: Yemeni Armed Forces categorically deny enemys",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "The Yemeni Armed Forces categorically deny the enemy’s claims that the city of Taiz was targeted with a ballistic missile, and affirm that they did not launch any missile toward the city.They further affirm that they have never targeted the city of Taiz with any ballistic missile throughout the previous phases. They are deeply committed to the safety and well-being of our people and the protection of civilians.http&#092;://t.me/army21ye",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/V5_XuGgc5t7gb8RM4UOSkx9KGiYEoTgM01PdDvtWjRgIyAPyqADGXvIeOmsIpSOv3ogr7cUgeF6hw1QFe1gUxc7_9ZncWCVYC2TilKkrXv9dSvcrEZ2L8h6ITuaC3PWeUh0OmkhcVtb_v6l5cO27azJy5hT-sUQSN6v5qTSWMcIHUl4W_kqhIKclXC5rvaR7hf6zNSiaMCCvASaigqSbGGr7qSgSAsHjpz4YOy-ddfUBs4LXbMX9pGcjYk_bcgzhMMHNy4xXx1ZancDbqZFQd36tKT7hR4Dlz2Fw7oKz4gMBgMpu-9vmNEpquVt8rYLIBH-gHlZUNR-JkWSMqITh7Q.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 494960435,
     "type": "missile",
     "status": "confirmed",
@@ -210227,5 +210307,138 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 495081311,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-30",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Riyadh, Jeddah, Yemen: Issued Yemeni Armed ForcesIn response brutal",
+    "location": "Riyadh, Jeddah, Yemen",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Issued by the Yemeni Armed Forces:In response to the brutal Saudi aggression against our country and its heinous crimes against our people, targeting the livelihoods of citizens and civilian infrastructure, including factories, ports, oil tankers, and other facilities.The Yemeni Armed Forces, with Allah Almighty's help, carried out four qualitative military operations:The first operation targeted Power Station No. (8), which supplies vital resources in the enemy Saudi capital, Riyadh",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495087078,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-30",
+    "time": "TBD",
+    "title": "Ansar Allah Drone Strike — Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:By the grace of God, our armed forces have succeeded in downing a Turkish-made \"Bayraktar TB2\" armed reconnaissance drone belonging to the Saudi enemy, using an appropriate weapon, while it was conducting hostile operations in the airspace of Saada Governorate. This is the second drone of this type to be shot down by our forces since the escalation began.🇾🇪@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/WbvRDUOWm0fj26IT0M5Lz-66x1lSQo5sv4C0eQBI3UKK_2aqsglEWY_GwbuHOrDnP0fPtJat0wbIKJE8aREYb3xs9VUhIeZnbA_Ork4inJ2YvcQHUt9wDgNud6wqlUKl2e9dIRYN_tWxlrgmY9JFkAsaduMVUe2Kto5trrxID4YOIyMwyL1j88hf0a2NxXLIcGeD4qGTuHDd6zdSNmQ0jBYmpH-vx1WkZ8J7r3QCIgDorqP8_upIL1QIlBOAklxi_VmYNNGAV8Ua5U8ZXGIGHuw9Cc6DIRm2lDQAhnr8tHC_DaiF-Wl4Sl0okmLwMrkyGpgESOSMsTYC6qNtIO6vLA.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 495092846,
+    "type": "cyber",
+    "status": "confirmed",
+    "date": "2026-12-30",
+    "time": "TBD",
+    "title": "Unknown Cyber Attack — Tehran: Aref calls selfsufficiency cybersecurity equipment Tehran",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🖥 Aref calls for self-sufficiency in cybersecurity equipment📌 Tehran, IRNA – Iran should pursue self-sufficiency in cybersecurity equipment and restrict imports of such products to strengthen its defenses against cyber threats, says First Vice President Mohammad Reza Aref.Speaking at the closing ceremony of the second Cybersecurity Week event in Tehran on Wednesday, Aref stressed the need to prioritize domestic production of high-quality cybersecurity equipment, saying the country should make ",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495110156,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-30",
+    "time": "TBD",
+    "title": "Ansar Allah Airstrike — Sanaa, Riyadh, Jeddah: Statement Issued Yemeni Armed ForcesIn Name",
+    "location": "Sanaa, Riyadh, Jeddah, Yemen",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Statement Issued by the Yemeni Armed ForcesIn the Name of Allah, the Most Gracious, the Most MercifulAllah Almighty says:“So whoever transgresses against you, then transgress against him in the same manner as he transgressed against you.”Allah Almighty is TruthfulAs part of the response to the brutal Saudi aggression against our country, and in retaliation for its heinous crimes against our people and its targeting of citizens’ livelihoods and civilian infrastructure, including factories, ports,",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
