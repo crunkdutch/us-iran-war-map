@@ -210018,6 +210018,112 @@
     "media": []
   },
   {
+    "id": 495064016,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-29",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Syria, Israel: Children Innocent Sins Their Fathers Unless",
+    "location": "Syria, Israel",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "Children Are Innocent of the Sins of Their Fathers — Unless They Participate In Them KnowinglyHow many of you know that Max Blumenthal is the son of Sidney Blumenthal?Who is Sid Blumenthal?He was the senior adviser to then-president Bill Clinton and also served as a top adviser to Hillary Clinton when she was Secretary of State under then-president Obama.Sid specifically advised her on foreign policy matters relating to Libya, Syria, etc.Sid has blood on his hands from what happened from 2011 on",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495069780,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-29",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Israel: UPDATE person martyred incident Malard driver",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷🇮🇱| ❗️UPDATE: The 2nd person to be martyred in the incident in Malard was not a driver, but Ali-Asghar Abhari, a chemical engineer AND Israel was behind the assassinationTasnim confirmed the identity of the 2nd person: Ali-Asghar Abhari, a chemical engineer active in the technology and knowledge-based industries.He was killed in a targeted explosion in Safadasht, Malard, last week.According to Tasnim, the 67 year old scientist, also part of Iran’s volunteer Basij, was assassinated by Israe",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/tpXZbCFnwi_DAeg7VY8vTKylTbIkEqdEwoJ2cLEe1fj33214Rmj8OYeqbHPMLPdACzjkyAHtHaxGTKIguULqESHpwNj8YA48WZSnc3n7AJ9Q-WUtKIlbuXGVQkvpEDXkdjfyoGEUQ-QlwxpMxVhX5QA0b_6gmBVFFxV3yNeFL5rjsfW2jYmvV-_QZOw3M1OFqY-l1QYKcSm9qXhvfCBj2hiBSrASnYpolc7OFkAJQxmipJtBwx-80O6UsBF3rYTq-do_ZCkwvinNxLWKGpjCKed05QH1Kr-UZMPekvcPJGre71BPYN2yj40oixpmpsc9Bgdb8DqDEdRxUF2zdLjEnw.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
+    "id": 495075545,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-29",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:The Yemeni Armed Forces categorically deny the enemy’s claim that Taiz was targeted with a ballistic missile and affirm that they did not launch any missile toward the city.They affirm that they have not targeted Taiz with any ballistic missile throughout the previous stages, as they are deeply committed to the safety of our country’s people and our population, and to the safety of civilians.🇾🇪@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/DtlMvtckrkFcGyFjbdGGKAJkne5wvIj5MAq3Eg8j80VDgrBjK4BUUxDXG9hUJAjRgMWMznM3eNmhlmDIbgGTCjFhlqyTCbFbpR7uToitcarUaGVVlej-MXawU8oDzVw0YNlTuqH6mLsP68yyqFbOaayiTIcbLxgXWKRBkkWk5ihpq2teWLpK1C04nauxgouUnr_AhltCQy0VLfW1_2BJmyOvCsMIuq36bZ77m6SUdWhdf2euS2pRFd39cRXdlSRLI-pPTsrYh9HhL2Utyy_AxBtuGFdPadsqA8v1MnZKxKUajR7frnrnlD8JAVfEkR6jyJR6pLw_0pCVzpvz5OXjiw.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 495040970,
     "type": "naval",
     "status": "confirmed",

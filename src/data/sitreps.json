@@ -265147,6 +265147,61 @@
     "verified": false
   },
   {
+    "id": 1798644029657,
+    "type": "airstrike",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "date": "2026-12-29",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "Children Are Innocent of the Sins of Their Fathers — Unless They Participate In Them KnowinglyHow many of you know that Max Blumenthal is the son of Sidney Blumenthal?Who is Sid Blumenthal?He was the senior adviser to then-president Bill Clinton and also served as a top adviser to Hillary Clinton wh...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798644064467,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-29",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷🇮🇱| ❗️UPDATE: The 2nd person to be martyred in the incident in Malard was not a driver, but Ali-Asghar Abhari, a chemical engineer AND Israel was behind the assassinationTasnim confirmed the identity of the 2nd person: Ali-Asghar Abhari, a chemical engineer active in the technology and knowled...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/tpXZbCFnwi_DAeg7VY8vTKylTbIkEqdEwoJ2cLEe1fj33214Rmj8OYeqbHPMLPdACzjkyAHtHaxGTKIguULqESHpwNj8YA48WZSnc3n7AJ9Q-WUtKIlbuXGVQkvpEDXkdjfyoGEUQ-QlwxpMxVhX5QA0b_6gmBVFFxV3yNeFL5rjsfW2jYmvV-_QZOw3M1OFqY-l1QYKcSm9qXhvfCBj2hiBSrASnYpolc7OFkAJQxmipJtBwx-80O6UsBF3rYTq-do_ZCkwvinNxLWKGpjCKed05QH1Kr-UZMPekvcPJGre71BPYN2yj40oixpmpsc9Bgdb8DqDEdRxUF2zdLjEnw.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1798643980564,
+    "type": "missile",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-12-29",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:The Yemeni Armed Forces categorically deny the enemy’s claim that Taiz was targeted with a ballistic missile and affirm that they did not launch any missile toward the city.They affirm that they have not targeted Taiz with a...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/DtlMvtckrkFcGyFjbdGGKAJkne5wvIj5MAq3Eg8j80VDgrBjK4BUUxDXG9hUJAjRgMWMznM3eNmhlmDIbgGTCjFhlqyTCbFbpR7uToitcarUaGVVlej-MXawU8oDzVw0YNlTuqH6mLsP68yyqFbOaayiTIcbLxgXWKRBkkWk5ihpq2teWLpK1C04nauxgouUnr_AhltCQy0VLfW1_2BJmyOvCsMIuq36bZ77m6SUdWhdf2euS2pRFd39cRXdlSRLI-pPTsrYh9HhL2Utyy_AxBtuGFdPadsqA8v1MnZKxKUajR7frnrnlD8JAVfEkR6jyJR6pLw_0pCVzpvz5OXjiw.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1798622399352,
     "type": "airstrike",
     "location": "Tehran",
