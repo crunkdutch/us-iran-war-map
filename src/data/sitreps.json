@@ -265061,6 +265061,36 @@
     "verified": false
   },
   {
+    "id": 1798665678693,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-28",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaKan Hebrew Channel: The “Israeli” security establishment is preparing for the possibility of gunfire from Lebanon or Iran, even if “Israel” is not the party that initiates a preemptive attack.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798665702204,
+    "type": "airstrike",
+    "location": "Syria",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "date": "2026-12-28",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaHebrew Channel 15: Shooting incident in Syria:Soldiers in the “Israeli” army, who were conducting a patrol in southern Syria near the village of Abidin, reported coming under gunfire.As a result, large forces and combat helicopters were called into the area, where they are conducting sea...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1798557399184,
     "type": "missile",
     "location": "Lebanon",
@@ -265525,6 +265555,21 @@
     "source": "Telegram (enemywatch)",
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "Imminent joint USA-Israeli aggression against Iran.",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798665700395,
+    "type": "missile",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-30",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🌍 Araghchi: Attack on Minab was deliberate, carried out using American missiles and with a specific objective📌 Tehran, IRNA — Stating that Minab stands as a symbol of both the suffering and the ultimate victory of the Iranian people, Foreign Minister Abbas Araghchi remarked that the blood of the c...",
     "media": [],
     "verified": false
   },

@@ -209932,6 +209932,38 @@
     "media": []
   },
   {
+    "id": 495162140,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-28",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Syria, Israel: Enemy_MediaHebrew Channel Shooting incident SyriaSoldiers Is...",
+    "location": "Syria, Israel",
+    "coordinates": [
+      34.8,
+      39
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_MediaHebrew Channel 15: Shooting incident in Syria:Soldiers in the “Israeli” army, who were conducting a patrol in southern Syria near the village of Abidin, reported coming under gunfire.As a result, large forces and combat helicopters were called into the area, where they are conducting search operations. No injuries have been reported so far.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 494960435,
     "type": "missile",
     "status": "confirmed",
@@ -210676,6 +210708,38 @@
       "other": 0
     },
     "description": "⏰ Ongoing Developments: December 30, 2026🇮🇷 Iran• Brigadier General Morteza Ahmadi, political deputy of the IRGC Aerospace Force, said Iran could not be brought to its knees through the Venezuela and Iraq formula. He said economic pressure and fomenting domestic unrest were the new focus of U.S. efforts to destabilize Iran, stressing national unity, cohesion and public vigilance.• Iran’s Intelligence Ministry announced the dismantling of four organized operational cells affiliated with Takfiri",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495156360,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-30",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Tehran, Minab: Araghchi Attack Minab deliberate carried using",
+    "location": "Tehran, Minab",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🌍 Araghchi: Attack on Minab was deliberate, carried out using American missiles and with a specific objective📌 Tehran, IRNA — Stating that Minab stands as a symbol of both the suffering and the ultimate victory of the Iranian people, Foreign Minister Abbas Araghchi remarked that the blood of the children of Minab triumphed over the mighty US military and this reality serves as a testament to the very phrase uttered by the late Imam at the dawn of the Revolution: \"Blood triumphs over the sword.",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
