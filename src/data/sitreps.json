@@ -266018,6 +266018,36 @@
     "verified": false
   },
   {
+    "id": 1798723423708,
+    "type": "intercept",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-30",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📡 Araghchi's New Year message: No nation can achieve security by endangering others📌 Tehran, IRNA – Foreign Minister Abbas Araghchi has once again denounced the US-Israeli war of aggression in the region and beyond, warning that no country and entity can achieve a lasting security by endangering o...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798723458832,
+    "type": "airstrike",
+    "location": "Minab",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "date": "2026-12-30",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "⚡️ Iran's response to enemy's mischief will be more crushing and decisive: Army chief📌 Birjand, IRNA — Commander-in-Chief of the Iranian Army Major General Amir Hatami, emphasizing that enemy not only failed to achieve its objectives, but also suffered a strategic defeat in the war with the Islamic...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1797611591441,
     "type": "airstrike",
     "location": "Strait of Hormuz",

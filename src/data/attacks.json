@@ -210967,5 +210967,74 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 495202628,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-30",
+    "time": "TBD",
+    "title": "IDF/Israel Interception — Tehran, Minab, Syria: Araghchis Year message nation achieve security",
+    "location": "Tehran, Minab, Syria, Israel",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 168,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📡 Araghchi's New Year message: No nation can achieve security by endangering others📌 Tehran, IRNA – Foreign Minister Abbas Araghchi has once again denounced the US-Israeli war of aggression in the region and beyond, warning that no country and entity can achieve a lasting security by endangering other nations.Araghchi issued a New Year message in front of Shajareh Tayyebeh School in Minab, recalling the US bombing of the complex that killed 168 Iranian kids, calling for accountability, and wis",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495208416,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-30",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Minab, Israel: Irans response enemys mischief will more",
+    "location": "Minab, Israel",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⚡️ Iran's response to enemy's mischief will be more crushing and decisive: Army chief📌 Birjand, IRNA — Commander-in-Chief of the Iranian Army Major General Amir Hatami, emphasizing that enemy not only failed to achieve its objectives, but also suffered a strategic defeat in the war with the Islamic Republic, says the country's next response to aggressor will be more crushing and decisive.At a ceremony in Birjand, South Khorasan province,&nbsp;on Thursday, General Amir-Hatami attributed the US-I",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/qNlAF-J994MqpurRNNUi4jdEUBUR1DlJYOkTkJJn175mxEMvWgenajNflcrWOB_0mKXakvOKDqNXOf7ZMPzABgcsp2UQ2YE6m--VegKnC-ef2S4AbrmDM06hk98jGM6rxKRLsQPEmWvoKvbWM7Xy14DGs1XxfZ6TJ9ZkPwqYiSUqfgJDJvvGFp8ll4_CpEoWoP0Qn5rCB5APbWzM2-8ZoyjCbBmah_8pYunC0V5MAXX_Yz8q6_4hGvzJB6-gS796O-JKDOJXvIyrPBcoLmbZmKZGecnoTVw4GtpzPsZnfuOYKJk4adR3ko5CVhfzCjgR4iQUl7Y42YtMM6bfUbVPmQ.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
