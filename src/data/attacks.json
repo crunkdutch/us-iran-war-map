@@ -210866,5 +210866,42 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 495185270,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-30",
+    "time": "TBD",
+    "title": "Unknown Naval Operation — Minab: Names nine American commanders accused Minab",
+    "location": "Minab",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 ❌ 🏴‍☠️ | Names of nine American commanders accused in Minab school attack case revealed:The head of the Judiciary’s Centre of Lawyers announced that nine American commanders, associated with nine US warships that were present in the area during the attack on the Shajareh Tayyebeh School in Minab, have been identified and referred for prosecution.▪️@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/tN1f1G9ecoezMQ0SNgn9x8CgJVAa3YJZ8mZ-Kei8hi2ntEB2Akrf2r9WRw-YuoXajilJIYAqarXJD1HK9kRZUvf-S-fL1c37B6yHbBssxnlvJJD3pqPECWmcMOgVpG27yMWWnB1k3MS4GehAPd8F_c0dJjtoE0exdcVlOT7NkpN8Cx9egnpoZD9sgsnq9nawX44cE3aFjHlZ3QEdJ40c0CMVZ2FUmiA4dE_u0Ke28e0-RFuGjWBI-OmomqMVmhdnfQLEu-RAbD2gfoCJOwTB1PjZ0k4_hcSqd8IueX3vjlYBOU_6JvFqnNShtWeMGojE1HyFs0_7qgOfQab1d6jESg.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
