@@ -211036,5 +211036,101 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 495214205,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-31",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Riyadh, Gaza City, Strait of Hormuz: Ongoing Developments December 2026 Yemen Saudi",
+    "location": "Riyadh, Gaza City, Strait of Hormuz, Lebanon, Yemen, Saudi Arabia, Israel",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎁 Ongoing Developments: December 31, 2026🇾🇪 Yemen• Saudi airstrikes targeted the folk market in central Harf Sufyan district and the Barat Triangle Market in Amran Governorate. Al-Masirah reported one martyr and several wounded in the attack on the central market, and another martyr and property damage at the Barat Triangle Market. Extensive destruction was also reported at a petroleum-products station.• Saudi aircraft targeted the Al-Dhakira fuel station in Al-Ta’iziyah district, Ta’izz Gove",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495219995,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-31",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Lebanon, Syria, Iraq: Occupied Syria Israeli forces entered Abidin",
+    "location": "Lebanon, Syria, Iraq, Israel, Port Said",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "IDF",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "+🇸🇾 Occupied Syria• Israeli forces entered Abidin village in western Daraa Governorate with a convoy of eight vehicles from Al-Jazira barracks. Reports said Israeli forces opened fire and searched homes, killing one civilian and injuring others. Two civilians were reportedly detained.• The Israeli army said gunfire had been directed at its forces in southern Syria, with no Israeli injuries reported. It said search operations were launched and aircraft deployed to the area. Reports also cited I",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495225786,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-31",
+    "time": "TBD",
+    "title": "Iranian Army (Artesh) Naval Operation — Strait of Hormuz: Iranian Armed Forces Navy Since this",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Iranian Army (Artesh)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Iranian Armed Forces' Navy: Since this afternoon, two more oil tankers that, without the necessary coordination with the Iranian armed forces, had entered the prohibited zone east of the Strait of Hormuz, caught fire and lost mobility after colliding with naval mines.🔻@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]

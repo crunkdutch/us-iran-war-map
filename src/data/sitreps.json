@@ -266048,6 +266048,26 @@
     "verified": false
   },
   {
+    "id": 1798730648746,
+    "type": "airstrike",
+    "location": "Minab",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "date": "2026-12-30",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📡 In photos: Foreign minister pays tribute to Minab martyrs📲 @Irna_en",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/UXSA78Be4WxgxRIAMvUO5yz12_l6j74NZpNb-I8zWjzsMydk1mbyWEpjOIfPlcdjreGDQCxunj_3i9-ZeYo08J4Cf5RZ5rfTtKog3dMINh1GqY1gzIgG97_-59FDBUIrh2hcP3tg1m7tA3WsyFNz0yIHmtrSQrlpU7YhFbKFWX0MXU2AjfRAt3SdW8XlE1SNAy9_vj4nlUqIGYiRPrBP5X1y_Dq9KqUb5HpHk2JZ427mw6dGRjFsI2-kYqyrfv1JnMiKEg0uKFD18zuQ8Xl2SqBNE26R-s1cEzqdmsxQFFvF6pihUSJIEh-gstn5DRq1T6-Grk8csKyxW8FYmeAlJQ.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1797611591441,
     "type": "airstrike",
     "location": "Strait of Hormuz",
@@ -266069,6 +266089,51 @@
         "type": "photo"
       }
     ],
+    "verified": false
+  },
+  {
+    "id": 1798730616440,
+    "type": "drone",
+    "location": "Riyadh",
+    "coordinates": [
+      24.7136,
+      46.6753
+    ],
+    "date": "2026-12-31",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🎁 Ongoing Developments: December 31, 2026🇾🇪 Yemen• Saudi airstrikes targeted the folk market in central Harf Sufyan district and the Barat Triangle Market in Amran Governorate. Al-Masirah reported one martyr and several wounded in the attack on the central market, and another martyr and property ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798730683759,
+    "type": "drone",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-31",
+    "source": "IDF",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "+🇸🇾 Occupied Syria• Israeli forces entered Abidin village in western Daraa Governorate with a convoy of eight vehicles from Al-Jazira barracks. Reports said Israeli forces opened fire and searched homes, killing one civilian and injuring others. Two civilians were reportedly detained.• The Israeli...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798730657276,
+    "type": "naval",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-31",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Iranian Armed Forces' Navy: Since this afternoon, two more oil tankers that, without the necessary coordination with the Iranian armed forces, had entered the prohibited zone east of the Strait of Hormuz, caught fire and lost mobility after colliding with naval mines.🔻@enemywatch",
+    "media": [],
     "verified": false
   },
   {
