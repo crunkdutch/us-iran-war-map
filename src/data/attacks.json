@@ -211632,5 +211632,101 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 495312771,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-31",
+    "time": "TBD",
+    "title": "Unknown Missile Strike — Bandar Abbas, Qeshm: Breaking Very loud explosions have been",
+    "location": "Bandar Abbas, Qeshm",
+    "coordinates": [
+      27.1832,
+      56.2666
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Breaking — 2 Very loud explosions have been reported in Qeshm and Bandar Abbas by local residents. The origin of the explosions remains unknown. (Reports indicate that attacks are reported in the Isin Rural District, immediately north of Bandar Abbas, around the Genu and Isin villages. Another in Qeshm City, presumably aimed at missile launchers in the Nariman area.)–@enemywatch+",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495318578,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-31",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Bandar Abbas: Unconfirmed reports additional explosions Bandar Abbasenemyw...",
+    "location": "Bandar Abbas",
+    "coordinates": [
+      27.1832,
+      56.2666
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Unconfirmed reports of additional explosions in Bandar Abbas.–@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495324386,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-31",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Isfahan: Reports explosions northern Isfahan have been",
+    "location": "Isfahan",
+    "coordinates": [
+      32.6546,
+      51.668
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Reports of explosions in northern Isfahan have now been denied.–@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
