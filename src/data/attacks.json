@@ -207460,6 +207460,38 @@
     "media": []
   },
   {
+    "id": 495196841,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Lebanon: LebanonStatement issued Organizing Committee Popular Movemen...",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#LebanonStatement issued by the Organizing Committee for Popular Movements:The Organizing Committee for Popular Movements denies any connection to the burning of the Christmas tree in Martyrs’ Square. The incident took place before the protests began, and the protesters extinguished the fire after their demonstration started. The Committee affirms the peaceful nature of its movements and rejects any assault on or damage of any kind to public or private property.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 494424776,
     "type": "intercept",
     "status": "confirmed",
@@ -207693,6 +207725,38 @@
       "other": 47
     },
     "description": "+🇵🇰 Pakistan• A bombing struck a funeral prayer in the Qambar Khel area of Khyber District. Reported casualty figures varied during the day. Later updates from the provincial information adviser put the toll at 18 killed and 52 injured. Other reports gave figures of 17 killed and 23 injured, while Reuters cited police reporting at least 12 killed.• Pakistan’s prime minister condemned the bombing.🇸🇩 Sudan• Ethiopian drones reportedly breached Sudanese airspace and targeted civilians.🇦🇿 Azer",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495191055,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-23",
+    "time": "TBD",
+    "title": "Unknown Drone Strike — Tehran, Iraq: Punishment those behind assassinations inevitable Defense",
+    "location": "Tehran, Iraq",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📄 Punishment of those behind assassinations inevitable: Defense Ministry spox📌 Tehran, IRNA – The spokesperson for Iran’s Ministry of Defense has described recent assassinations targeting Iranian nationals as a sign of the US and the Zionist regime’s failure, saying the effective punishment of those who ordered and carried out these assassinations will certainly be pursued.Brigadier General Reza Talaei-Nik said on Wednesday that when the enemy runs out of options, it resorts to lies and crimes",
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
