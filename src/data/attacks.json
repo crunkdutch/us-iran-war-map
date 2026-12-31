@@ -210545,7 +210545,12 @@
     "description": "🇾🇪 🇾🇪 | Issued by the Yemeni Armed Forces:In response to the brutal Saudi aggression against our country and its heinous crimes against our people, targeting the livelihoods of citizens and civilian infrastructure, including factories, ports, oil tankers, and other facilities.The Yemeni Armed Forces, with Allah Almighty's help, carried out four qualitative military operations:The first operation targeted Power Station No. (8), which supplies vital resources in the enemy Saudi capital, Riyadh",
     "satelliteImage": null,
     "videoUrl": null,
-    "media": []
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/om31WU2MG2knIfuNI1VEfFK4K9rGC1uwK_dFYEnkT1aCZVhxGo-tBHBraYKSXG8mjVDFXFhnvr0VVUml01EnpaWPZ68dVxTG7vTiGuGMFCxWLH1Bbh-uSRSaFx3cTpdTHFsR2J0yhtFx4B-iKRVbe4eVCE2wmbERCKPJRcW8NTLYK7v7rKW_gNw5jckn30gNh1HxqYTs9sxlQov28v5U-idordnMffNP0iVsSVGWI9x5dYMfoYenHSdq1a14voOacJVdFfZingi9PqAZI8TxauIQl0HJPJ5lQJOFw2v0XIWHLPu1OhX7hgIQNVTGAQZfpxXJR5oxQWfOHdIaPYwF_Q.jpg",
+        "type": "photo"
+      }
+    ]
   },
   {
     "id": 495087078,
@@ -210743,5 +210748,123 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 495167921,
+    "type": "naval",
+    "status": "confirmed",
+    "date": "2026-12-30",
+    "time": "TBD",
+    "title": "Unknown Naval Operation — Strait of Hormuz: Sixth Violating Tanker Catches Fire East",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 Sixth Violating Oil Tanker Catches Fire East of the Strait of Hormuz:The sixth violating oil tanker in the past 24 hours has also struck a sea mine and caught fire east of the Strait of Hormuz.According to the Army Navy’s Public Relations Office, another violating oil tanker caught fire several hours ago in the restricted area east of the Strait of Hormuz after striking a sea mine.With this incident, the number of violating oil tankers that have caught fire in the area east of the Strait of",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/856009c018.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn5.telesco.pe/file/eBe_p-xODreFfGe--Th18f722tb_nAmfqj_7a2FEORuj_Cumxa0Q5grr0kLh4idOhoGxrvRORjOUXK8WVWXYJ8caOynsYL70wLsmWgwBITnlHtklNSpJZFOL46ldm9fn5vdaW3sWHwIcnxKoLVornzs6lvuOryW0vuRrmBF3eyKzPVkU46KJGzJQ3BpWnejP9zKeR6dh4Vqcnnq3LRPmrOZ5WlTWVbntPxesFSLYbsk_LjUWAoXGzY6pXROxCf1SrS5q7eC1t6QeBzeU8-4RH9yj9SGLBeFPtrJPC4vlKK1m0_6J8ypUtXUoi4hZ7FdbUrodEaKMlgFJKdF-S0hLkQ"
+      },
+      {
+        "url": "https://t.me/enemywatch/66027",
+        "type": "video",
+        "thumbnail": "https://cdn5.telesco.pe/file/eBe_p-xODreFfGe--Th18f722tb_nAmfqj_7a2FEORuj_Cumxa0Q5grr0kLh4idOhoGxrvRORjOUXK8WVWXYJ8caOynsYL70wLsmWgwBITnlHtklNSpJZFOL46ldm9fn5vdaW3sWHwIcnxKoLVornzs6lvuOryW0vuRrmBF3eyKzPVkU46KJGzJQ3BpWnejP9zKeR6dh4Vqcnnq3LRPmrOZ5WlTWVbntPxesFSLYbsk_LjUWAoXGzY6pXROxCf1SrS5q7eC1t6QeBzeU8-4RH9yj9SGLBeFPtrJPC4vlKK1m0_6J8ypUtXUoi4hZ7FdbUrodEaKMlgFJKdF-S0hLkQ"
+      }
+    ]
+  },
+  {
+    "id": 495173703,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-30",
+    "time": "TBD",
+    "title": "Saudi Arabia Airstrike — Taba: civilians including children women were martyred",
+    "location": "Taba",
+    "coordinates": [
+      29.4915,
+      34.8954
+    ],
+    "sources": [
+      {
+        "name": "Saudi Arabia",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 23,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🏴| 12 civilians, including 8 children and 3 women, were martyred in a Saudi aggression airstrike targeting a vehicle in Beit Al-Sharji, Qatabah District, Al-Dhalea Governorate. Among the martyrs was the entire family of citizen Tawfiq Al-Shumayzar, consisting of the father, mother and their eight children.▪️@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://t.me/enemywatch/66052",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/cK_35_Q_znOVhoOcXZdw7PFB_evTTRaX_R-3mwt3VUXdKcKHFaclGpEFJKkC8XZBr-OcsowoH46PVpkir9aVR34ScjgKlsDPiJELBBYpjNfUIvHzNH_tWIiOiqF1bDhhCoFfpazHbaqZ4BWMgkAe9kYHfOo9gYTGHSFxnkmwEv-fY0jfkOYUdqDcZO1dhqqpdiw_knfBHb2EKdGLiRsuP6CsAcxcp7kNpIy9pFGhdkiFVNEolysLIO5wZExfURePQYvABAROVdvumMzcs-ed5AtzdUPKfrF2g1N_uxLRm7OBfF7nzUBU8-IUT0hmq8Pv5X7Hdzt60zvdwTTsWC_y3g"
+      }
+    ]
+  },
+  {
+    "id": 495179486,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-30",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Drone Strike — Tehran, Tabriz, Khuzestan: body Basij scientist martyr Asghar Abhari",
+    "location": "Tehran, Tabriz, Khuzestan",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 🏴| The body of Basij scientist martyr Ali Asghar Abhari, who was assassinated by the usurping Zionist regime in Malard County, will be taken in a funeral procession in Tabriz on Friday, January 1, and buried at the Valley of Mercy Martyrs Cemetery (Wadi Rahmat) in the city.First note: Since December 20, when this assassination took place in Malard, news sources have stated that “all aspects of the matter are still under examination and investigation.” Now, ten days after a security inciden",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/MeXALq_wl_RRDRz_uMphPEsUgtrvXKzu-4aqJ1CYXJp6XmiT82HuJZq7sUvPYKisZh-jnbuwPnWyGNsOntCf3ckDpVkUedTvE3m51kt19FbXRDzzaDv4_a64rBBFLADokWJ7h0Bs4GRDqV780vHDiYq2eLmh0g5q8M8hL3uQZSKx22SIh0No8nBVozLfe2UKqcOj0c-n0wT1a0tCWFspQx06-6WQ4JVLzQ7gUSBg71ncqLe_M1SpfdilFsh4fcu3k-JC1BtW3Pr6UrGPu7HEbE_JV-rTB1jSi-TA_X3nFNIb_Vlp7-mkNw_hMqsSALly2N9FuxgZ9cf1oWlDAFVfHQ.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]
