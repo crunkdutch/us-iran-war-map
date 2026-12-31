@@ -263187,6 +263187,67 @@
     "verified": false
   },
   {
+    "id": 1798737909521,
+    "type": "airstrike",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-23",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 IRGC Navy Public Relations:🔹 This afternoon, two non-compliant oil tankers involved in an illegal crude oil transfer operation using the ship-to-ship (STS) method, one east of the Strait of Hormuz and the other west of it, were struck by sea mines, resulting in severe explosions and fires. Wit...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/bd80c22280.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/nAKuvlOHzhnrCRZ8o8bQPjzhvqRNxmxyKTbcnk9LCG1VIqoOJ5PJGnQZymNeyKI8fRP1-qhxkxOWfr7TXvazTUGrLp-2HK041dssZzD5YS_7D9VTR8QLepO8SnFCjsaNhH5dh-lD0itDUs6m9brRlQB2DOOylrEsmWDdZIvFB3QUTVyhj7yPbBXT8PwlVE8nTdJb6QRC-8Dkc4a65Zm98ZcLgb6yi53kh6QvtbeXgmwAVXh1J8rYGtjod-nal-wS7vwkwFo3mrfGHZ1X6st_s6ZF33DCLxm5jMP8kmBs9zeEMoEh5rYeAey1-cCbO48rs24VPpc2AtW3PYdMPj9BPA"
+      },
+      {
+        "url": "https://t.me/enemywatch/65881",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/nAKuvlOHzhnrCRZ8o8bQPjzhvqRNxmxyKTbcnk9LCG1VIqoOJ5PJGnQZymNeyKI8fRP1-qhxkxOWfr7TXvazTUGrLp-2HK041dssZzD5YS_7D9VTR8QLepO8SnFCjsaNhH5dh-lD0itDUs6m9brRlQB2DOOylrEsmWDdZIvFB3QUTVyhj7yPbBXT8PwlVE8nTdJb6QRC-8Dkc4a65Zm98ZcLgb6yi53kh6QvtbeXgmwAVXh1J8rYGtjod-nal-wS7vwkwFo3mrfGHZ1X6st_s6ZF33DCLxm5jMP8kmBs9zeEMoEh5rYeAey1-cCbO48rs24VPpc2AtW3PYdMPj9BPA"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1798737921713,
+    "type": "missile",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-12-23",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Over the past 24 hours, Saudi warplanes conducted 156 air raids and missile strikes targeting civilian sites in the capital Sana'a, as well as the governorates of Al-Jawf, Taiz, Saada, Ibb, Al-Dhali, and Lahij. The attacks w...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/f3lc7d8-fILQjCn_uibMd_p_zgOWl6Vhy8biLAzJPs3BkZzY1MReUjAn5bZlL03WUyD4xiwab6raXJS6PWrLfx1Ni-rI6bD-kMU8oZTgudkEfkkIIWb9cqYljns_npvxXha9NR-lKZhdmnFqTduOcT51NVYiZ3UOtW1vrJjJRftGE9ndXtgAeKGiaLJuVsspYWo623srKdFE0wilfDnGWh3C2PBHnILusAQiEveeVvl4EXlJ8AzfnLLT-_d8Z5AVrsHlsmrLGDsQaRMXOpnTSLZ64OHQ_EyD4SDkoDHpHpMft1k5DChHhFNHMPh1g5mS3aK06Iw8oGnAov885ZEhqw.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1798737878311,
+    "type": "naval",
+    "location": "Strait of Hormuz",
+    "coordinates": [
+      26.5,
+      56.5
+    ],
+    "date": "2026-12-23",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 Iranian Navy: At 14:27 today, a natural gas carrier operating in violation of regulations struck a naval mine near the eastern entrance of the Strait of Hormuz (at the entrance to the Gulf of Oman), resulting in a fire aboard the vessel. The frequent occurrence of fires involving oil tankers an...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1798131384608,
     "type": "drone",
     "location": "Baghdad",
