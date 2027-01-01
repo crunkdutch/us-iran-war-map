@@ -211728,5 +211728,101 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 495330195,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-31",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Sirik: Unconfirmed reports explosion Sirik enemywatch",
+    "location": "Sirik",
+    "coordinates": [
+      26.5167,
+      57.1
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Unconfirmed reports of an explosion in Sirik. –@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495336005,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-31",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Bushehr: Unconfirmed reports explosion Bushehr enemywatch",
+    "location": "Bushehr",
+    "coordinates": [
+      28.92,
+      50.83
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇮🇷 | Unconfirmed reports of an explosion in Bushehr. –@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495341816,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-31",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Jask: Unconfirmed reports explosions have emerged from",
+    "location": "Jask",
+    "coordinates": [
+      25.645,
+      57.7744
+    ],
+    "sources": [
+      {
+        "name": "Telegram (enemywatch)",
+        "url": "https://t.me/s/enemywatch",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "— Unconfirmed reports of explosions have emerged from Qazvin and Jask. However, these reports should not be treated as confirmed, as their causes and origins remain unknown. Iranian official media outlets have largely remained silent so far. We must wait for further clarification and official information. Until then, these reports should be treated as rumours rather than amplified by fearmongers.-@enemywatch",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]

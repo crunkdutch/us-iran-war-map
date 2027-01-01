@@ -266463,6 +266463,36 @@
     "verified": false
   },
   {
+    "id": 1798766777682,
+    "type": "airstrike",
+    "location": "Bandar Abbas",
+    "coordinates": [
+      27.1832,
+      56.2666
+    ],
+    "date": "2026-12-31",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 | Hormozgan Governor: No shocks have been recorded in Bandar Abbas, Sirik, or Qeshm.-@enemywatch+",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798766720976,
+    "type": "airstrike",
+    "location": "Oman",
+    "coordinates": [
+      21.5,
+      57
+    ],
+    "date": "2026-12-31",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🔻 ❌ 🚢🚢 | Breaking — Attack on a ship off the coast of Oman.🔻@enemywatch",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1798651289585,
     "type": "airstrike",
     "location": "Beirut",
