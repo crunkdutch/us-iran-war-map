@@ -211994,5 +211994,42 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 495376703,
+    "type": "drone",
+    "status": "confirmed",
+    "date": "2026-12-31",
+    "time": "TBD",
+    "title": "IDF/Israel Drone Strike — Tehran, Israel, Gaza Strip: Israel kills Palestinians Years Tehran IRNA",
+    "location": "Tehran, Israel, Gaza Strip",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 18,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "📡 Israel kills 18 Palestinians on New Year’s Day📌 Tehran, IRNA — Israeli attacks on the Gaza Strip on Friday, the first day of the New Year, killed at least 18 Palestinians, including seven members of a single family, the Palestinian Information Center announced.In the latest attacks by the Israeli regime’s forces on the Gaza Strip, two Palestinians were martyred, and several others were injured in a drone strike on a house east of Deir al-Balah in central Gaza.​Also, in a drone attack on an a",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/MeXALq_wl_RRDRz_uMphPEsUgtrvXKzu-4aqJ1CYXJp6XmiT82HuJZq7sUvPYKisZh-jnbuwPnWyGNsOntCf3ckDpVkUedTvE3m51kt19FbXRDzzaDv4_a64rBBFLADokWJ7h0Bs4GRDqV780vHDiYq2eLmh0g5q8M8hL3uQZSKx22SIh0No8nBVozLfe2UKqcOj0c-n0wT1a0tCWFspQx06-6WQ4JVLzQ7gUSBg71ncqLe_M1SpfdilFsh4fcu3k-JC1BtW3Pr6UrGPu7HEbE_JV-rTB1jSi-TA_X3nFNIb_Vlp7-mkNw_hMqsSALly2N9FuxgZ9cf1oWlDAFVfHQ.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]

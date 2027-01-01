@@ -266704,6 +266704,21 @@
     "verified": false
   },
   {
+    "id": 1798824527013,
+    "type": "drone",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-31",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "📡 Israel kills 18 Palestinians on New Year’s Day📌 Tehran, IRNA — Israeli attacks on the Gaza Strip on Friday, the first day of the New Year, killed at least 18 Palestinians, including seven members of a single family, the Palestinian Information Center announced.In the latest attacks by the Israel...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1798817260441,
     "type": "drone",
     "location": "Yemen",
@@ -266808,6 +266823,32 @@
     "sourceUrl": "https://t.me/s/enemywatch",
     "description": "📕 | The period from 2011 to 2019 remained completely hidden from us. It was nowhere in the media, whether of friends or enemies, that a massive battle was going on behind the scenes. Qassim Soleimani (r) was turning into a master planner of world diplomacy and a manager of crises. He would take pla...",
     "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798824506353,
+    "type": "drone",
+    "location": "Saudi Arabia",
+    "coordinates": [
+      24,
+      45
+    ],
+    "date": "2027-01-01",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "—❗️🇺🇸/🇮🇷/🇸🇦 WATCH: Footage revealed for the first time shows an Iranian drone destroying an American E-3 ‘Sentry’ AWACS aircraft at Prince Sultan Airbase, Saudi Arabia@Middle_East_Spectator",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/5d6f3741bc.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/uNo8nidod-SF99L8Kv111dRwOekE7rQ3e5CjpNlVybQHN94-4LxklxupU6-i2w4NyS3KggOEwpum7e5E-mDslJjl_qXvYMg8U3KbutA_6Ycgv_dBHMUTpu1sxt6-SwjykU5lr_gv-wZy9Otgx-zq2AQNEeWWV2DUyEyWzUDBIwG2bi2d7pohjuQnK0WK1XnfL83ASezt2ffUE4vZKKBaMWdpNNjLCwOcRdVOzZVh5MB32kyaRhn-cRiIWvNA_5yX_QSgOxbfUrCdt0UHzEELCjr2Dloqjg6o_6fp-jTfP9d4FJPNSRi26mco3a7w-o-0PtV3O18-lxsXx2wFRZyfwg"
+      },
+      {
+        "url": "https://t.me/enemywatch/66122",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/uNo8nidod-SF99L8Kv111dRwOekE7rQ3e5CjpNlVybQHN94-4LxklxupU6-i2w4NyS3KggOEwpum7e5E-mDslJjl_qXvYMg8U3KbutA_6Ycgv_dBHMUTpu1sxt6-SwjykU5lr_gv-wZy9Otgx-zq2AQNEeWWV2DUyEyWzUDBIwG2bi2d7pohjuQnK0WK1XnfL83ASezt2ffUE4vZKKBaMWdpNNjLCwOcRdVOzZVh5MB32kyaRhn-cRiIWvNA_5yX_QSgOxbfUrCdt0UHzEELCjr2Dloqjg6o_6fp-jTfP9d4FJPNSRi26mco3a7w-o-0PtV3O18-lxsXx2wFRZyfwg"
+      }
+    ],
     "verified": false
   },
   {
