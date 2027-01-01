@@ -211496,6 +211496,43 @@
     ]
   },
   {
+    "id": 495382521,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-30",
+    "time": "TBD",
+    "title": "Hezbollah Airstrike — Israel: Enemy_MediaIsraeli Enemy Army RadioSenior officials security",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Hezbollah",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_Media“Israeli” Enemy Army Radio:Senior officials in the security establishment said this evening:“We have no room for decision-making when it comes to the Iran file. If the Americans decide to launch an attack, we will have to act accordingly. If they do not attack, we have no ability to act on our own. And if the Iranians attack us, we will likewise have no option to refrain from responding.From this perspective, this is an ideal situation: when you have no room to make a decision, the d",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/tpXZbCFnwi_DAeg7VY8vTKylTbIkEqdEwoJ2cLEe1fj33214Rmj8OYeqbHPMLPdACzjkyAHtHaxGTKIguULqESHpwNj8YA48WZSnc3n7AJ9Q-WUtKIlbuXGVQkvpEDXkdjfyoGEUQ-QlwxpMxVhX5QA0b_6gmBVFFxV3yNeFL5rjsfW2jYmvV-_QZOw3M1OFqY-l1QYKcSm9qXhvfCBj2hiBSrASnYpolc7OFkAJQxmipJtBwx-80O6UsBF3rYTq-do_ZCkwvinNxLWKGpjCKed05QH1Kr-UZMPekvcPJGre71BPYN2yj40oixpmpsc9Bgdb8DqDEdRxUF2zdLjEnw.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 495214205,
     "type": "drone",
     "status": "confirmed",

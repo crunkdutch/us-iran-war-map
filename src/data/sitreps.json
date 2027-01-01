@@ -265667,6 +265667,26 @@
     "verified": false
   },
   {
+    "id": 1798831730908,
+    "type": "missile",
+    "location": "Yemen",
+    "coordinates": [
+      15.5,
+      47.5
+    ],
+    "date": "2026-12-28",
+    "source": "Ansar Allah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:The Saudi warplanes carried out 204 airstrikes and missile attacks over the past 24 hours, targeting civilian facilities in the capital Sana’a and the governorates of Taiz, Lahij, Marib, Dhamar, Saada, Al-Jawf, Al-Dhale and ...",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/V5_XuGgc5t7gb8RM4UOSkx9KGiYEoTgM01PdDvtWjRgIyAPyqADGXvIeOmsIpSOv3ogr7cUgeF6hw1QFe1gUxc7_9ZncWCVYC2TilKkrXv9dSvcrEZ2L8h6ITuaC3PWeUh0OmkhcVtb_v6l5cO27azJy5hT-sUQSN6v5qTSWMcIHUl4W_kqhIKclXC5rvaR7hf6zNSiaMCCvASaigqSbGGr7qSgSAsHjpz4YOy-ddfUBs4LXbMX9pGcjYk_bcgzhMMHNy4xXx1ZancDbqZFQd36tKT7hR4Dlz2Fw7oKz4gMBgMpu-9vmNEpquVt8rYLIBH-gHlZUNR-JkWSMqITh7Q.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1798557399184,
     "type": "missile",
     "location": "Lebanon",
@@ -266849,6 +266869,21 @@
         "thumbnail": "https://cdn4.telesco.pe/file/uNo8nidod-SF99L8Kv111dRwOekE7rQ3e5CjpNlVybQHN94-4LxklxupU6-i2w4NyS3KggOEwpum7e5E-mDslJjl_qXvYMg8U3KbutA_6Ycgv_dBHMUTpu1sxt6-SwjykU5lr_gv-wZy9Otgx-zq2AQNEeWWV2DUyEyWzUDBIwG2bi2d7pohjuQnK0WK1XnfL83ASezt2ffUE4vZKKBaMWdpNNjLCwOcRdVOzZVh5MB32kyaRhn-cRiIWvNA_5yX_QSgOxbfUrCdt0UHzEELCjr2Dloqjg6o_6fp-jTfP9d4FJPNSRi26mco3a7w-o-0PtV3O18-lxsXx2wFRZyfwg"
       }
     ],
+    "verified": false
+  },
+  {
+    "id": 1798831776706,
+    "type": "airstrike",
+    "location": "Gilan",
+    "coordinates": [
+      37.3,
+      49.6
+    ],
+    "date": "2027-01-01",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "— Intense and deliberately framed psychological-operation headlines are circulating across the media, seemingly intended to create the impression of an imminent joint attack on Iran. We cannot establish the precise intentions behind these headlines, but it is important to understand that, if aggress...",
+    "media": [],
     "verified": false
   },
   {
