@@ -266493,6 +266493,32 @@
     "verified": false
   },
   {
+    "id": 1798773967582,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-31",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇵🇸 | An old interview with Shaykh Ahmed Yassin (r), the martyred founder of Hamas, about the future of israel:“israel will be destroyed in 2027. This is a divine promise.”✨Perhaps this is the only reason to say Happy New Year.💫✨@enemywatch",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/83aff4eef2.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/oNkNTYAM7AXo96WkgfIJARbRqvlIpnTnSpCmQdL4Qvv66VKM0cC3crlg7G5ZvSsGiGJmhWmsHDK9RlApIOYxqvk52w_NuTvvz7_wK-6miaak1r07edNAojxjG-yF8R6UuZw8v9JhsLq060SDyniSpdunc_3ViMDLmCl0XAIRJxaroPCQqpDZil9q1iM9H9LQfpfaNuDrJ3VQMWwJ1EJRUIZK0z8ktttjXHyuhQPG1oCKhFD_tm8_-uUH28HDDDSqHVmKq4dDAKKK86_MZKZXpyyIaZCV8fWivG6CBXELHzEOuUaW1O-6WHAV4N0h2E67YYdcXaysaXc7WDM8snpBsA"
+      },
+      {
+        "url": "https://t.me/enemywatch/66096",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/oNkNTYAM7AXo96WkgfIJARbRqvlIpnTnSpCmQdL4Qvv66VKM0cC3crlg7G5ZvSsGiGJmhWmsHDK9RlApIOYxqvk52w_NuTvvz7_wK-6miaak1r07edNAojxjG-yF8R6UuZw8v9JhsLq060SDyniSpdunc_3ViMDLmCl0XAIRJxaroPCQqpDZil9q1iM9H9LQfpfaNuDrJ3VQMWwJ1EJRUIZK0z8ktttjXHyuhQPG1oCKhFD_tm8_-uUH28HDDDSqHVmKq4dDAKKK86_MZKZXpyyIaZCV8fWivG6CBXELHzEOuUaW1O-6WHAV4N0h2E67YYdcXaysaXc7WDM8snpBsA"
+      }
+    ],
+    "verified": false
+  },
+  {
     "id": 1798651289585,
     "type": "airstrike",
     "location": "Beirut",
