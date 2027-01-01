@@ -265963,6 +265963,36 @@
     "verified": false
   },
   {
+    "id": 1798795663177,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-29",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media“Israeli” Enemy Army Radio:The “Israeli” army publishes its 2026 figures: 39 suicides among its soldiers, the highest number in more than 30 years.The “Israeli” army reported that 26 soldiers died by suicide during 2026 while serving in the army, including 16 conscripts, 7 reserve soldie...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798795638268,
+    "type": "drone",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-29",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaHebrew Channel 13: The “Israeli” army estimates that Hezbollah still possesses numerous offensive capabilities, but recognizes that the next war will be entirely different, with the increased use of drones and robots.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1798622399352,
     "type": "airstrike",
     "location": "Tehran",
