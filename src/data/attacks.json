@@ -211962,5 +211962,37 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 495370886,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-31",
+    "time": "TBD",
+    "title": "IDF/Israel Interception — Tehran, Khuzestan, Fars: Ongoing Developments December 2026 January 2027",
+    "location": "Tehran, Khuzestan, Fars, Sanaa, Riyadh, Yemen, Qatar, Saudi Arabia, Iraq, Israel, Egypt, Turkey",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "⏰ Ongoing Developments: December 31, 2026 - January 1, 2027🇾🇪 Yemen• Yemen’s Ministry of Health in Sanaa reported that four civilians were injured in Saudi shelling of Al-Shamaytayn district, south of Ta’izz Governorate.• Mohammed al-Bukhaiti announced that Ta’izz Governorate had been liberated, adding that a few neighborhoods remained to be secured. He said the Yemeni Armed Forces’ control of Ta’izz city was only days away, possibly less, and rejected claims that the Yemeni army had shelled t",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]
