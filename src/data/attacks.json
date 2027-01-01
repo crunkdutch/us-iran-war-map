@@ -212100,5 +212100,144 @@
         "type": "photo"
       }
     ]
+  },
+  {
+    "id": 495394160,
+    "type": "intercept",
+    "status": "confirmed",
+    "date": "2026-12-31",
+    "time": "TBD",
+    "title": "IDF/Israel Interception — Israel: Islamic_RepublicIranian defense systems confronting American...",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Islamic_RepublicIranian air defense systems are confronting an American-“Israeli” aggression targeting several areas across Iran.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495399981,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-31",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Israel: Enemy_MediaHebrew Channel Israel United States launching",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_MediaHebrew Channel 15: “Israel” and the United States are launching a joint attack on Iran.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/83aff4eef2.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/oNkNTYAM7AXo96WkgfIJARbRqvlIpnTnSpCmQdL4Qvv66VKM0cC3crlg7G5ZvSsGiGJmhWmsHDK9RlApIOYxqvk52w_NuTvvz7_wK-6miaak1r07edNAojxjG-yF8R6UuZw8v9JhsLq060SDyniSpdunc_3ViMDLmCl0XAIRJxaroPCQqpDZil9q1iM9H9LQfpfaNuDrJ3VQMWwJ1EJRUIZK0z8ktttjXHyuhQPG1oCKhFD_tm8_-uUH28HDDDSqHVmKq4dDAKKK86_MZKZXpyyIaZCV8fWivG6CBXELHzEOuUaW1O-6WHAV4N0h2E67YYdcXaysaXc7WDM8snpBsA"
+      },
+      {
+        "url": "https://t.me/enemywatch/66096",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/oNkNTYAM7AXo96WkgfIJARbRqvlIpnTnSpCmQdL4Qvv66VKM0cC3crlg7G5ZvSsGiGJmhWmsHDK9RlApIOYxqvk52w_NuTvvz7_wK-6miaak1r07edNAojxjG-yF8R6UuZw8v9JhsLq060SDyniSpdunc_3ViMDLmCl0XAIRJxaroPCQqpDZil9q1iM9H9LQfpfaNuDrJ3VQMWwJ1EJRUIZK0z8ktttjXHyuhQPG1oCKhFD_tm8_-uUH28HDDDSqHVmKq4dDAKKK86_MZKZXpyyIaZCV8fWivG6CBXELHzEOuUaW1O-6WHAV4N0h2E67YYdcXaysaXc7WDM8snpBsA"
+      }
+    ]
+  },
+  {
+    "id": 495405803,
+    "type": "rocket",
+    "status": "confirmed",
+    "date": "2026-12-31",
+    "time": "TBD",
+    "title": "IDF/Israel Rocket Attack — Israel: Enemy_MediaIsraeli enemy army spokespersonOver past minutes",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_Media\"Israeli\" enemy army spokesperson:Over the past few minutes, sirens sounded across the entire country, and Home Front Command instructions were distributed directly to mobile phones.Home Front Command has issued instructions to residents across the country to take measures to increase their level of preparedness.The public was urged to remain alert, act responsibly, and comply with Home Front Command instructions published through its official platforms.He explained that this warning",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495411626,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-31",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Tel Aviv: Enemy_MediaSirens sounding Aviv surrounding areasMilitary_Me...",
+    "location": "Tel Aviv",
+    "coordinates": [
+      32.0853,
+      34.7818
+    ],
+    "sources": [
+      {
+        "name": "Telegram (mmirlb)",
+        "url": "https://t.me/s/mmirlb",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Enemy_MediaSirens are sounding in Tel Aviv and its surrounding areas.#Military_Media",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
   }
 ]

@@ -266829,6 +266829,96 @@
     "verified": false
   },
   {
+    "id": 1798846136802,
+    "type": "intercept",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-31",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Islamic_RepublicIranian air defense systems are confronting an American-“Israeli” aggression targeting several areas across Iran.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798846205622,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-31",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media \"Israeli\" media: Restrictions will be imposed across the entire home front in “Israel” shortly.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798846211000,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-31",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_Media\"Israeli\" media: Sirens will be activated across all of \"Israel\" shortly to announce a state of emergency.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798846189649,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-31",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaHebrew Channel 15: Assessment in \"Israel\": The Iranian response will come within a shorter timeframe than on previous occasions.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798846212669,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2026-12-31",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaHebrew Channel 12: Closure of the airspace over \"Israel\".#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798846181399,
+    "type": "airstrike",
+    "location": "Tel Aviv",
+    "coordinates": [
+      32.0853,
+      34.7818
+    ],
+    "date": "2026-12-31",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaSirens are sounding in Tel Aviv and its surrounding areas.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1798817260441,
     "type": "drone",
     "location": "Yemen",
