@@ -207943,6 +207943,70 @@
     "media": []
   },
   {
+    "id": 495359255,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-23",
+    "time": "TBD",
+    "title": "IDF/Israel Airstrike — Israel: Islamic_RepublicIslamic Revolutionary Guard Corps American P...",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Islamic_RepublicIslamic Revolutionary Guard Corps to the American People:While your fathers are busy decorating Christmas trees, Palestinian fathers are trying to put up again the dilapidated tents that shelter their families after they have been destroyed by floods or yet another winter storm.While your mothers are preparing Christmas Eve dinner, Palestinian mothers silently shed tears so as not to deepen the sorrow of their other children, after being unable to feed their infants because of t",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495365070,
+    "type": "rocket",
+    "status": "confirmed",
+    "date": "2026-12-23",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Rocket Attack — Lebanon: Islamic_RepublicIslamic Revolutionary Guard CorpsWhile celeb...",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/mmirlb",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "#Islamic_RepublicIslamic Revolutionary Guard Corps:While we celebrate the New Year alongside our families, hundreds of thousands of residents of southern Lebanon are struggling to survive in displacement camps. Sixty-five (65) villages have been completely destroyed, while a large number of other villages have sustained partial damage. These camps remain under the threat of renewed bombardment.– Just a few months ago, these people had their homes and orchards and enjoyed relatively stable lives.",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
     "id": 494453046,
     "type": "drone",
     "status": "confirmed",
@@ -211695,7 +211759,12 @@
     "description": "🇮🇷 | Unconfirmed reports of additional explosions in Bandar Abbas.–@enemywatch",
     "satelliteImage": null,
     "videoUrl": null,
-    "media": []
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/ruPVGvQwDMmEu5cUTHmzd-OMlDx1uX-GXhnhgnyaqWXBDawtoVADYuzi0zHJRW0Ry95GXFATpEjfU_77s7jw6NEjsH2-3CtaR7E1pAXBkoGBvP9ZEl-J4Ap1resACRd96AECB1VexTRWIzeFw5XilzxeltH6Ige5igAkG7UtLl-_MuqvfcsGv93-KKOW4ihZUFDPc2aXOD6mMKZJukXhlMpsNqAylck59qRaD2fQg7U_mtT4v1BKKBa7Ybcm7RkfV4ygBk6NbiH-aDeV3iUlofIN73iCcK3pTjjcEPS9rCD4LLpAYi9Rnhu17dYdhr6ZCKFf4M9F-fIdYdJJXHSuEQ.jpg",
+        "type": "photo"
+      }
+    ]
   },
   {
     "id": 495324386,
@@ -211824,5 +211893,74 @@
     "satelliteImage": null,
     "videoUrl": null,
     "media": []
+  },
+  {
+    "id": 495347628,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-31",
+    "time": "TBD",
+    "title": "IRGC/Khatam al-Anbiya Airstrike — Tehran: IRGC spokesperson warns against attempts justify",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "sources": [
+      {
+        "name": "IRGC/Khatam al-Anbiya",
+        "url": "https://t.me/s/irna_en",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "💬 IRGC spokesperson warns against attempts to justify attacks on civilian aircraft📌 Tehran, IRNA – The spokesperson for the Islamic Revolution Guards Corps (IRGC) has warned against Western attempts to justify attacks on civilian aircraft through false claims.In a post on his X account early Friday, Brigadier General Hossein Mohebbi said, “This is the way of barbaric Western civilization, from Hitler to Trump and from Goebbels to Bessent: tell a big lie, tell it in detail and repeat it.”​He ad",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": []
+  },
+  {
+    "id": 495353441,
+    "type": "airstrike",
+    "status": "confirmed",
+    "date": "2026-12-31",
+    "time": "TBD",
+    "title": "Unknown Airstrike — Minab: Envoy Vatican urges religious leaders unite",
+    "location": "Minab",
+    "coordinates": [
+      27.1333,
+      57.0833
+    ],
+    "sources": [
+      {
+        "name": "Telegram (irna_en)",
+        "url": "https://t.me/s/irna_en",
+        "type": "analyst"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🎙 Envoy to Vatican urges religious leaders to unite to end wars, achieve lasting peace📌 London, IRNA – Iran’s Ambassador to the Vatican, Mohammad-Hossein Mokhtari, has stressed the need for the world to move beyond the logic of force and violence, calling for religious leaders to unite to end wars and establish lasting and just peace.In a letter to Pope Leo XIV marking the Christian New Year, Mokhtari referred to the wars and violence witnessed around the world in 2026, including the attack on",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/qNlAF-J994MqpurRNNUi4jdEUBUR1DlJYOkTkJJn175mxEMvWgenajNflcrWOB_0mKXakvOKDqNXOf7ZMPzABgcsp2UQ2YE6m--VegKnC-ef2S4AbrmDM06hk98jGM6rxKRLsQPEmWvoKvbWM7Xy14DGs1XxfZ6TJ9ZkPwqYiSUqfgJDJvvGFp8ll4_CpEoWoP0Qn5rCB5APbWzM2-8ZoyjCbBmah_8pYunC0V5MAXX_Yz8q6_4hGvzJB6-gS796O-JKDOJXvIyrPBcoLmbZmKZGecnoTVw4GtpzPsZnfuOYKJk4adR3ko5CVhfzCjgR4iQUl7Y42YtMM6bfUbVPmQ.jpg",
+        "type": "photo"
+      }
+    ]
   }
 ]

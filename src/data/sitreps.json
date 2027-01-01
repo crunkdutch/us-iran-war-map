@@ -263267,6 +263267,81 @@
     "verified": false
   },
   {
+    "id": 1798788416583,
+    "type": "airstrike",
+    "location": "Taba",
+    "coordinates": [
+      29.4915,
+      34.8954
+    ],
+    "date": "2026-12-23",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Islamic_RepublicHis Eminence Ayatollah Supreme Leader Sayyed Mojtaba Khamenei (may his shadow endure):– Today, the banner of Islamic Iran is the banner of Islam. The Iranian people love Imam Ali (peace be upon him), and their loyalty to him was manifested in the scenes of solidarity and mutual supp...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798788405980,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-23",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonStatement issued by Hezbollah offering condolences on the passing of the Grand Religious Authority, Grand Ayatollah Sayyed Kazem Al-Husseini Al-Haeri:With profound sorrow and grief, we received the news of the passing of the eminent religious authority, distinguished jurist, and righteous se...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798788459861,
+    "type": "airstrike",
+    "location": "Beirut",
+    "coordinates": [
+      33.8938,
+      35.5018
+    ],
+    "date": "2026-12-23",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "In the Name of Allah, the Most Beneficent, the Most MercifulA Message of Thanks to the People of the Resistance from Hezbollah Secretary-General, Hujjat Al-Islam wal-Muslimeen, His Eminence Sheikh Naim QassemTo the noblest, most honorable, and purest people of the Resistance,Peace, Allah’s mercy, an...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798788424417,
+    "type": "intercept",
+    "location": "Jask",
+    "coordinates": [
+      25.645,
+      57.7744
+    ],
+    "date": "2026-12-23",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Islamic_RepublicIslamic Revolutionary Guard Corps Public Relations Department:By the grace and assistance of Allah, today, beginning at 1:30 p.m., young elite electronic warfare officers of the Aerospace Force of the Islamic Revolutionary Guard Corps, during a complex and unprecedented operation, m...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798788367543,
+    "type": "rocket",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2026-12-23",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Islamic_RepublicIslamic Revolutionary Guard Corps:While we celebrate the New Year alongside our families, hundreds of thousands of residents of southern Lebanon are struggling to survive in displacement camps. Sixty-five (65) villages have been completely destroyed, while a large number of other vi...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1798131384608,
     "type": "drone",
     "location": "Baghdad",
@@ -266516,6 +266591,41 @@
         "thumbnail": "https://cdn4.telesco.pe/file/oNkNTYAM7AXo96WkgfIJARbRqvlIpnTnSpCmQdL4Qvv66VKM0cC3crlg7G5ZvSsGiGJmhWmsHDK9RlApIOYxqvk52w_NuTvvz7_wK-6miaak1r07edNAojxjG-yF8R6UuZw8v9JhsLq060SDyniSpdunc_3ViMDLmCl0XAIRJxaroPCQqpDZil9q1iM9H9LQfpfaNuDrJ3VQMWwJ1EJRUIZK0z8ktttjXHyuhQPG1oCKhFD_tm8_-uUH28HDDDSqHVmKq4dDAKKK86_MZKZXpyyIaZCV8fWivG6CBXELHzEOuUaW1O-6WHAV4N0h2E67YYdcXaysaXc7WDM8snpBsA"
       }
     ],
+    "verified": false
+  },
+  {
+    "id": 1798788457659,
+    "type": "airstrike",
+    "location": "Bandar Abbas",
+    "coordinates": [
+      27.1832,
+      56.2666
+    ],
+    "date": "2026-12-31",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "People who were led to believe that last night’s explosions in Bandar Abbas, Sirik and Qeshm were merely Christmas and New Year’s firecrackers. 😃",
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/ruPVGvQwDMmEu5cUTHmzd-OMlDx1uX-GXhnhgnyaqWXBDawtoVADYuzi0zHJRW0Ry95GXFATpEjfU_77s7jw6NEjsH2-3CtaR7E1pAXBkoGBvP9ZEl-J4Ap1resACRd96AECB1VexTRWIzeFw5XilzxeltH6Ige5igAkG7UtLl-_MuqvfcsGv93-KKOW4ihZUFDPc2aXOD6mMKZJukXhlMpsNqAylck59qRaD2fQg7U_mtT4v1BKKBa7Ybcm7RkfV4ygBk6NbiH-aDeV3iUlofIN73iCcK3pTjjcEPS9rCD4LLpAYi9Rnhu17dYdhr6ZCKFf4M9F-fIdYdJJXHSuEQ.jpg",
+        "type": "photo"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1798788384891,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2026-12-31",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "💬 IRGC spokesperson warns against attempts to justify attacks on civilian aircraft📌 Tehran, IRNA – The spokesperson for the Islamic Revolution Guards Corps (IRGC) has warned against Western attempts to justify attacks on civilian aircraft through false claims.In a post on his X account early Frida...",
+    "media": [],
     "verified": false
   },
   {
