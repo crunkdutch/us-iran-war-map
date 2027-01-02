@@ -268534,6 +268534,242 @@
     "verified": false
   },
   {
+    "id": 1798907379961,
+    "type": "airstrike",
+    "location": "Lebanon",
+    "coordinates": [
+      33.9,
+      35.5
+    ],
+    "date": "2027-01-02",
+    "source": "Hezbollah",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇱🇧 Highlights from Hezbollah Secretary-General Naim Qassem's speech at the memorial ceremony for senior commander Mohammad Ali Sharaf (Hajj Abu Issa) The speech was recorded before the US-Israeli aggression against Iran.• \"The assassination of Hajj Abu Issa by the enemy is a clear escalation, acco...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798907381806,
+    "type": "airstrike",
+    "location": "Isfahan",
+    "coordinates": [
+      32.6546,
+      51.668
+    ],
+    "date": "2027-01-02",
+    "source": "Telegram (enemywatch)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🚨 🏴‍☠️ 🇮🇱 ❌ 🇮🇶 🇮🇷 | US/Israeli airstrikes on Shiraz and Isfahan, Iran.▪️@enemywatch+",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798907361445,
+    "type": "intercept",
+    "location": "Kuwait",
+    "coordinates": [
+      29.3,
+      47.7
+    ],
+    "date": "2027-01-02",
+    "source": "Iranian Army (Artesh)",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 Iranian ArmyDuring the fourth phase of the Islamic Republic of Iran Army’s Fajr Operation, hours ago, the U.S. Army’s “radar systems,” “communications and satellite antennas,” and “satellite communications control center” at Kuwait’s Al-Adiri base were targeted by combat attack drones.Subsequen...",
+    "media": [
+      {
+        "url": "https://cdn4.telesco.pe/file/b7fc24e633.mp4",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/shxxWwCA0DWxJ5Q3r7Wxe_nsyyVIyGCPrh5jU5xNtMzQrekBrqYa0xClCvuwfxhHx2gBVHx-_rGD_fzr85HnC1UJchdeYiugYELLEPgfyM7znck1L8YNcmPmlEWiMzxj3asX5UfZpp5wWv4jgy6GpYRrte-GTjsRt8_PQuhusWDo2n1PMMcr0PS8L7wdw78IkS-ICNFfcCLpTqCbbqN2G37QQX_q9Fz6f1eFF-a3iFBbnJNwwf0yrrdyCW4-ccBxH2XhBj1wiuaWEIMVhB9llBjEnIF9rwJAhgqhBgRjDrUyrAi5I3BUA4ZRPpsBqk-eVYKcoGfzJqbaI_w9m4mCDQ"
+      },
+      {
+        "url": "https://t.me/enemywatch/66277",
+        "type": "video",
+        "thumbnail": "https://cdn4.telesco.pe/file/shxxWwCA0DWxJ5Q3r7Wxe_nsyyVIyGCPrh5jU5xNtMzQrekBrqYa0xClCvuwfxhHx2gBVHx-_rGD_fzr85HnC1UJchdeYiugYELLEPgfyM7znck1L8YNcmPmlEWiMzxj3asX5UfZpp5wWv4jgy6GpYRrte-GTjsRt8_PQuhusWDo2n1PMMcr0PS8L7wdw78IkS-ICNFfcCLpTqCbbqN2G37QQX_q9Fz6f1eFF-a3iFBbnJNwwf0yrrdyCW4-ccBxH2XhBj1wiuaWEIMVhB9llBjEnIF9rwJAhgqhBgRjDrUyrAi5I3BUA4ZRPpsBqk-eVYKcoGfzJqbaI_w9m4mCDQ"
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 1798907318805,
+    "type": "airstrike",
+    "location": "Baghdad",
+    "coordinates": [
+      33.3152,
+      44.3661
+    ],
+    "date": "2027-01-02",
+    "source": "Saudi Arabia",
+    "sourceUrl": "https://t.me/s/enemywatch",
+    "description": "🇮🇷 ❌ 🏴‍☠️ 🇮🇱 | Developments (ongoing)🇸🇦 Saudi Arabia• Saudi sources confirm the successful targeting of the U.S. Embassy in Riyadh.• Ras Tanura oil refinery targeted in an Iranian attack.• An oil tanker was struck by an unidentified projectile near Jizan, causing a fire that was extinguished....",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798907355700,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2027-01-02",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🌍 US resorts to baseless chemical weapons allegations against Iran: FM spokesperson📌 Tehran, IRNA – Foreign Ministry spokesperson Esmaeil Baqaei has dismissed US justifications for military aggression against Iran as ridiculous, saying Washington’s nuclear threat claims have been discredited and i...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798907370269,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2027-01-02",
+    "source": "IDF",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🌍 Iran’s judiciary chief honors Bagheri Kani after fatal US-Israeli attacks📌 Tehran, IRNA – Judiciary Chief Hojjatoleslam Gholam-Hossein Mohseni-Ejei has issued a scathing condemnation of the new round of US-Israeli military strikes against Iran, honoring the memory of high-ranking diplomat Ali Ba...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798907316743,
+    "type": "drone",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2027-01-02",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "⚡️ Security chief offers condolences over martyrdom of Bagheri-Kani in US-Israeli aggression📌 Tehran, IRNA – Secretary of the Supreme National Security Council Major General Mohsen Rezaei has offered condolences over the martyrdom of Deputy Secretary of Iran’s Supreme National Security Council (SNS...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798907355408,
+    "type": "airstrike",
+    "location": "Tehran",
+    "coordinates": [
+      35.6892,
+      51.389
+    ],
+    "date": "2027-01-02",
+    "source": "Telegram (irna_en)",
+    "sourceUrl": "https://t.me/s/irna_en",
+    "description": "🌍 Iranian nation will not surrender to bombs and threats: FM spokesperson📌 Tehran, IRNA – Foreign Ministry spokesperson Esmaeil Baqaei has stressed that the Iranian nation cannot be forced into submission by bombs and threats, saying the United States is once again facing a people who will neither...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798907304609,
+    "type": "airstrike",
+    "location": "Tel Aviv",
+    "coordinates": [
+      32.0853,
+      34.7818
+    ],
+    "date": "2027-01-02",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaSirens are sounding in the northern suburbs of Tel Aviv.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798907298614,
+    "type": "intercept",
+    "location": "Bandar Abbas",
+    "coordinates": [
+      27.1832,
+      56.2666
+    ],
+    "date": "2027-01-02",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Islamic_RepublicFighters of the Imam Sajjad Brigade (peace be upon him), in Hormozgan Province, affiliated with the Madinah Al-Munawwarah Regional Headquarters of the Ground Forces of the Islamic Revolutionary Guard Corps, targeted an MQ-1 reconnaissance-combat drone armed with guided Hellfire miss...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798907352888,
+    "type": "missile",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2027-01-02",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaHebrew Channel 15: The launch towards central \"Israel\": Authorities are checking whether the missile was carrying cluster munitions.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798907385636,
+    "type": "airstrike",
+    "location": "Mashhad",
+    "coordinates": [
+      36.2605,
+      59.6168
+    ],
+    "date": "2027-01-02",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#LebanonThe Amal Movement condemned the American-\"Israeli\" aggression targeting Iran and Iraq, describing it as a \"dangerous precedent in the violation of sovereignty.\"The Amal Movement condemned the joint American-\"Israeli\" military aggression that has targeted and continues to target the Islamic R...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798907332254,
+    "type": "airstrike",
+    "location": "Tel Aviv",
+    "coordinates": [
+      32.0853,
+      34.7818
+    ],
+    "date": "2027-01-02",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Enemy_MediaSirens sound across Greater Tel Aviv and Al-Quds area.#Military_Media",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798907324014,
+    "type": "airstrike",
+    "location": "Israel",
+    "coordinates": [
+      31,
+      34.8
+    ],
+    "date": "2027-01-02",
+    "source": "Telegram (mmirlb)",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Islamic_RepublicIranian Foreign Minister Abbas Araghchi:For the third time, and at a moment when the region was seeking to open a new chapter of dialogue and cooperation, Iran has been subjected to unjustified and unjustifiable American-\"Israeli\" aggression.Iran will exercise its inherent right to ...",
+    "media": [],
+    "verified": false
+  },
+  {
+    "id": 1798907346586,
+    "type": "naval",
+    "location": "Persian Gulf",
+    "coordinates": [
+      27,
+      52
+    ],
+    "date": "2027-01-02",
+    "source": "IRGC/Khatam al-Anbiya",
+    "sourceUrl": "https://t.me/s/mmirlb",
+    "description": "#Islamic_RepublicPublic Relations Department of the Islamic Revolutionary Guard Corps Navy:Following the hostile actions and American-Zionist attacks, and upon the expiration of the deadline set by the IRGC Navy, which had called on oil tankers cooperating with the aggressors to stay away from oil t...",
+    "media": [],
+    "verified": false
+  },
+  {
     "id": 1798636812206,
     "type": "airstrike",
     "location": "Tehran",
