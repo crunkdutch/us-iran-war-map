@@ -210184,6 +210184,43 @@
     "media": []
   },
   {
+    "id": 495458246,
+    "type": "missile",
+    "status": "confirmed",
+    "date": "2026-12-27",
+    "time": "TBD",
+    "title": "Ansar Allah Missile Strike — Sanaa, Hodeidah, Yemen: Yemeni Armed Forces spokesperson Brigadier General",
+    "location": "Sanaa, Hodeidah, Yemen",
+    "coordinates": [
+      15.3694,
+      44.191
+    ],
+    "sources": [
+      {
+        "name": "Ansar Allah",
+        "url": "https://t.me/s/enemywatch",
+        "type": "official"
+      }
+    ],
+    "casualties": {
+      "iranian_mil": 0,
+      "iranian_civ": 0,
+      "us_mil": 0,
+      "us_civ": 0,
+      "kurdish": 0,
+      "other": 0
+    },
+    "description": "🇾🇪 🇾🇪 | Yemeni Armed Forces spokesperson, Brigadier General Yahya Saree:Over the past 24 hours, Saudi warplanes carried out 136 airstrikes and missile attacks targeting civilian objects in the capital, Sanaa, and the governorates of Taiz, Lahij, Saada, Hajjah, and Hodeidah, using F-15 and Typhoon aircraft that took off from the Khamis Mushait and Taif air bases, while the missile aggression from Najran left dozens of martyrs and wounded, including women and children.The total number of Saudi",
+    "satelliteImage": null,
+    "videoUrl": null,
+    "media": [
+      {
+        "url": "https://cdn5.telesco.pe/file/gWAwYrVG5TfbwWO3TaJ4YotRYwa6P3nJXLzB_SOM6Ef2vG3fqPhoM4ACCzNiEErll99zLaRkWpkLtX4JHOI_ViltFg_Z5KZi2CF8DHWoZVSWe752yfKbDTj4oifSznoHpm-hD8eF-hRp-yU0gjSG7AIizLlWFqm821a22owmPd07yj2-uBkAUD0qk_r6qro7WcqizLkmFjeZeonUH9jwagl_JtcyTyqme3gVzWVXV34-c7Zy2x7VHXGrRl1GziQUO7dadJXRSN1KlwR-gRfqHWWrYLQQPv8mIQ5XxoRVNWo9ldlZFtpwDwPk2VFV0IudYaPLBNPunIkL3fK-cxEiiA.jpg",
+        "type": "photo"
+      }
+    ]
+  },
+  {
     "id": 494885828,
     "type": "airstrike",
     "status": "confirmed",
